@@ -68,3 +68,9 @@ Em `contato.html` há um bloco pronto do Instagram, escondido. Troque `SEU_PERFI
    ou transfira o DNS para a Cloudflare.
 
 Para atualizar depois: entre no projeto na Cloudflare, **Create deployment** e envie a pasta de novo.
+
+## Estatísticas
+
+- Visitas: em [dash.cloudflare.com](https://dash.cloudflare.com), menu Analytics > Web analytics, site beltrao.com.br.
+- Páginas novas precisam do mesmo código da Cloudflare logo antes de `</body>` (copie a linha `<!-- Cloudflare Web Analytics -->…` de qualquer página).
+- Downloads do Septk: no GitHub, em Releases, o contador de cada arquivo do release (ou `gh api repos/nasibelt/site-beltrao/releases/tags/septk-1.0.0`).
