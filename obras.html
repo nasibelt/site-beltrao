@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Obras | Beltrão Engenharia de Estruturas</title>
+  <meta name="description" content="Seleção de obras com projeto estrutural de Alexandre Nasi Beltrão.">
+  <link rel="icon" href="imagens/logo.png" type="image/png">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <a class="marca" href="index.html">
+        <img src="imagens/logo.png" alt="" width="48" height="48">
+        <div><strong>Beltrão</strong><span>Engenharia de Estruturas</span></div>
+      </a>
+      <button class="botao-menu" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="obras.html" aria-current="page">Obras</a></li>
+        <li class="oculto"><a href="artigos.html">Artigos</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cabeca-pagina">
+      <div class="container">
+        <h1>Obras</h1>
+        <p>São centenas de projetos dos mais variados tipos. Veja uma seleção.</p>
+      </div>
+    </section>
+    <section class="secao">
+      <div class="container">
+        <div class="filtros" data-alvo="#obras">
+          <button type="button" data-filtro="todos" aria-pressed="true">Todas</button>
+          <button type="button" data-filtro="comercial" aria-pressed="false">Comerciais e industriais</button>
+          <button type="button" data-filtro="edificio" aria-pressed="false">Edifícios residenciais</button>
+          <button type="button" data-filtro="residencia" aria-pressed="false">Residências</button>
+        </div>
+        <div class="obras" id="obras">
+<!--
+  PARA ACRESCENTAR UMA OBRA: copie o bloco abaixo, cole onde quiser na lista e troque:
+  - a foto (coloque o arquivo em imagens/obras/ e use o mesmo nome nos dois lugares)
+  - o nome, a cidade e a descrição
+  - data-categoria: comercial, edificio ou residencia
+  <figure class="obra" data-categoria="comercial">
+    <a class="foto" href="imagens/obras/nome-da-foto.jpg"><img src="imagens/obras/nome-da-foto.jpg" alt="Nome da obra" loading="lazy"></a>
+    <figcaption><strong>Nome da obra</strong><span class="cidade">Cidade – UF</span><span class="descr">O que foi projetado.</span></figcaption>
+  </figure>
+-->
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/hiper.jpg"><img src="imagens/obras/hiper.jpg" alt="Hiper" loading="lazy"></a>
+          <figcaption><strong>Hiper</strong><span class="cidade">Porto Alegre – RS</span><span class="descr">Projeto de estrutura metálica e de aço. Execute Engenharia.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/plinio-mall.jpg"><img src="imagens/obras/plinio-mall.jpg" alt="Plínio Mall" loading="lazy"></a>
+          <figcaption><strong>Plínio Mall</strong><span class="cidade">Porto Alegre – RS</span><span class="descr">Fundações, estrutura de concreto armado e estrutura metálica. Ughini Empreendimentos, Arq. Clésio Gomes.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/pateo-campeche.jpg"><img src="imagens/obras/pateo-campeche.jpg" alt="Pateo Campeche" loading="lazy"></a>
+          <figcaption><strong>Pateo Campeche</strong><span class="cidade">Florianópolis – SC</span><span class="descr">Fundações, estrutura de concreto armado e estrutura metálica. Ughini Empreendimentos, Arq. Clésio Gomes.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/estofare.jpg"><img src="imagens/obras/estofare.jpg" alt="Estofare" loading="lazy"></a>
+          <figcaption><strong>Estofare</strong><span class="cidade">Novo Hamburgo – RS</span><span class="descr">Arq. Faresin.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/savarauto-mercedes.jpg"><img src="imagens/obras/savarauto-mercedes.jpg" alt="Savarauto Mercedes" loading="lazy"></a>
+          <figcaption><strong>Savarauto Mercedes</strong><span class="cidade">Porto Alegre – RS</span><span class="descr">Projeto da estrutura metálica. Arq. Lívia Bortoncello.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/savarauto-jeep.jpg"><img src="imagens/obras/savarauto-jeep.jpg" alt="Savarauto Jeep" loading="lazy"></a>
+          <figcaption><strong>Savarauto Jeep</strong><span class="cidade">Porto Alegre – RS</span><span class="descr">Projeto da estrutura de aço. Arq. Lívia Bortoncello.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/iesa-viamao.jpg"><img src="imagens/obras/iesa-viamao.jpg" alt="Iesa Viamão" loading="lazy"></a>
+          <figcaption><strong>Iesa Viamão</strong><span class="cidade">Viamão – RS</span><span class="descr">Estrutura de concreto armado e estrutura de aço para cobertura. Arq. Lívia Bortoncello.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/west-coast.jpg"><img src="imagens/obras/west-coast.jpg" alt="West Coast" loading="lazy"></a>
+          <figcaption><strong>West Coast</strong><span class="cidade">Ivoti – RS</span><span class="descr">Projeto da estrutura metálica de cobertura.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/atual-pneus.jpg"><img src="imagens/obras/atual-pneus.jpg" alt="Atual Pneus" loading="lazy"></a>
+          <figcaption><strong>Atual Pneus</strong><span class="cidade">São Leopoldo – RS</span><span class="descr">Projeto da estrutura metálica da cobertura.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/iesa-osorio.jpg"><img src="imagens/obras/iesa-osorio.jpg" alt="Iesa Osório" loading="lazy"></a>
+          <figcaption><strong>Iesa Osório</strong><span class="cidade">Osório – RS</span><span class="descr">Estruturas de concreto armado e de aço para cobertura.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/bombas-beto.jpg"><img src="imagens/obras/bombas-beto.jpg" alt="Bombas Beto" loading="lazy"></a>
+          <figcaption><strong>Bombas Beto</strong><span class="cidade">Portão – RS</span><span class="descr">Estrutura de concreto armado e estrutura de aço para cobertura. Arq. Vilmar Mayer.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/grupo-krause.jpg"><img src="imagens/obras/grupo-krause.jpg" alt="Grupo Krause" loading="lazy"></a>
+          <figcaption><strong>Grupo Krause</strong><span class="cidade">Novo Hamburgo – RS</span><span class="descr">Estrutura de concreto armado e fundações.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/metalwork.jpg"><img src="imagens/obras/metalwork.jpg" alt="Metalwork" loading="lazy"></a>
+          <figcaption><strong>Metalwork</strong><span class="cidade">São Leopoldo – RS</span><span class="descr">Estrutura de concreto armado e metálica para cobertura. Arq. Vilmar Mayer.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/hotel-ibis-montenegro.jpg"><img src="imagens/obras/hotel-ibis-montenegro.jpg" alt="Hotel Ibis Montenegro" loading="lazy"></a>
+          <figcaption><strong>Hotel Ibis Montenegro</strong><span class="cidade">Montenegro – RS</span><span class="descr">Estrutura de concreto armado.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/hotel-de-stefani.jpg"><img src="imagens/obras/hotel-de-stefani.jpg" alt="Hotel De Stefani" loading="lazy"></a>
+          <figcaption><strong>Hotel De Stefani</strong><span class="cidade">Portão – RS</span><span class="descr">Fundações e estrutura de concreto armado.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/masisa.jpg"><img src="imagens/obras/masisa.jpg" alt="Masisa Brasil" loading="lazy"></a>
+          <figcaption><strong>Masisa Brasil</strong><span class="cidade">Montenegro – RS</span><span class="descr">Estruturas de concreto armado.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/garagem-toyota-nilo.jpg"><img src="imagens/obras/garagem-toyota-nilo.jpg" alt="Prédio Garagem Toyota Nilo" loading="lazy"></a>
+          <figcaption><strong>Prédio Garagem Toyota Nilo</strong><span class="cidade">Porto Alegre – RS</span><span class="descr">Estrutura toda em aço, com lajes em concreto steel deck. Execute Engenharia.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/tumelero.jpg"><img src="imagens/obras/tumelero.jpg" alt="Tumelero" loading="lazy"></a>
+          <figcaption><strong>Tumelero</strong><span class="cidade">Porto Alegre – RS</span><span class="descr">Estrutura de aço para cobertura de diversos pavilhões.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/ponta-da-figueira.jpg"><img src="imagens/obras/ponta-da-figueira.jpg" alt="Clube Condomínio Ponta da Figueira" loading="lazy"></a>
+          <figcaption><strong>Clube Condomínio Ponta da Figueira</strong><span class="cidade">Guaíba – RS</span><span class="descr">Estrutura de concreto armado com grande vão. Execute Engenharia.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/clube-arau.jpg"><img src="imagens/obras/clube-arau.jpg" alt="Clube do Araú Condomínio" loading="lazy"></a>
+          <figcaption><strong>Clube do Araú Condomínio</strong><span class="cidade">São Francisco de Paula – RS</span><span class="descr"></span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <a class="foto" href="imagens/obras/colorgraf.jpg"><img src="imagens/obras/colorgraf.jpg" alt="Colorgraf" loading="lazy"></a>
+          <figcaption><strong>Colorgraf</strong><span class="cidade">Novo Hamburgo – RS</span><span class="descr">Estruturas em concreto armado e metálica.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="comercial">
+          <div class="sem-foto">Imagem não disponível</div>
+          <figcaption><strong>Taurus</strong><span class="cidade">São Leopoldo – RS</span><span class="descr">Estruturas em concreto armado.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="edificio">
+          <a class="foto" href="imagens/obras/ed-arce.jpg"><img src="imagens/obras/ed-arce.jpg" alt="Edifício Arce" loading="lazy"></a>
+          <figcaption><strong>Edifício Arce</strong><span class="cidade">Novo Hamburgo – RS</span><span class="descr">Fundações e estrutura de concreto armado. WV Incorporadora, Arq. Beto Rocha.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="edificio">
+          <a class="foto" href="imagens/obras/ed-arcos.jpg"><img src="imagens/obras/ed-arcos.jpg" alt="Edifício Arcos" loading="lazy"></a>
+          <figcaption><strong>Edifício Arcos</strong><span class="cidade">Novo Hamburgo – RS</span><span class="descr">Fundações e estrutura de concreto armado. WV Incorporadora, Arq. Paulo Copetti.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="edificio">
+          <a class="foto" href="imagens/obras/monjuic.jpg"><img src="imagens/obras/monjuic.jpg" alt="Monjuic" loading="lazy"></a>
+          <figcaption><strong>Monjuic</strong><span class="cidade">Porto Alegre – RS</span><span class="descr">Estrutura de concreto armado. O subsolo foi escavado após a construção dos níveis superiores. Execute Engenharia.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="edificio">
+          <a class="foto" href="imagens/obras/ed-julia.jpg"><img src="imagens/obras/ed-julia.jpg" alt="Edifício Júlia" loading="lazy"></a>
+          <figcaption><strong>Edifício Júlia</strong><span class="cidade">Novo Hamburgo – RS</span><span class="descr">Estrutura de concreto armado. Arq. Ruslan Maitelli.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="edificio">
+          <a class="foto" href="imagens/obras/ed-master-lisboa.jpg"><img src="imagens/obras/ed-master-lisboa.jpg" alt="Edifício Master Lisboa" loading="lazy"></a>
+          <figcaption><strong>Edifício Master Lisboa</strong><span class="cidade">Novo Hamburgo – RS</span><span class="descr">Rui Passos Construtora, Arq. Huyer.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="edificio">
+          <a class="foto" href="imagens/obras/ed-mondovi.jpg"><img src="imagens/obras/ed-mondovi.jpg" alt="Edifício Mondovi" loading="lazy"></a>
+          <figcaption><strong>Edifício Mondovi</strong><span class="cidade">Novo Hamburgo – RS</span><span class="descr">Projeto arquitetônico e estrutural.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="edificio">
+          <a class="foto" href="imagens/obras/ed-jose-de-alencar.jpg"><img src="imagens/obras/ed-jose-de-alencar.jpg" alt="Edifício José de Alencar" loading="lazy"></a>
+          <figcaption><strong>Edifício José de Alencar</strong><span class="cidade">Portão – RS</span><span class="descr">Estrutura de concreto armado. Construtora Fagundes.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="edificio">
+          <a class="foto" href="imagens/obras/ed-davinci-5.jpg"><img src="imagens/obras/ed-davinci-5.jpg" alt="Edifício Davinci 5" loading="lazy"></a>
+          <figcaption><strong>Edifício Davinci 5</strong><span class="cidade">Novo Hamburgo – RS</span><span class="descr">Projeto da arquitetura e da estrutura de concreto armado.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="residencia">
+          <a class="foto" href="imagens/obras/casa-ivoti-1.jpg"><img src="imagens/obras/casa-ivoti-1.jpg" alt="Casa em Ivoti 1" loading="lazy"></a>
+          <figcaption><strong>Casa em Ivoti 1</strong><span class="cidade">Ivoti – RS</span><span class="descr">Fundações e estrutura de concreto armado. Arq. Juliano Scheffel.</span></figcaption>
+        </figure>
+        <figure class="obra" data-categoria="residencia">
+          <a class="foto" href="imagens/obras/casa-ivoti-2.jpg"><img src="imagens/obras/casa-ivoti-2.jpg" alt="Casa em Ivoti 2" loading="lazy"></a>
+          <figcaption><strong>Casa em Ivoti 2</strong><span class="cidade">Ivoti – RS</span><span class="descr">Fundações e estrutura de concreto armado. Arq. Juliano Scheffel.</span></figcaption>
+        </figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div><strong style="color:#fff">Beltrão Engenharia de Estruturas</strong><br>Projetos estruturais em concreto armado e aço</div>
+      <div><a href="mailto:alexandre@beltrao.com.br">alexandre@beltrao.com.br</a><br>© <span id="ano">2026</span> Alexandre Nasi Beltrão</div>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>

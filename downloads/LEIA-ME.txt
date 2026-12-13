@@ -1,0 +1,2 @@
+Coloque aqui os arquivos dos programas (de preferencia .zip, ate 25 MB cada).
+Depois acrescente um cartao na pagina downloads.html (veja o modelo dentro dela).

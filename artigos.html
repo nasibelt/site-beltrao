@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artigos | Beltrão Engenharia de Estruturas</title>
+  <meta name="description" content="Textos de Alexandre Nasi Beltrão sobre engenharia, matemática, história, poesia e outros assuntos.">
+  <link rel="icon" href="imagens/logo.png" type="image/png">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <a class="marca" href="index.html">
+        <img src="imagens/logo.png" alt="" width="48" height="48">
+        <div><strong>Beltrão</strong><span>Engenharia de Estruturas</span></div>
+      </a>
+      <button class="botao-menu" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="obras.html">Obras</a></li>
+        <li class="oculto"><a href="artigos.html" aria-current="page">Artigos</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cabeca-pagina">
+      <div class="container">
+        <h1>Artigos</h1>
+        <p>Textos sobre engenharia, matemática, história, poesia e outros assuntos.</p>
+      </div>
+    </section>
+    <section class="secao">
+      <div class="container">
+        <div class="filtros" data-alvo="#artigos" data-vazio="#sem-artigos">
+          <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-filtro="engenharia" aria-pressed="false">Engenharia</button>
+          <button type="button" data-filtro="matematica" aria-pressed="false">Matemática</button>
+          <button type="button" data-filtro="historia" aria-pressed="false">História</button>
+          <button type="button" data-filtro="poesia" aria-pressed="false">Poesia</button>
+          <button type="button" data-filtro="outros" aria-pressed="false">Outros</button>
+        </div>
+        <div class="lista-artigos" id="artigos">
+<!--
+  PARA PUBLICAR UM ARTIGO:
+  1. Na pasta artigos/, copie modelo-texto.html (ou modelo-poesia.html) e dê um nome novo, ex.: artigos/ponte-de-konigsberg.html
+  2. Escreva o texto no arquivo novo.
+  3. Copie o bloco abaixo para o topo desta lista (o mais recente fica em cima) e ajuste link, título, data, resumo e data-categoria
+     (engenharia, matematica, historia, poesia ou outros; pode usar mais de uma, separadas por espaço).
+  <article class="item-artigo" data-categoria="engenharia">
+    <span class="etiqueta">Engenharia</span>
+    <h3><a href="artigos/nome-do-arquivo.html">Título do artigo</a><time datetime="2026-12-13">13/12/2026</time></h3>
+    <p>Resumo de uma ou duas linhas.</p>
+  </article>
+-->
+          <article class="item-artigo" data-categoria="engenharia">
+            <span class="etiqueta modelo">Modelo – apagar</span> <span class="etiqueta">Engenharia</span>
+            <h3><a href="artigos/modelo-texto.html">Modelo de artigo em texto</a><time datetime="2026-12-13">13/12/2026</time></h3>
+            <p>Exemplo de como fica um artigo comum, com títulos, parágrafos, lista e imagem.</p>
+          </article>
+          <article class="item-artigo" data-categoria="poesia">
+            <span class="etiqueta modelo">Modelo – apagar</span> <span class="etiqueta">Poesia</span>
+            <h3><a href="artigos/modelo-poesia.html">Modelo de poema</a><time datetime="2026-12-13">13/12/2026</time></h3>
+            <p>Exemplo de como fica uma poesia, com as quebras de linha e estrofes preservadas.</p>
+          </article>
+        </div>
+        <p class="vazio oculto" id="sem-artigos">Ainda não há artigos nesta categoria.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div><strong style="color:#fff">Beltrão Engenharia de Estruturas</strong><br>Projetos estruturais em concreto armado e aço</div>
+      <div><a href="mailto:alexandre@beltrao.com.br">alexandre@beltrao.com.br</a><br>© <span id="ano">2026</span> Alexandre Nasi Beltrão</div>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>
