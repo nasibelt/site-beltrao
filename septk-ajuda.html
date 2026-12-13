@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Septk – Ajuda | Beltrão Engenharia de Estruturas</title>
+  <meta name="description" content="Manual de uso do Septk: dimensionamento de tanque séptico e filtro anaeróbio pela ABNT NBR 17076:2024.">
+  <link rel="icon" href="imagens/logo.png" type="image/png">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <a class="marca" href="index.html">
+        <img src="imagens/logo.png" alt="" width="48" height="48">
+        <div><strong>Beltrão</strong><span>Engenharia de Estruturas</span></div>
+      </a>
+      <button class="botao-menu" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="obras.html">Obras</a></li>
+        <li class="oculto"><a href="artigos.html">Artigos</a></li>
+        <li><a href="downloads.html" aria-current="page">Downloads</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cabeca-pagina">
+      <div class="container">
+        <h1>Septk – Ajuda</h1>
+        <p>Manual de uso do Septk, versão 1.0.0. É o mesmo texto que o programa abre em Ajuda &gt; Manual de uso (F1).</p>
+      </div>
+    </section>
+    <section class="secao">
+      <div class="container">
+        <div class="artigo manual">
+          <p class="acoes-manual"><a href="downloads.html">← Voltar para Downloads</a> <a class="btn" href="https://github.com/nasibelt/site-beltrao/releases/download/septk-1.0.0/Septk-1.0.0-instalador.exe">Baixar o Septk 1.0.0</a></p>
+          <nav class="sumario" aria-label="Sumário"><h2>Sumário</h2><ul>
+          <li class="n1"><a href="#s1">1 O que o programa faz</a></li>
+          <li class="n1"><a href="#s2">2 Fluxo de trabalho</a></li>
+          <li class="n1"><a href="#s3">3 Aba Projeto</a></li>
+          <li class="n1"><a href="#s4">4 Aba Contribuições</a></li>
+          <li class="n1"><a href="#s5">5 Aba Tanque</a></li>
+          <li class="n1"><a href="#s6">6 Aba Filtro</a></li>
+          <li class="n1"><a href="#s7">7 Aba Resultados</a></li>
+          <li class="n1"><a href="#s8">8 Aba Croqui</a></li>
+          <li class="n1"><a href="#s9">9 Memória de cálculo</a></li>
+          <li class="n1"><a href="#s10">10 Configuração e arquivos</a></li>
+          <li class="n1"><a href="#s11">11 Critérios adotados</a></li>
+          <li class="n1"><a href="#s12">12 Atalhos</a></li>
+          </ul></nav>
+          <h2 id="s1">1 O que o programa faz</h2>
+          <p>Dimensionamento de tanque séptico e filtro anaeróbio pela ABNT NBR 17076:2024: contribuições, verificação do escopo, volumes, geometria, dispositivos, verificações, croqui e memória de cálculo.</p>
+          <p>O programa substitui a planilha FOSSA E FILTRO, atualizada da NBR 7229 e da NBR 13969 para a NBR 17076:2024, que as cancelou. O tanque séptico segue o Anexo A e o filtro anaeróbio de fluxo ascendente, o Anexo D.</p>
+          <p>Limites do programa:</p>
+          <ul>
+          <li>sistemas locais com vazão até 12.000 L/dia e carga orgânica até 3,80 kg DBO/dia; acima disso o cálculo continua como estudo, com aviso;</li>
+          <li>tanque cilíndrico ou prismático retangular de uma câmara; filtro de leito fixo com fluxo ascendente, com fundo falso ou totalmente preenchido;</li>
+          <li>sumidouro, vala de infiltração e outros pós-tratamentos ficam fora desta versão;</li>
+          <li>o croqui é esquemático, para conferência e para a memória, e não substitui o projeto executivo.</li>
+          </ul>
+          <h2 id="s2">2 Fluxo de trabalho</h2>
+          <ul>
+          <li>Arquivo &gt; Novo começa um projeto com os padrões da configuração.</li>
+          <li>Na aba Projeto, a identificação, o número de tanques e de filtros, a temperatura do mês mais frio e o intervalo entre limpezas.</li>
+          <li>Na aba Contribuições, uma linha por tipo de ocupação, com a quantidade de unidades.</li>
+          <li>Nas abas Tanque e Filtro, a forma e, se quiser, as medidas; os campos vazios são calculados.</li>
+          <li>O cálculo é refeito a cada mudança: a barra de estado mostra a situação (Atende, alertas, Não atende) e o resumo.</li>
+          <li>Na aba Resultados, as verificações e os passos; na aba Croqui, os cortes e as plantas.</li>
+          <li>Arquivo &gt; Memória de cálculo gera o documento para anexar ao projeto; Arquivo &gt; Salvar grava o projeto (.sep).</li>
+          </ul>
+          <h2 id="s3">3 Aba Projeto</h2>
+          <p>Identificação (obra, endereço, observações), que entra na capa e nos dados da memória.</p>
+          <ul>
+          <li>Unidade de contribuição: isolada (residência) ou coletiva. Muda o diâmetro mínimo do tubo-guia: 0,15 m só na isolada, 0,20 m nas demais (5.9.3).</li>
+          <li>Tanques e filtros em paralelo: a contribuição é dividida entre eles, e cada um é dimensionado para a sua parte. Zero filtros dimensiona só o tanque.</li>
+          <li>Temperatura média do mês mais frio: escolhida na lista por faixa. As faixas juntam os limites da Tabela A.2 (10 e 20 °C, para K) e da Tabela D.1 (15 e 25 °C, para o tempo de detenção do filtro), e o quadro ao lado mostra o K e o T adotados.</li>
+          <li>Intervalo entre limpezas, de 1 a 5 anos (Tabela A.2). O botão &quot;Ver a Tabela A.2 (K)&quot; mostra a tabela, com o valor do projeto em destaque.</li>
+          <li>Carga orgânica (DBO): o botão abre uma janela com a DBO por pessoa, a fonte do valor e a opção de verificar o limite de escopo de 3,80 kg DBO/dia (A.1 e D.1); a carga não muda os volumes. A norma limita a carga, mas não dá o valor por pessoa; o sugerido, 40 g/pessoa/dia, é o mínimo da faixa usual da literatura (40 a 60 g), com a fonte citada na memória. A DBO de cada unidade é sempre esse valor vezes o Lf da Tabela 1, também quando a unidade é pessoa. Sem a verificação marcada, a memória diz só que o limite não foi verificado. Abaixo do botão, a carga atual e a fração do limite.</li>
+          </ul>
+          <h2 id="s4">4 Aba Contribuições</h2>
+          <p>A origem da contribuição unitária de efluente (q) segue a ordem da norma (5.11.3): o valor da prestadora ou do contratante; um percentual (80 %) do consumo médio medido em pelo menos 1 ano; ou, na falta de dados, a Tabela 1. Com a prestadora ou o consumo, a coluna Valor recebe a contribuição ou o consumo de cada linha. O percentual e a justificativa ficam bloqueados nos 80 % da norma; para outro valor, marque &quot;Adotar percentual diferente de 80 %&quot; e escreva a justificativa.</p>
+          <p>Cada linha é um tipo de ocupação da Tabela 1 e a quantidade de unidades (pessoas, refeições, lugares, bacias). Usos mistos se somam (5.11.3 c). As colunas Uni, Q e Lf, bloqueadas, mostram os valores da Tabela 1 da ocupação escolhida. A ocupação &quot;Outra&quot; recebe nome, unidade, q, Lf e a fonte da literatura. Para apagar uma linha, use o botão Remover no fim dela. Embaixo, os totais: vazão, lodo fresco e carga orgânica, com os limites do escopo.</p>
+          <h2 id="s5">5 Aba Tanque</h2>
+          <p>Forma cilíndrica, cilíndrica pré-moldada (pelo catálogo de anéis) ou prismática retangular; os campos que não valem na forma escolhida ficam bloqueados (o diâmetro na retangular e na pré-moldada, a largura na cilíndrica). Com os campos vazios, a profundidade útil é a mínima da faixa da Tabela A.3, e o diâmetro (≥ 1,10 m) ou a largura (≥ 0,80 m, com L/W = 2) saem do volume, em passos de 5 cm. Na pré-moldada, o programa escolhe o menor anel pré-moldado com profundidade na faixa, e a altura total é um número inteiro de anéis: a sobra vai para a profundidade útil, até o máximo da faixa, e o resto para a distância até a laje. A distância do nível d'água à laje (≥ 0,30 m), o tubo-guia e a tampa (≥ 0,60 m) também são verificados. Um valor fora do limite da norma fica em vermelho já ao ser digitado.</p>
+          <h2 id="s6">6 Aba Filtro</h2>
+          <p>Forma (como no tanque), tipo (com fundo falso ou totalmente preenchido), material do meio suporte e Iv. O Iv fica bloqueado em 1,6, o valor da norma sem dado do material; para outro valor, marque &quot;Adotar Iv diferente de 1,6&quot; e escreva a justificativa. A altura útil h (≥ 1,20 m) soma o fundo falso (≤ 0,60 m, com a laje) e o meio suporte; a calha h1 e a altura sobressalente h2 completam a altura total. Na pré-moldada, a altura total é um número inteiro de anéis que caiba a altura útil informada, e a altura útil adotada passa a ser a disponível nos anéis (nA·ha − h1 − h2); o resultado informa o número de anéis e a altura de cada um. O programa conta as descidas (área de cada uma &lt; 3,0 m²), os tubos-guia de drenagem Ø 200 mm (um para cada 3 m²) e os furos Ø 2,5 cm do fundo falso (≥ 5 % da área).</p>
+          <h2 id="s7">7 Aba Resultados</h2>
+          <p>Em cima, a tabela de verificações, com a situação em cor: verde atende, amarelo é alerta (requisito das figuras ou justificativa que falta) e vermelho não atende. Com o mouse parado sobre &quot;Não atende&quot; ou &quot;Alerta&quot;, uma dica diz o que mudar nos dados para resolver o item. Embaixo, os passos do cálculo, cada um com a fórmula, os valores e o resultado, como na memória. O botão Memória de cálculo abre a janela da memória.</p>
+          <h2 id="s8">8 Aba Croqui</h2>
+          <p>Cortes e plantas do tanque e do filtro, na mesma escala, com as cotas que a norma pede (A.3) e os dispositivos. A figura do exemplo (residência de 6 pessoas, padrão alto):</p>
+          <figure><img src="imagens/septk/croqui-exemplo.png" width="1200" height="849" loading="lazy" alt="Croqui do exemplo"><figcaption>Figura 1: Croqui do exemplo</figcaption></figure>
+          <h2 id="s9">9 Memória de cálculo</h2>
+          <p>Arquivo &gt; Memória de cálculo (Ctrl+M) abre a lista dos capítulos: capa, sumário, dados, contribuição e escopo, tanque, filtro, dimensões e croqui, requisitos construtivos e conclusão. O documento é uma página HTML que o navegador imprime em PDF. A capa usa a empresa, o responsável e o logotipo da configuração; a conclusão traz um código de verificação dos dados.</p>
+          <h2 id="s10">10 Configuração e arquivos</h2>
+          <ul>
+          <li>Projeto: arquivo .sep (JSON), com todos os dados que afetam o resultado. Os resultados são recalculados ao abrir.</li>
+          <li>Configuração: %APPDATA%\Septk\Septk.ini (Ferramentas &gt; Configurações), com os padrões de um projeto novo, a identificação da memória e os recentes.</li>
+          <li>Catálogo de anéis: %APPDATA%\Septk\Anéis.ini (Ferramentas &gt; Catálogo de anéis), um anel por linha: diâmetro interno; altura.</li>
+          <li>Termos de uso: aceitos no primeiro uso (uso gratuito, com os créditos do autor mantidos; a responsabilidade pelo uso e pelos projetos é do usuário), com o aceite registrado em %APPDATA%\Septk\Termos.ini. Ajuda &gt; Termos de uso mostra o texto.</li>
+          </ul>
+          <h2 id="s11">11 Critérios adotados</h2>
+          <ul>
+          <li>Tanques em paralelo: o tempo de detenção sai da contribuição de cada tanque, e os 1.000 L se repetem em cada um (A.2).</li>
+          <li>Filtros em paralelo: o tempo de detenção e o mínimo de 1.000 L valem para cada filtro, por analogia com os tanques (D.4 b).</li>
+          <li>Descidas do filtro: inteiro(S/3) + 1, porque a área de cada uma deve ser inferior a 3,0 m² (D.3.1 b).</li>
+          <li>Carga orgânica de cada unidade, também das pessoas: a DBO de uma pessoa (sugerido 40 g/dia, o mínimo da literatura) vezes o Lf da Tabela 1.</li>
+          <li>Anéis pré-moldados: a altura total é múltipla da altura do anel; a sobra aumenta a altura útil (no tanque, até o máximo da faixa).</li>
+          <li>Fronteiras das tabelas: as faixas são tomadas pelo limite superior inclusive, com tolerância numérica.</li>
+          <li>Fora do escopo: o cálculo continua, com aviso na tela, no croqui e na memória.</li>
+          </ul>
+          <h2 id="s12">12 Atalhos</h2>
+          <table><caption>Tabela 1: Atalhos</caption>
+          <tr><th>Tecla</th><th>Ação</th></tr>
+          <tr><td>Ctrl+N</td><td>Novo projeto</td></tr>
+          <tr><td>Ctrl+O</td><td>Abrir</td></tr>
+          <tr><td>Ctrl+S</td><td>Salvar</td></tr>
+          <tr><td>Ctrl+M</td><td>Memória de cálculo</td></tr>
+          <tr><td>F1</td><td>Manual de uso</td></tr>
+          </table>
+          <p class="acoes-manual"><a href="downloads.html">← Voltar para Downloads</a> <a class="btn" href="https://github.com/nasibelt/site-beltrao/releases/download/septk-1.0.0/Septk-1.0.0-instalador.exe">Baixar o Septk 1.0.0</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div><strong style="color:#fff">Beltrão Engenharia de Estruturas</strong><br>Projetos estruturais em concreto armado e aço</div>
+      <div><a href="mailto:alexandre@beltrao.com.br">alexandre@beltrao.com.br</a><br>© <span id="ano">2026</span> Alexandre Nasi Beltrão</div>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>

@@ -129,3 +129,19 @@ h3{color:var(--azul-escuro);margin:0 0 8px;font-size:1.15rem}
 .rodape{background:var(--azul-escuro);color:#c9d2e3;padding:36px 0;font-size:.92rem}
 .rodape .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 .rodape a{color:#fff}
+
+/* Manual de programa (septk-ajuda.html) */
+.manual h2{scroll-margin-top:90px}
+.manual .sumario{background:var(--cinza-claro);border-radius:6px;padding:4px 22px 14px;margin:24px 0}
+.manual .sumario ul{list-style:none;padding-left:0;margin:0;columns:2;column-gap:28px}
+.manual .sumario li{font-size:.98rem;margin:3px 0}
+.manual figure{margin:24px 0;text-align:center}
+.manual figure img{max-width:100%;height:auto}
+.manual figcaption{font-size:.92rem;color:var(--cinza);margin-top:6px}
+.manual table{border-collapse:collapse;margin:16px 0}
+.manual caption{font-weight:700;text-align:left;margin-bottom:6px}
+.manual th,.manual td{border:1px solid #cfd5df;padding:6px 14px;text-align:left}
+.manual th{background:var(--cinza-claro)}
+.acoes-manual{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin:8px 0 24px}
+.cartao .link-ajuda{margin-left:14px}
+@media (max-width:600px){.manual .sumario ul{columns:1}}
