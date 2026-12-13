@@ -37,7 +37,7 @@ a:hover{color:var(--azul-escuro)}
 }
 
 /* Destaque da página inicial */
-.destaque{position:relative;color:#fff;background:var(--azul-escuro) url(../imagens/obras/ed-julia.jpg) center/cover no-repeat}
+.destaque{position:relative;color:#fff;background:var(--azul-escuro) url(../imagens/obras/ed-arcos.jpg) center 30%/cover no-repeat}
 .destaque::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(18,40,79,.94) 0%,rgba(18,40,79,.78) 55%,rgba(18,40,79,.45) 100%)}
 .destaque .container{position:relative;padding:96px 20px 88px}
 .destaque h1{font-size:clamp(2rem,4.5vw,3.1rem);line-height:1.15;margin:0 0 16px;max-width:16em}
