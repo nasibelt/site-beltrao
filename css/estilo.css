@@ -147,7 +147,7 @@ h3{color:var(--azul-escuro);margin:0 0 8px;font-size:1.15rem}
 @media (max-width:600px){.manual .sumario ul{columns:1}}
 
 /* Artigos com equações, figuras e tabelas */
-.equacao{display:flex;align-items:center;gap:12px;margin:14px 0;overflow-x:auto}
+.equacao{display:flex;align-items:center;gap:12px;margin:14px 0;padding:6px 0;overflow-x:auto;overflow-y:hidden}
 .equacao math{flex:1;font-size:1.15em}
 .eq-num{color:#596070;font-size:.9rem;white-space:nowrap}
 .figura{margin:20px 0;text-align:center}
