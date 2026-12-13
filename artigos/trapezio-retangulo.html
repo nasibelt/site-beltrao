@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Propriedades do trapézio retângulo | Beltrão Engenharia de Estruturas</title>
+  <meta name="description" content="Dedução das fórmulas da área, do baricentro e dos momentos e produtos de inércia do trapézio retângulo.">
+  <link rel="icon" href="../imagens/logo.png" type="image/png">
+  <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <a class="marca" href="../index.html">
+        <img src="../imagens/logo.png" alt="" width="48" height="48">
+        <div><strong>Beltrão</strong><span>Engenharia de Estruturas</span></div>
+      </a>
+      <button class="botao-menu" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="../sobre.html">Sobre</a></li>
+        <li><a href="../servicos.html">Serviços</a></li>
+        <li><a href="../obras.html">Obras</a></li>
+        <li><a href="../artigos.html" aria-current="page">Artigos</a></li>
+        <li><a href="../downloads.html">Downloads</a></li>
+        <li><a href="../contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="secao">
+      <article class="container artigo">
+        <span class="etiqueta">Matemática</span>
+        <h1>Propriedades do trapézio retângulo</h1>
+        <p class="meta">Alexandre Nasi Beltrão · <time datetime="2026-12-13">13 de dezembro de 2026</time></p>
+
+<h2>Introdução</h2>
+<p>Outro dia me deparei com um diagrama de pressões de um muro de
+arrimo, no qual para calcular o momento de tombamento, precisava obter a
+resultante e seu ponto de aplicação. Quando é um triângulo é fácil, mas
+quando é um trapézio, faço pela decomposição de um retângulo e um
+triângulo. Cansei de decompor e pensei na fórmula do CG da figura. Então
+a questão é a seguinte: Obter as fórmulas da área, do centro geométrico,
+dos momentos de inércia e dos produtos de inércia para o trapézio
+retângulo abaixo:</p>
+<figure class="figura"><img src="../imagens/artigos/trapezio-retangulo-1.png" alt="Figura 1"></figure>
+<p>Colocando no plano cartesiano:</p>
+<figure class="figura"><img src="../imagens/artigos/trapezio-retangulo-2.png" alt="Figura 2"></figure>
+<p>A área se obtém pela integração da reta R nos limites de 0 a L.</p>
+<p>Para obter a equação da reta R no plano cartesiano usaremos a forma
+em que a declividade da reta (b-a)/1 é o coeficiente de x, e a ordenada
+inicial (a) é o termo independente.</p>
+<div class="equacao"><math display="block"><mrow><mi>y</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>x</mi><mo>+</mo><mi>a</mi></mrow></math><span class="eq-num">(1.1)</span></div>
+<p>Como se trata de uma reta, podemos, para simplificar, considerar a
+largura unitária L=1, bastando multiplicar o resultado pela largura L
+desejada. Então façamos a integração de (1.1) nos limites 0 e 1.</p>
+<div class="equacao"><math display="block"><mrow><mi>A</mi><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>x</mi><mo>+</mo><mi>a</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi mathvariant="normal">d</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.2)</span></div>
+<p>Cuja integração se dá por</p>
+<div class="equacao"><math display="block"><mrow><mi>A</mi><mo>=</mo><msubsup><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo>+</mo><mi>a</mi><mi>x</mi><mo stretchy="true" form="postfix">]</mo></mrow><mn>0</mn><mn>1</mn></msubsup></mrow></math><span class="eq-num">(1.3)</span></div>
+<p>E subtraindo os limites 0 e 1 temos</p>
+<div class="equacao"><math display="block"><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mi>b</mi><mo>−</mo><mi>a</mi></mrow><mn>2</mn></mfrac><mo>+</mo><mi>a</mi></mrow></math><span class="eq-num">(1.4)</span></div>
+<p>Simplificando</p>
+<div class="equacao"><math display="block"><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mi>b</mi><mo>+</mo><mi>a</mi></mrow><mn>2</mn></mfrac></mrow></math><span class="eq-num">(1.5)</span></div>
+<p>Que é a área para o trapézio retângulo de largura unitária. Para a
+largura L temos</p>
+<div class="equacao"><math display="block"><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mi>b</mi><mo>+</mo><mi>a</mi></mrow><mn>2</mn></mfrac><mi>L</mi></mrow></math><span class="eq-num">(1.6)</span></div>
+<p>Essa fórmula já era esperada, a multiplicação da média das bases (a e
+b) pela altura (aqui nomeada L).</p>
+<h2>Coordenadas do baricentro</h2>
+<h3>Abcissa (x)</h3>
+<p>A obtenção da coordenada x do centro geométrico procede-se de forma
+análoga, somando-se os produtos dos diferenciais de área pelas suas
+abcissas e dividindo pela área total definida em (1.6).</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>x</mi><mi>g</mi></msub><mo>=</mo><mfrac><mn>1</mn><mi>A</mi></mfrac><msubsup><mo>∫</mo><mrow></mrow><mrow></mrow></msubsup><mrow><mi>y</mi><mi>.</mi><mi>d</mi><mi>x</mi><mi>.</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.7)</span></div>
+<p>Uma simplificação útil novamente é obter a coordenada para a largura
+unitária porque o resultado será diretamente proporcional à largura
+desejada. Definamos então os limites de integração para 0 e 1 e
+substituindo (1.1) em (1.7) temos</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>x</mi><mi>g</mi></msub><mo>=</mo><mfrac><mn>1</mn><mi>A</mi></mfrac><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>x</mi><mo>+</mo><mi>a</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi>x</mi><mi mathvariant="normal">d</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.8)</span></div>
+<p>Operando a multiplicação por x</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>x</mi><mi>g</mi></msub><mo>=</mo><mfrac><mn>1</mn><mi>A</mi></mfrac><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>a</mi><mi>x</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi mathvariant="normal">d</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.9)</span></div>
+<p>Integrando</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>x</mi><mi>g</mi></msub><mo>=</mo><mfrac><mn>1</mn><mi>A</mi></mfrac><msubsup><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mfrac><msup><mi>x</mi><mn>3</mn></msup><mn>3</mn></mfrac><mo>+</mo><mi>a</mi><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><mn>0</mn><mn>1</mn></msubsup></mrow></math><span class="eq-num">(1.10)</span></div>
+<p>E subtraindo os limites 0 e 1</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>x</mi><mi>g</mi></msub><mo>=</mo><mfrac><mn>1</mn><mi>A</mi></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></mfrac><mo>+</mo><mfrac><mi>a</mi><mn>2</mn></mfrac><mo stretchy="true" form="postfix">]</mo></mrow></mrow></math><span class="eq-num">(1.11)</span></div>
+<p>Substituindo o inverso de A pelo inverso de (1.5)</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>x</mi><mi>g</mi></msub><mo>=</mo><mfrac><mn>2</mn><mrow><mi>b</mi><mo>+</mo><mi>a</mi></mrow></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></mfrac><mo>+</mo><mfrac><mi>a</mi><mn>2</mn></mfrac><mo stretchy="true" form="postfix">]</mo></mrow></mrow></math><span class="eq-num">(1.12)</span></div>
+<p>Operando a multiplicação</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>x</mi><mi>g</mi></msub><mo>=</mo><mfrac><mrow><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>+</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mo>+</mo><mfrac><mi>a</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>+</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow></mfrac></mrow></math><span class="eq-num">(1.13)</span></div>
+<p>Denominador comum</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>x</mi><mi>g</mi></msub><mo>=</mo><mfrac><mrow><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mn>3</mn><mi>a</mi></mrow><mrow><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>+</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math><span class="eq-num">(1.14)</span></div>
+<p>Multiplicações do numerador</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>x</mi><mi>g</mi></msub><mo>=</mo><mfrac><mrow><mn>2</mn><mi>b</mi><mo>−</mo><mn>2</mn><mi>a</mi><mo>+</mo><mn>3</mn><mi>a</mi></mrow><mrow><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>+</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math><span class="eq-num">(1.15)</span></div>
+<p>Simplificando</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>x</mi><mi>g</mi></msub><mo>=</mo><mfrac><mrow><mi>a</mi><mo>+</mo><mn>2</mn><mi>b</mi></mrow><mrow><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math><span class="eq-num">(1.16)</span></div>
+<p>Que é a fórmula para a coordenada x do centro geométrico do trapézio
+retângulo de largura unitária. Para a largura qualquer (L) temos apenas
+que multiplicar por L</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>x</mi><mi>g</mi></msub><mo>=</mo><mfrac><mrow><mi>a</mi><mo>+</mo><mn>2</mn><mi>b</mi></mrow><mrow><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mi>L</mi></mrow></math><span class="eq-num">(1.17)</span></div>
+<p>Como prova da validade, pensemos em ter a base menor (a) igual a zero
+(seria um triângulo), nesse caso a fórmula fornece o resultado esperado
+de 2/3. Com a base maior zerada, b=0 (triângulo para o outro lado) temos
+o resultado esperado de 1/3. E fazendo a=b (caso em que a figura é um
+retângulo) temos o resultado esperado de 1/2.</p>
+<h3>Ordenada (y)</h3>
+<p>Para obtenção da coordenada y do centro geométrico procede-se de
+forma análoga, somando-se o produto dos diferenciais de área agora pela
+sua ordenada e dividindo pela área total definida em (1.6).</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>y</mi><mi>g</mi></msub><mo>=</mo><mfrac><mn>1</mn><mi>A</mi></mfrac><msubsup><mo>∫</mo><mrow></mrow><mrow></mrow></msubsup><mrow><mi>y</mi><mfrac><mi>y</mi><mn>2</mn></mfrac><mi>d</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.18)</span></div>
+<p>Ou seja:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>y</mi><mi>g</mi></msub><mo>=</mo><mfrac><mn>1</mn><mi>A</mi></mfrac><msubsup><mo>∫</mo><mrow></mrow><mrow></mrow></msubsup><mrow><mfrac><msup><mi>y</mi><mn>2</mn></msup><mn>2</mn></mfrac><mi>d</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.19)</span></div>
+<p>Uma simplificação útil agora é obter a coordenada para a largura
+unitária porque o resultado será independente da largura. Portanto
+definamos o intervalo de integração em 0 e 1</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>y</mi><mi>g</mi></msub><mo>=</mo><mfrac><mn>1</mn><mi>A</mi></mfrac><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mrow><mfrac><msup><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>x</mi><mo>+</mo><mi>a</mi><mo stretchy="true" form="postfix">]</mo></mrow><mn>2</mn></msup><mn>2</mn></mfrac><mi>d</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.20)</span></div>
+<p>Operando o quadrado da soma e colocando a constante ½ para fora da
+integral temos</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>y</mi><mi>g</mi></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>A</mi></mrow></mfrac><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mrow><mrow><mo stretchy="true" form="prefix">[</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>x</mi><mi>a</mi><mo>+</mo><msup><mi>a</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow><mi>d</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.21)</span></div>
+<p>Integrando</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>y</mi><mi>g</mi></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>A</mi></mrow></mfrac><msubsup><mrow><mo stretchy="true" form="prefix">[</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mfrac><msup><mi>x</mi><mn>3</mn></msup><mn>3</mn></mfrac><mo>+</mo><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>a</mi><mfrac><msup><mi>x</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo>+</mo><msup><mi>a</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow><mn>0</mn><mn>1</mn></msubsup></mrow></math><span class="eq-num">(1.22)</span></div>
+<p>Subtraindo os limites 0 e 1</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>y</mi><mi>g</mi></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>A</mi></mrow></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mn>3</mn></mfrac><mo>+</mo><mfrac><mrow><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>a</mi></mrow><mn>2</mn></mfrac><mo>+</mo><msup><mi>a</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow></mrow></math><span class="eq-num">(1.23)</span></div>
+<p>Multiplicando e colocando sobre denominador comum</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>y</mi><mi>g</mi></msub><mo>=</mo><mfrac><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>a</mi><mo>+</mo><mn>3</mn><msup><mi>a</mi><mn>2</mn></msup></mrow><mrow><mn>6</mn><mi>A</mi></mrow></mfrac></mrow></math><span class="eq-num">(1.24)</span></div>
+<p>Simplificando o numerador e substituindo A por (1.5)</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>y</mi><mi>g</mi></msub><mo>=</mo><mfrac><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>+</mo><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mrow><mn>6</mn><mfrac><mrow><mi>b</mi><mo>+</mo><mi>a</mi></mrow><mn>2</mn></mfrac></mrow></mfrac></mrow></math><span class="eq-num">(1.25)</span></div>
+<p>Simplificando e ordenando</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>y</mi><mi>g</mi></msub><mo>=</mo><mfrac><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><mrow><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math><span class="eq-num">(1.26)</span></div>
+<p>Novamente como prova da validade, pensemos em ter a base menor (a)
+igual a zero (seria um triângulo), nesse caso a fórmula fornece o
+resultado esperado de b/3. Com a base maior zerada, b=0 (triângulo para
+o outro lado) temos o resultado esperado de a/3. E fazendo a=b (caso em
+que a figura é um retângulo) temos o resultado esperado de a/2.</p>
+<h2>Momentos de inércia</h2>
+<h3>Em relação ao eixo x</h3>
+<p>O momento de inércia em relação ao eixo x segue da seguinte forma</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><msubsup><mo>∫</mo><mrow></mrow><mrow></mrow></msubsup><mrow><msup><mi>y</mi><mn>2</mn></msup><mi>d</mi><mi>A</mi></mrow></mrow></math><span class="eq-num">(1.27)</span></div>
+<p>Onde y é a equação da reta inclinada da figura:</p>
+<div class="equacao"><math display="block"><mrow><mi>y</mi><mo>=</mo><mi>A</mi><mi>x</mi><mo>+</mo><mi>B</mi></mrow></math><span class="eq-num">(1.28)</span></div>
+<p>A declividade da reta é definida por A (aqui A e B são os
+coeficientes da reta, e não devem ser confundidos com a área A, que
+reaparece nos teoremas dos eixos paralelos):</p>
+<div class="equacao"><math><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>y</mi><mn>2</mn></msub><mo>−</mo><msub><mi>y</mi><mn>1</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>x</mi><mn>2</mn></msub><mo>−</mo><msub><mi>x</mi><mn>1</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mfrac></mrow></math><span class="eq-num">(1.29)</span></div>
+<div class="equacao"><math><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>L</mi></mfrac></mrow></math><span class="eq-num">(1.30)</span></div>
+<p>E B é o afastamento</p>
+<div class="equacao"><math><mrow><mi>B</mi><mo>=</mo><msub><mi>y</mi><mn>1</mn></msub><mo>−</mo><mi>A</mi><mi>.</mi><msub><mi>x</mi><mn>1</mn></msub></mrow></math><span class="eq-num">(1.31)</span></div>
+<div class="equacao"><math><mrow><mi>B</mi><mo>=</mo><mi>a</mi></mrow></math><span class="eq-num">(1.32)</span></div>
+<p>Portanto a equação da reta é</p>
+<div class="equacao"><math display="block"><mrow><mi>y</mi><mo>=</mo><mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>L</mi></mfrac><mi>x</mi><mo>+</mo><mi>a</mi></mrow></math><span class="eq-num">(1.33)</span></div>
+<p>Substituindo (1.33) em (1.27), tem-se a integral dupla</p>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><msubsup><mo>∫</mo><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub></msubsup><mrow><msubsup><mo>∫</mo><mn>0</mn><mrow><mi>A</mi><mi>x</mi><mo>+</mo><mi>B</mi></mrow></msubsup><mrow><msup><mi>y</mi><mn>2</mn></msup><mi>d</mi><mi>y</mi></mrow><mi>d</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.34)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><msubsup><mo>∫</mo><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub></msubsup><mrow><msubsup><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><msup><mi>y</mi><mn>3</mn></msup><mn>3</mn></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><mn>0</mn><mrow><mi>A</mi><mi>x</mi><mo>+</mo><mi>B</mi></mrow></msubsup><mi>d</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.35)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><msubsup><mo>∫</mo><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub></msubsup><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><msup><mi>A</mi><mn>3</mn></msup><mn>3</mn></mfrac><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mi>B</mi><msup><mi>A</mi><mn>2</mn></msup><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>A</mi><msup><mi>B</mi><mn>2</mn></msup><mi>x</mi><mo>+</mo><mfrac><msup><mi>B</mi><mn>3</mn></msup><mn>3</mn></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><mi>d</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.36)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><msubsup><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><msup><mi>A</mi><mn>3</mn></msup><mn>12</mn></mfrac><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mfrac><mrow><mi>B</mi><msup><mi>A</mi><mn>2</mn></msup></mrow><mn>3</mn></mfrac><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mfrac><mrow><mi>A</mi><msup><mi>B</mi><mn>2</mn></msup></mrow><mn>2</mn></mfrac><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mfrac><msup><mi>B</mi><mn>3</mn></msup><mn>3</mn></mfrac><mi>x</mi><mo stretchy="true" form="postfix">]</mo></mrow><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub></msubsup></mrow></math><span class="eq-num">(1.37)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><msubsup><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><mrow><msup><mi>A</mi><mn>3</mn></msup><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>4</mn><mi>B</mi><msup><mi>A</mi><mn>2</mn></msup><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>6</mn><mi>A</mi><msup><mi>B</mi><mn>2</mn></msup><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><msup><mi>B</mi><mn>3</mn></msup><mi>x</mi></mrow><mn>12</mn></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><msub><mi>x</mi><mn>1</mn></msub><msub><mi>x</mi><mn>2</mn></msub></msubsup></mrow></math><span class="eq-num">(1.38)</span></div>
+<div class="equacao"><math><mrow><mfrac><mrow><msup><mi>A</mi><mn>3</mn></msup><msup><msub><mi>x</mi><mn>2</mn></msub><mn>4</mn></msup><mo>+</mo><mn>4</mn><mi>B</mi><msup><mi>A</mi><mn>2</mn></msup><msup><msub><mi>x</mi><mn>2</mn></msub><mn>3</mn></msup><mo>+</mo><mn>6</mn><mi>A</mi><msup><mi>B</mi><mn>2</mn></msup><msup><msub><mi>x</mi><mn>2</mn></msub><mn>2</mn></msup><mo>+</mo><mn>4</mn><msup><mi>B</mi><mn>3</mn></msup><msub><mi>x</mi><mn>2</mn></msub></mrow><mn>12</mn></mfrac><mo>−</mo><mfrac><mrow><msup><mi>A</mi><mn>3</mn></msup><msup><msub><mi>x</mi><mn>1</mn></msub><mn>4</mn></msup><mo>+</mo><mn>4</mn><mi>B</mi><msup><mi>A</mi><mn>2</mn></msup><msup><msub><mi>x</mi><mn>1</mn></msub><mn>3</mn></msup><mo>+</mo><mn>6</mn><mi>A</mi><msup><mi>B</mi><mn>2</mn></msup><msup><msub><mi>x</mi><mn>1</mn></msub><mn>2</mn></msup><mo>+</mo><mn>4</mn><msup><mi>B</mi><mn>3</mn></msup><msub><mi>x</mi><mn>1</mn></msub></mrow><mn>12</mn></mfrac></mrow></math><span class="eq-num">(1.39)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><mfrac><mrow><msup><mi>A</mi><mn>3</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><msub><mi>x</mi><mn>2</mn></msub><mn>4</mn></msup><mo>−</mo><msup><msub><mi>x</mi><mn>1</mn></msub><mn>4</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mn>4</mn><mi>B</mi><msup><mi>A</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><msub><mi>x</mi><mn>2</mn></msub><mn>3</mn></msup><mo>−</mo><msup><msub><mi>x</mi><mn>1</mn></msub><mn>3</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mn>6</mn><mi>A</mi><msup><mi>B</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><msub><mi>x</mi><mn>2</mn></msub><mn>2</mn></msup><mo>−</mo><msup><msub><mi>x</mi><mn>1</mn></msub><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mn>4</mn><msup><mi>B</mi><mn>3</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>x</mi><mn>2</mn></msub><mo>−</mo><msub><mi>x</mi><mn>1</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mn>12</mn></mfrac></mrow></math><span class="eq-num">(1.40)</span></div>
+<p>Para os limites de integração x<sub>1</sub>=0 e x<sub>2</sub>=L,
+temos:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><mfrac><mrow><msup><mi>A</mi><mn>3</mn></msup><msup><mi>L</mi><mn>4</mn></msup><mo>+</mo><mn>4</mn><mi>B</mi><msup><mi>A</mi><mn>2</mn></msup><msup><mi>L</mi><mn>3</mn></msup><mo>+</mo><mn>6</mn><mi>A</mi><msup><mi>B</mi><mn>2</mn></msup><msup><mi>L</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><msup><mi>B</mi><mn>3</mn></msup><mi>L</mi></mrow><mn>12</mn></mfrac></mrow></math><span class="eq-num">(1.41)</span></div>
+<p>Substituindo A por (1.30) e B por (1.32) em (1.41), temos:</p>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><mfrac><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>b</mi><mo>−</mo><mi>a</mi></mrow><mi>L</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup><msup><mi>L</mi><mn>4</mn></msup><mo>+</mo><mn>4</mn><mi>a</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>b</mi><mo>−</mo><mi>a</mi></mrow><mi>L</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><msup><mi>L</mi><mn>3</mn></msup><mo>+</mo><mn>6</mn><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>b</mi><mo>−</mo><mi>a</mi></mrow><mi>L</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><msup><mi>a</mi><mn>2</mn></msup><msup><mi>L</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><msup><mi>a</mi><mn>3</mn></msup><mi>L</mi></mrow><mn>12</mn></mfrac></mrow></math><span class="eq-num">(1.42)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><mfrac><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup><mi>L</mi><mo>+</mo><mn>4</mn><mi>a</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mi>L</mi><mo>+</mo><mn>6</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><msup><mi>a</mi><mn>2</mn></msup><mi>L</mi><mo>+</mo><mn>4</mn><msup><mi>a</mi><mn>3</mn></msup><mi>L</mi></mrow><mn>12</mn></mfrac></mrow></math><span class="eq-num">(1.43)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><mfrac><mrow><msup><mi>a</mi><mn>3</mn></msup><mo>+</mo><msup><mi>a</mi><mn>2</mn></msup><mi>b</mi><mo>+</mo><mi>a</mi><msup><mi>b</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>3</mn></msup></mrow><mn>12</mn></mfrac><mi>L</mi></mrow></math><span class="eq-num">(1.44)</span></div>
+<p>Na forma fatorada, pode ser apresentada como:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mn>12</mn></mfrac><mi>L</mi></mrow></math><span class="eq-num">(1.45)</span></div>
+<p>A prova real pode ser feita na conferência quando a=b que é o
+retângulo, a resposta é como esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><mfrac><msup><mi>a</mi><mn>3</mn></msup><mn>3</mn></mfrac><mi>L</mi></mrow></math><span class="eq-num">(1.46)</span></div>
+<p>Com a base menor (a) igual a zero (seria um triângulo), a fórmula
+fornece o resultado esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><mfrac><msup><mi>b</mi><mn>3</mn></msup><mn>12</mn></mfrac><mi>L</mi></mrow></math><span class="eq-num">(1.47)</span></div>
+<p>Com a base maior zerada, b=0 (triângulo para o outro lado), temos o
+resultado esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><mfrac><msup><mi>a</mi><mn>3</mn></msup><mn>12</mn></mfrac><mi>L</mi></mrow></math><span class="eq-num">(1.48)</span></div>
+<h3>Em relação ao eixo x
+baricêntrico</h3>
+<p>Para obter a inércia em x em relação ao eixo baricêntrico, usa-se a
+teoria dos eixos paralelos onde</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>g</mi></mrow></msub><mo>=</mo><msub><mi>I</mi><mi>x</mi></msub><mo>−</mo><mi>A</mi><msup><msub><mi>y</mi><mi>g</mi></msub><mn>2</mn></msup></mrow></math><span class="eq-num">(1.49)</span></div>
+<p>Substituindo a área A por (1.6), y<sub>g</sub> por (1.26) e
+I<sub>x</sub> pela forma fatorada (1.45), temos:</p>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mn>12</mn></mfrac><mi>L</mi><mo>−</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>L</mi></mrow><mn>2</mn></mfrac><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><mrow><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow></math><span class="eq-num">(1.50)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mn>12</mn></mfrac><mi>L</mi><mo>−</mo><mfrac><mrow><mi>L</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><mrow><mn>18</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math><span class="eq-num">(1.51)</span></div>
+<p>Colocando sobre denominador comum e simplificando o numerador:</p>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><mi>L</mi><mrow><mo stretchy="true" form="prefix">[</mo><mn>3</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mn>2</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow></mrow><mrow><mn>36</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math><span class="eq-num">(1.52)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><mi>L</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>4</mn></msup><mo>+</mo><mn>2</mn><msup><mi>a</mi><mn>3</mn></msup><mi>b</mi><mo>+</mo><mn>2</mn><mi>a</mi><msup><mi>b</mi><mn>3</mn></msup><mo>+</mo><msup><mi>b</mi><mn>4</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mn>36</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math><span class="eq-num">(1.53)</span></div>
+<p>A prova real pode ser feita na conferência quando a=b que é o
+retângulo, a resposta é como esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><msup><mi>a</mi><mn>3</mn></msup><mn>12</mn></mfrac><mi>L</mi></mrow></math><span class="eq-num">(1.54)</span></div>
+<p>Com a base menor (a) igual a zero (seria um triângulo), a fórmula
+fornece o resultado esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><msup><mi>b</mi><mn>3</mn></msup><mn>36</mn></mfrac><mi>L</mi></mrow></math><span class="eq-num">(1.55)</span></div>
+<p>Com a base maior zerada, b=0 (triângulo para o outro lado), temos o
+resultado esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><msup><mi>a</mi><mn>3</mn></msup><mn>36</mn></mfrac><mi>L</mi></mrow></math><span class="eq-num">(1.56)</span></div>
+<h3>Em relação ao eixo y</h3>
+<p>Para o momento de inércia em y, a forma análoga às anteriores nos
+propõe:</p>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>y</mi></msub><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi>L</mi></msubsup><mrow><msubsup><mo>∫</mo><mn>0</mn><mrow><mi>A</mi><mi>x</mi><mo>+</mo><mi>B</mi></mrow></msubsup><msup><mi>x</mi><mn>2</mn></msup><mi>d</mi><mi>y</mi></mrow><mi>d</mi><mi>x</mi></mrow></math><span class="eq-num">(1.57)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>y</mi></msub><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi>L</mi></msubsup><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false" form="prefix">[</mo><mi>y</mi><msubsup><mo stretchy="false" form="postfix">]</mo><mn>0</mn><mrow><mi>A</mi><mi>x</mi><mo>+</mo><mi>B</mi></mrow></msubsup><mi>d</mi><mi>x</mi></mrow></math><span class="eq-num">(1.58)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>y</mi></msub><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi>L</mi></msubsup><msup><mi>x</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mi>x</mi><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>d</mi><mi>x</mi></mrow></math><span class="eq-num">(1.59)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>y</mi></msub><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi>L</mi></msubsup><mrow><mi>A</mi><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mi>B</mi><msup><mi>x</mi><mn>2</mn></msup></mrow><mi>d</mi><mi>x</mi></mrow></math><span class="eq-num">(1.60)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>y</mi></msub><mo>=</mo><msubsup><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><mrow><mi>A</mi><msup><mi>x</mi><mn>4</mn></msup></mrow><mn>4</mn></mfrac><mo>+</mo><mfrac><mrow><mi>B</mi><msup><mi>x</mi><mn>3</mn></msup></mrow><mn>3</mn></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><mn>0</mn><mi>L</mi></msubsup></mrow></math><span class="eq-num">(1.61)</span></div>
+<p>Substituindo os limites, e depois A por (1.30) e B por (1.32),
+temos:</p>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>y</mi></msub><mo>=</mo><mfrac><mrow><mi>A</mi><msup><mi>L</mi><mn>4</mn></msup></mrow><mn>4</mn></mfrac><mo>+</mo><mfrac><mrow><mi>B</mi><msup><mi>L</mi><mn>3</mn></msup></mrow><mn>3</mn></mfrac></mrow></math><span class="eq-num">(1.62)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>y</mi></msub><mo>=</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><msup><mi>L</mi><mn>3</mn></msup></mrow><mn>4</mn></mfrac><mo>+</mo><mfrac><mrow><mi>a</mi><msup><mi>L</mi><mn>3</mn></msup></mrow><mn>3</mn></mfrac></mrow></math><span class="eq-num">(1.63)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mi>y</mi></msub><mo>=</mo><mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mn>3</mn><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>12</mn></mfrac><msup><mi>L</mi><mn>3</mn></msup></mrow></math><span class="eq-num">(1.64)</span></div>
+<p>A prova real pode ser feita na conferência quando a=b que é o
+retângulo, a resposta é como esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mi>y</mi></msub><mo>=</mo><mfrac><mrow><mi>a</mi><msup><mi>L</mi><mn>3</mn></msup></mrow><mn>3</mn></mfrac></mrow></math><span class="eq-num">(1.65)</span></div>
+<p>Com a base menor (a) igual a zero (seria um triângulo), a fórmula
+fornece o resultado esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mi>y</mi></msub><mo>=</mo><mfrac><mrow><mi>b</mi><msup><mi>L</mi><mn>3</mn></msup></mrow><mn>4</mn></mfrac></mrow></math><span class="eq-num">(1.66)</span></div>
+<p>Com a base maior zerada, b=0 (triângulo para o outro lado), temos o
+resultado esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mi>y</mi></msub><mo>=</mo><mfrac><mrow><mi>a</mi><msup><mi>L</mi><mn>3</mn></msup></mrow><mn>12</mn></mfrac></mrow></math><span class="eq-num">(1.67)</span></div>
+<h3>Em relação ao eixo y
+baricêntrico</h3>
+<p>Para obter a inércia em y em relação ao eixo baricêntrico, usa-se
+novamente a teoria dos eixos paralelos:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><msub><mi>I</mi><mi>y</mi></msub><mo>−</mo><mi>A</mi><msup><msub><mi>x</mi><mi>g</mi></msub><mn>2</mn></msup></mrow></math><span class="eq-num">(1.68)</span></div>
+<p>Substituindo a área A por (1.6), x<sub>g</sub> por (1.17) e
+I<sub>y</sub> por (1.64), temos:</p>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mn>3</mn><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>12</mn></mfrac><msup><mi>L</mi><mn>3</mn></msup><mo>−</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>L</mi></mrow><mn>2</mn></mfrac><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mn>2</mn><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>L</mi></mrow><mrow><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow></math><span class="eq-num">(1.69)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mn>3</mn><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>12</mn></mfrac><msup><mi>L</mi><mn>3</mn></msup><mo>−</mo><mfrac><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mn>2</mn><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><msup><mi>L</mi><mn>3</mn></msup></mrow><mrow><mn>18</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math><span class="eq-num">(1.70)</span></div>
+<p>Colocando sobre denominador comum e simplificando o numerador:</p>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mi>L</mi><mn>3</mn></msup><mrow><mo stretchy="true" form="prefix">[</mo><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mn>3</mn><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mn>2</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mn>2</mn><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow></mrow><mrow><mn>36</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math><span class="eq-num">(1.71)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mi>L</mi><mn>3</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mn>36</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math><span class="eq-num">(1.72)</span></div>
+<p>A prova real pode ser feita na conferência quando a=b que é o
+retângulo, a resposta é como esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mi>a</mi><mn>12</mn></mfrac><msup><mi>L</mi><mn>3</mn></msup></mrow></math><span class="eq-num">(1.73)</span></div>
+<p>Com a base menor (a) igual a zero (seria um triângulo), a fórmula
+fornece o resultado esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mi>b</mi><mn>36</mn></mfrac><msup><mi>L</mi><mn>3</mn></msup></mrow></math><span class="eq-num">(1.74)</span></div>
+<p>Com a base maior zerada, b=0 (triângulo para o outro lado), temos o
+resultado esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mi>a</mi><mn>36</mn></mfrac><msup><mi>L</mi><mn>3</mn></msup></mrow></math><span class="eq-num">(1.75)</span></div>
+<h2>Produto de inércia</h2>
+<h3>Em relação aos eixos
+da origem definidos</h3>
+<p>Para o produto de inércia, de forma análoga temos</p>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi>L</mi></msubsup><mrow><msubsup><mo>∫</mo><mn>0</mn><mrow><mi>A</mi><mi>x</mi><mo>+</mo><mi>B</mi></mrow></msubsup><mrow><mi>x</mi><mi>y</mi><mi>d</mi><mi>y</mi></mrow><mi>d</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.76)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi>L</mi></msubsup><mrow><mi>x</mi><msubsup><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><msup><mi>y</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><mn>0</mn><mrow><mi>A</mi><mi>x</mi><mo>+</mo><mi>B</mi></mrow></msubsup><mi>d</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.77)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi>L</mi></msubsup><mrow><mi>x</mi><mfrac><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mi>x</mi><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mn>2</mn></mfrac><mi>d</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.78)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi>L</mi></msubsup><mrow><mi>x</mi><mfrac><mrow><msup><mi>A</mi><mn>2</mn></msup><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>A</mi><mi>B</mi><mi>x</mi><mo>+</mo><msup><mi>B</mi><mn>2</mn></msup></mrow><mn>2</mn></mfrac><mi>d</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.79)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msubsup><mo>∫</mo><mn>0</mn><mi>L</mi></msubsup><mrow><msup><mi>A</mi><mn>2</mn></msup><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>2</mn><mi>A</mi><mi>B</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>B</mi><mn>2</mn></msup><mi>x</mi><mi>d</mi><mi>x</mi></mrow></mrow></math><span class="eq-num">(1.80)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msubsup><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><mrow><msup><mi>A</mi><mn>2</mn></msup><msup><mi>x</mi><mn>4</mn></msup></mrow><mn>4</mn></mfrac><mo>+</mo><mfrac><mrow><mn>2</mn><mi>A</mi><mi>B</mi><msup><mi>x</mi><mn>3</mn></msup></mrow><mn>3</mn></mfrac><mo>+</mo><mfrac><mrow><msup><mi>B</mi><mn>2</mn></msup><msup><mi>x</mi><mn>2</mn></msup></mrow><mn>2</mn></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><mn>0</mn><mi>L</mi></msubsup></mrow></math><span class="eq-num">(1.81)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><mrow><msup><mi>A</mi><mn>2</mn></msup><msup><mi>L</mi><mn>4</mn></msup></mrow><mn>4</mn></mfrac><mo>+</mo><mfrac><mrow><mn>2</mn><mi>A</mi><mi>B</mi><msup><mi>L</mi><mn>3</mn></msup></mrow><mn>3</mn></mfrac><mo>+</mo><mfrac><mrow><msup><mi>B</mi><mn>2</mn></msup><msup><mi>L</mi><mn>2</mn></msup></mrow><mn>2</mn></mfrac><mo stretchy="true" form="postfix">]</mo></mrow></mrow></math><span class="eq-num">(1.82)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>b</mi><mo>−</mo><mi>a</mi></mrow><mi>L</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><msup><mi>L</mi><mn>4</mn></msup></mrow><mn>4</mn></mfrac><mo>+</mo><mfrac><mrow><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>b</mi><mo>−</mo><mi>a</mi></mrow><mi>L</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>a</mi><msup><mi>L</mi><mn>3</mn></msup></mrow><mn>3</mn></mfrac><mo>+</mo><mfrac><mrow><msup><mi>a</mi><mn>2</mn></msup><msup><mi>L</mi><mn>2</mn></msup></mrow><mn>2</mn></mfrac><mo stretchy="true" form="postfix">]</mo></mrow></mrow></math><span class="eq-num">(1.83)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><mfrac><msup><mi>L</mi><mn>2</mn></msup><mn>2</mn></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mn>4</mn></mfrac><mo>+</mo><mfrac><mrow><mn>2</mn><mi>a</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mn>3</mn></mfrac><mo>+</mo><mfrac><msup><mi>a</mi><mn>2</mn></msup><mn>2</mn></mfrac><mo stretchy="true" form="postfix">]</mo></mrow></mrow></math><span class="eq-num">(1.84)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><mfrac><msup><mi>L</mi><mn>2</mn></msup><mn>2</mn></mfrac><mfrac><mrow><mn>3</mn><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>+</mo><mn>8</mn><mi>a</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mn>6</mn><msup><mi>a</mi><mn>2</mn></msup></mrow><mn>12</mn></mfrac></mrow></math><span class="eq-num">(1.85)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mi>L</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><msup><mi>b</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>a</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mn>24</mn></mfrac></mrow></math><span class="eq-num">(1.86)</span></div>
+<p>A prova real pode ser feita na conferência quando a=b que é o
+retângulo, a resposta é como esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mi>a</mi><mn>2</mn></msup><msup><mi>L</mi><mn>2</mn></msup></mrow><mn>4</mn></mfrac></mrow></math><span class="eq-num">(1.87)</span></div>
+<p>Com a base menor (a) igual a zero (seria um triângulo), a fórmula
+fornece o resultado esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mi>b</mi><mn>2</mn></msup><msup><mi>L</mi><mn>2</mn></msup></mrow><mn>8</mn></mfrac></mrow></math><span class="eq-num">(1.88)</span></div>
+<p>Com a base maior zerada, b=0 (triângulo para o outro lado), temos o
+resultado esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mi>a</mi><mn>2</mn></msup><msup><mi>L</mi><mn>2</mn></msup></mrow><mn>24</mn></mfrac></mrow></math><span class="eq-num">(1.89)</span></div>
+<h3>Em relação ao baricentro</h3>
+<p>Para obter o produto de inércia em relação aos eixos baricêntricos,
+usa-se novamente a teoria dos eixos paralelos:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>−</mo><mi>A</mi><msub><mi>x</mi><mi>g</mi></msub><msub><mi>y</mi><mi>g</mi></msub></mrow></math><span class="eq-num">(1.90)</span></div>
+<p>Substituindo a área A por (1.6), x<sub>g</sub> por (1.17),
+y<sub>g</sub> por (1.26) e I<sub>xy</sub> por (1.86), temos:</p>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mi>L</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><mn>3</mn><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mn>24</mn></mfrac><mo>−</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>L</mi></mrow><mn>2</mn></mfrac><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mn>2</mn><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>L</mi></mrow><mrow><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mfrac><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><mrow><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math><span class="eq-num">(1.91)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mi>L</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><mn>3</mn><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mn>24</mn></mfrac><mo>−</mo><mfrac><mrow><msup><mi>L</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mn>2</mn><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mn>18</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math><span class="eq-num">(1.92)</span></div>
+<p>Colocando sobre denominador comum e simplificando o numerador:</p>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mi>L</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">[</mo><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><mn>3</mn><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mn>4</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mn>2</mn><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mrow><mrow><mn>72</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math><span class="eq-num">(1.93)</span></div>
+<div class="equacao"><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mi>L</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><msup><mi>a</mi><mn>3</mn></msup><mo>−</mo><mn>3</mn><msup><mi>a</mi><mn>2</mn></msup><mi>b</mi><mo>+</mo><mn>3</mn><mi>a</mi><msup><mi>b</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>3</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mn>72</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math><span class="eq-num">(1.94)</span></div>
+<p>Que pode ser apresentada na forma fatorada:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mi>L</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mn>72</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math><span class="eq-num">(1.95)</span></div>
+<p>A prova real pode ser feita na conferência quando a=b que é o
+retângulo; por simetria o produto de inércia baricêntrico é nulo, como
+esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mn>0</mn></mrow></math><span class="eq-num">(1.96)</span></div>
+<p>Com a base menor (a) igual a zero (seria um triângulo), a fórmula
+fornece o resultado esperado:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><msup><mi>b</mi><mn>2</mn></msup><mn>72</mn></mfrac><msup><mi>L</mi><mn>2</mn></msup></mrow></math><span class="eq-num">(1.97)</span></div>
+<p>Com a base maior zerada, b=0 (triângulo para o outro lado), temos o
+resultado esperado, com sinal oposto:</p>
+<div class="equacao"><math display="block"><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mo>−</mo><mfrac><msup><mi>a</mi><mn>2</mn></msup><mn>72</mn></mfrac><msup><mi>L</mi><mn>2</mn></msup></mrow></math><span class="eq-num">(1.98)</span></div>
+<h2>Resumo das equações
+deduzidas</h2>
+<div class="tabela-rolagem"><table class="tabela">
+<thead>
+<tr>
+<th><strong>Grandeza</strong></th>
+<th><strong>Expressão</strong></th>
+<th><strong>Equação</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Área</td>
+<td><math><mrow><mi>A</mi><mo>=</mo><mfrac><mrow><mi>b</mi><mo>+</mo><mi>a</mi></mrow><mn>2</mn></mfrac><mi>L</mi></mrow></math></td>
+<td>(1.6)</td>
+</tr>
+<tr>
+<td>Coordenada x do baricentro</td>
+<td><math><mrow><msub><mi>x</mi><mi>g</mi></msub><mo>=</mo><mfrac><mrow><mi>a</mi><mo>+</mo><mn>2</mn><mi>b</mi></mrow><mrow><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mi>L</mi></mrow></math></td>
+<td>(1.17)</td>
+</tr>
+<tr>
+<td>Coordenada y do baricentro</td>
+<td><math><mrow><msub><mi>y</mi><mi>g</mi></msub><mo>=</mo><mfrac><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><mrow><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math></td>
+<td>(1.26)</td>
+</tr>
+<tr>
+<td>Momento de inércia em relação ao eixo x</td>
+<td><math><mrow><msub><mi>I</mi><mi>x</mi></msub><mo>=</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mn>12</mn></mfrac><mi>L</mi></mrow></math></td>
+<td>(1.45)</td>
+</tr>
+<tr>
+<td>Momento de inércia em x baricêntrico</td>
+<td><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><mi>L</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>4</mn></msup><mo>+</mo><mn>2</mn><msup><mi>a</mi><mn>3</mn></msup><mi>b</mi><mo>+</mo><mn>2</mn><mi>a</mi><msup><mi>b</mi><mn>3</mn></msup><mo>+</mo><msup><mi>b</mi><mn>4</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mn>36</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math></td>
+<td>(1.53)</td>
+</tr>
+<tr>
+<td>Momento de inércia em relação ao eixo y</td>
+<td><math><mrow><msub><mi>I</mi><mi>y</mi></msub><mo>=</mo><mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mn>3</mn><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>12</mn></mfrac><msup><mi>L</mi><mn>3</mn></msup></mrow></math></td>
+<td>(1.64)</td>
+</tr>
+<tr>
+<td>Momento de inércia em y baricêntrico</td>
+<td><math><mrow><msub><mi>I</mi><mrow><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mi>L</mi><mn>3</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mn>36</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math></td>
+<td>(1.72)</td>
+</tr>
+<tr>
+<td>Produto de inércia</td>
+<td><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mi>L</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><msup><mi>b</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>a</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mn>24</mn></mfrac></mrow></math></td>
+<td>(1.86)</td>
+</tr>
+<tr>
+<td>Produto de inércia baricêntrico</td>
+<td><math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi><mi>g</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mi>L</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn><mi>a</mi><mi>b</mi><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mn>72</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow></math></td>
+<td>(1.95)</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Conclusão</h2>
+<p>Foram deduzidas, para o trapézio retângulo de bases a e b e largura
+L, as expressões da área, das coordenadas do baricentro, dos momentos de
+inércia em relação aos eixos x e y e aos eixos baricêntricos, e dos
+produtos de inércia. Todas as fórmulas foram conferidas nos casos
+particulares do retângulo (a=b) e dos triângulos (a=0 e b=0), com
+resultados coerentes. Com elas é possível obter diretamente a resultante
+e seu ponto de aplicação, sem a decomposição em retângulo e triângulo.
+Observa-se ainda que o produto de inércia baricêntrico só se anula para
+a=b, isto é, quando há simetria.</p>
+
+        <a class="voltar" href="../artigos.html">← Voltar aos artigos</a>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div><strong style="color:#fff">Beltrão Engenharia de Estruturas</strong><br>Projetos estruturais em concreto armado e aço</div>
+      <div><a href="mailto:alexandre@beltrao.com.br">alexandre@beltrao.com.br</a><br>© <span id="ano">2026</span> Alexandre Nasi Beltrão</div>
+    </div>
+  </footer>
+  <script src="../js/site.js"></script>
+</body>
+</html>

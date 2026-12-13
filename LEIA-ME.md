@@ -28,8 +28,6 @@ Salve sempre em UTF-8.
 
 ## Publicar um artigo
 
-A aba Artigos está escondida enquanto não houver artigos. Para reativar, apague `class="oculto"` do item Artigos no menu de todas as páginas .html (procure por `li class="oculto"`).
-
 1. Em `artigos/`, copie `modelo-texto.html` (ou `modelo-poesia.html`) com um nome novo, ex.: `artigos/numero-de-ouro.html`.
 2. Troque título, data, categoria e o texto.
    Na poesia, cada estrofe fica num `<p class="poema">` e as quebras de linha ficam como digitadas.

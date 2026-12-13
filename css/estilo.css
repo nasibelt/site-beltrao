@@ -145,3 +145,14 @@ h3{color:var(--azul-escuro);margin:0 0 8px;font-size:1.15rem}
 .acoes-manual{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin:8px 0 24px}
 .cartao .link-ajuda{margin-left:14px}
 @media (max-width:600px){.manual .sumario ul{columns:1}}
+
+/* Artigos com equações, figuras e tabelas */
+.equacao{display:flex;align-items:center;gap:12px;margin:14px 0;overflow-x:auto}
+.equacao math{flex:1;font-size:1.15em}
+.eq-num{color:#596070;font-size:.9rem;white-space:nowrap}
+.figura{margin:20px 0;text-align:center}
+.figura img{display:inline-block;max-width:100%;width:520px}
+.tabela-rolagem{overflow-x:auto;margin:16px 0}
+.tabela{border-collapse:collapse;width:100%}
+.tabela th,.tabela td{border:1px solid #d9dde3;padding:8px 10px;text-align:left;vertical-align:middle}
+.tabela th{background:#eef0f3}
