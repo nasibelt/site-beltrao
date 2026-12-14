@@ -52,6 +52,8 @@ Programas com mais de 25 MB (como o instalador do Septk) não vão na pasta `dow
 
 Em `contato.html` há um bloco pronto do Instagram, escondido. Troque `SEU_PERFIL` pelo perfil e apague `oculto` em `class="oculto"`.
 
+Ao ativar o Instagram ou incluir um formulário no site, atualize também a política de privacidade (`privacidade.html`): o que é coletado e a data da última atualização.
+
 ## Publicar na internet (Cloudflare Pages, gratuito)
 
 1. Crie uma conta em https://dash.cloudflare.com.
