@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.2" viewBox="3217 9039 14522 11632" preserveAspectRatio="xMidYMid" fill-rule="evenodd" stroke-width="28.222" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" xmlns:ooo="http://xml.openoffice.org/svg/export" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:presentation="http://sun.com/xmlns/staroffice/presentation" xmlns:smil="http://www.w3.org/2001/SMIL20/" xmlns:anim="urn:oasis:names:tc:opendocument:xmlns:animation:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xml:space="preserve">
+ <defs class="ClipPathGroup">
+  <clipPath id="presentation_clip_path" clipPathUnits="userSpaceOnUse">
+   <rect x="0" y="0" width="21000" height="29700"/>
+  </clipPath>
+  <clipPath id="presentation_clip_path_shrink" clipPathUnits="userSpaceOnUse">
+   <rect x="21" y="29" width="20958" height="29641"/>
+  </clipPath>
+ </defs>
+ <defs class="TextShapeIndex">
+  <g ooo:slide="id1" ooo:id-list="id3"/>
+ </defs>
+ 
+ <g>
+  <g id="id2" class="Master_Slide">
+   <g id="bg-id2" class="Background"/>
+   <g id="bo-id2" class="BackgroundObjects"/>
+  </g>
+ </g>
+ <g class="SlideGroup">
+  <g>
+   <g id="container-id1">
+    <g id="id1" class="Slide">
+     <g class="Page">
+      <g class="Graphic">
+       <g id="id3">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1000" y="9188" width="19000" height="11324"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 6079,17370 L 15542,11690 15056,10878 5592,16559 6079,17370 Z"/>
+        <path fill="none" stroke="rgb(128,128,128)" d="M 4186,14124 L 16948,14124"/>
+        <path fill="none" stroke="rgb(128,128,128)" d="M 10567,18545 L 10567,9703"/>
+        <path fill="rgb(0,255,255)" stroke="none" d="M 10567,9703 L 10642,10033 10492,10033 10567,9703 Z"/>
+        <path fill="rgb(0,255,255)" stroke="none" d="M 16948,14124 L 16619,14200 16619,14049 16948,14124 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 17170,14266 L 17319,14077"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 17319,14266 L 17170,14077"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 10525,9261 L 10606,9450 10687,9261"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 10606,9450 L 10566,9531 10552,9544 10512,9544"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 6372,17858 L 7924,20447"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 15834,12177 L 17387,14766"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 7731,20121 L 17191,14442"/>
+        <path fill="none" stroke="rgb(255,0,255)" d="M 7781,20136 L 7716,20174 7677,20109 7742,20070 7781,20136 Z"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 7729,20123 L 7405,20317"/>
+        <path fill="none" stroke="rgb(255,0,255)" d="M 17140,14428 L 17205,14390 17244,14455 17179,14493 17140,14428 Z"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 17192,14441 L 17516,14246"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="6079" y1="17370" x2="6079" y2="17370"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="15542" y1="11690" x2="15542" y2="11690"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="17192" y1="14441" x2="17192" y2="14441"/>
+        <path fill="none" stroke="rgb(0,0,255)" d="M 12150,16921 L 12295,17165 12435,17081"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 5106,16851 L 3440,17851"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 5592,17663 L 3928,18663"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 3766,17657 L 4251,18466"/>
+        <path fill="none" stroke="rgb(255,0,255)" d="M 3752,17708 L 3713,17642 3779,17604 3817,17669 3752,17708 Z"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 3765,17655 L 3570,17331"/>
+        <path fill="none" stroke="rgb(255,0,255)" d="M 4265,18416 L 4304,18481 4239,18520 4199,18454 4265,18416 Z"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 4252,18468 L 4447,18793"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="5592" y1="16559" x2="5592" y2="16559"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="6079" y1="17370" x2="6079" y2="17370"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="4252" y1="18468" x2="4252" y2="18468"/>
+        <path fill="none" stroke="rgb(0,0,255)" d="M 4411,17820 L 4167,17966"/>
+        <path fill="none" stroke="rgb(0,0,255)" d="M 4362,17739 L 4460,17901"/>
+        <path fill="none" stroke="rgb(0,0,0)" d="M 12918,12561 L 13080,12464 12983,12302 12821,12399 12918,12561 Z"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 13210,13049 L 13749,13948"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 13372,12951 L 13912,13850"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 13552,13624 L 13552,13626"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 13718,13525 L 13720,13524"/>
+        <path fill="none" stroke="rgb(0,0,255)" d="M 13748,13005 L 13894,13248"/>
+        <path fill="none" stroke="rgb(0,0,255)" d="M 13817,13120 L 13780,13112 13750,13114 13715,13134 13699,13160 13690,13198 13699,13239 13712,13262 13745,13290 13782,13299 13813,13297 13847,13277 13864,13250 13873,13213"/>
+        <path fill="none" stroke="rgb(0,0,255)" d="M 13975,13200 L 13829,12956"/>
+        <path fill="none" stroke="rgb(255,0,255)" d="M 13503,13610 L 13567,13572 13607,13636 13541,13675 13503,13610 Z"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 13555,13623 L 13879,13429"/>
+        <path fill="none" stroke="rgb(255,0,255)" d="M 13769,13539 L 13704,13578 13665,13513 13730,13473 13769,13539 Z"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="12918" y1="12561" x2="12918" y2="12561"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="13080" y1="12464" x2="13080" y2="12464"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="13717" y1="13525" x2="13717" y2="13525"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 13717,13525 L 13392,13721"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 12333,12691 L 11171,13389"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 12431,12854 L 11269,13552"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 11495,13193 L 11494,13191"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 11594,13358 L 11596,13360"/>
+        <path fill="none" stroke="rgb(0,0,255)" d="M 11990,13305 L 11747,13451"/>
+        <path fill="none" stroke="rgb(0,0,255)" d="M 11875,13375 L 11884,13338 11882,13307 11861,13273 11835,13256 11798,13247 11756,13256 11733,13270 11705,13303 11696,13340 11698,13370 11719,13405 11745,13422 11782,13430"/>
+        <path fill="none" stroke="rgb(0,0,255)" d="M 12060,13422 L 11863,13540 11835,13572 11838,13602 11851,13626"/>
+        <path fill="none" stroke="rgb(0,0,255)" d="M 11958,13435 L 12007,13516"/>
+        <path fill="none" stroke="rgb(255,0,255)" d="M 11509,13142 L 11548,13207 11483,13246 11444,13181 11509,13142 Z"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 11496,13194 L 11691,13519"/>
+        <path fill="none" stroke="rgb(255,0,255)" d="M 11580,13409 L 11542,13343 11607,13304 11646,13370 11580,13409 Z"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="12821" y1="12399" x2="12821" y2="12399"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="12918" y1="12561" x2="12918" y2="12561"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="11593" y1="13357" x2="11593" y2="13357"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 11593,13357 L 11399,13032"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 10032,13231 L 9001,11512"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 12530,11731 L 11499,10012"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 9197,11836 L 11693,10338"/>
+        <path fill="none" stroke="rgb(255,0,255)" d="M 9247,11850 L 9183,11889 9144,11823 9208,11785 9247,11850 Z"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 9196,11837 L 8871,12032"/>
+        <path fill="none" stroke="rgb(255,0,255)" d="M 11642,10323 L 11707,10285 11746,10350 11681,10389 11642,10323 Z"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 11695,10337 L 12019,10142"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="10323" y1="13718" x2="10323" y2="13718"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="12822" y1="12218" x2="12822" y2="12218"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="11695" y1="10337" x2="11695" y2="10337"/>
+        <path fill="none" stroke="rgb(0,0,255)" d="M 10349,10928 L 10204,10684"/>
+        <path fill="none" stroke="rgb(128,128,128)" d="M 5835,16965 L 15299,11284"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 13518,12091 L 14533,11481"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 13634,12283 L 14648,11674"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 14207,11675 L 14206,11673"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 14325,11871 L 14325,11872"/>
+        <path fill="none" stroke="rgb(255,0,255)" d="M 14221,11624 L 14260,11690 14195,11729 14156,11663 14221,11624 Z"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 14208,11677 L 14403,12001"/>
+        <path fill="none" stroke="rgb(255,0,255)" d="M 14310,11922 L 14271,11856 14336,11817 14375,11882 14310,11922 Z"/>
+        <path fill="none" stroke="rgb(204,102,102)" d="M 14323,11869 L 14128,11545"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="13031" y1="12383" x2="13031" y2="12383"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="13147" y1="12576" x2="13147" y2="12576"/>
+        <line fill="rgb(204,102,102)" stroke="rgb(204,102,102)" x1="14323" y1="11869" x2="14323" y2="11869"/>
+        <path fill="none" stroke="rgb(0,0,255)" d="M 14662,11520 L 14464,11638 14436,11671 14438,11700 14453,11724"/>
+        <path fill="none" stroke="rgb(0,0,255)" d="M 14559,11533 L 14608,11614"/>
+        <path fill="none" stroke="rgb(128,128,128)" d="M 12536,14122 L 12532,13990 12518,13857 12496,13727 12465,13599 12425,13472 12377,13348 12321,13228 12256,13112"/>
+        <path fill="none" stroke="rgb(255,0,255)" d="M 12574,14086 L 12574,14162 12499,14162 12499,14086 12574,14086 Z"/>
+        <path fill="none" stroke="rgb(128,128,128)" d="M 12536,14124 L 12536,14503"/>
+        <path fill="none" stroke="rgb(255,0,255)" d="M 12243,13162 L 12204,13097 12268,13059 12308,13124 12243,13162 Z"/>
+        <path fill="none" stroke="rgb(128,128,128)" d="M 12256,13110 L 12062,12785"/>
+        <line fill="rgb(128,128,128)" stroke="rgb(128,128,128)" x1="12504" y1="13771" x2="12504" y2="13771"/>
+        <line fill="rgb(128,128,128)" stroke="rgb(128,128,128)" x1="4186" y1="14124" x2="4186" y2="14124"/>
+        <line fill="rgb(128,128,128)" stroke="rgb(128,128,128)" x1="5835" y1="16965" x2="5835" y2="16965"/>
+        <line fill="rgb(128,128,128)" stroke="rgb(128,128,128)" x1="15299" y1="11284" x2="15299" y2="11284"/>
+        <line fill="rgb(128,128,128)" stroke="rgb(128,128,128)" x1="16948" y1="14124" x2="16948" y2="14124"/>
+        <path fill="none" stroke="rgb(0,0,255)" d="M 12848,13577 L 12665,13627"/>
+        <path fill="none" stroke="rgb(0,0,255)" d="M 12808,13587 L 12827,13554 12833,13525 12822,13485 12802,13463 12769,13444 12726,13442 12700,13449 12664,13473 12645,13506 12640,13535 12651,13575 12671,13597 12704,13616"/>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
