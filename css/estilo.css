@@ -156,3 +156,10 @@ h3{color:var(--azul-escuro);margin:0 0 8px;font-size:1.15rem}
 .tabela{border-collapse:collapse;width:100%}
 .tabela th,.tabela td{border:1px solid #d9dde3;padding:8px 10px;text-align:left;vertical-align:middle}
 .tabela th{background:#eef0f3}
+.figura-dupla{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:20px 0}
+.figura-dupla figure{margin:0;text-align:center;flex:0 1 auto;max-width:calc(50% - 8px)}
+.figura-dupla img{display:block;max-width:100%;height:auto}
+.figura-dupla figcaption,.figura figcaption{font-size:.9em;color:#555;margin-top:6px}
+.nota-atual{margin:28px 0 8px;padding:16px 20px;background:#eef2f9;border-left:4px solid #1c3d7a;border-radius:4px}
+.nota-atual p{margin:0 0 10px}
+.nota-atual p:last-child{margin-bottom:0}
