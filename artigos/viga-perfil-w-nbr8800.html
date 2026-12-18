@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Viga biapoiada em perfil W pela nova NBR 8800 | Beltrão Engenharia de Estruturas</title>
+  <meta name="description" content="Exemplo resolvido passo a passo de uma viga de aço biapoiada em perfil W pela ABNT NBR 8800:2024, com destaque para o que mudou em relação à edição de 2008.">
+  <link rel="icon" href="../imagens/logo.png" type="image/png">
+  <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <a class="marca" href="../index.html">
+        <img src="../imagens/logo.png" alt="" width="48" height="48">
+        <div><strong>Beltrão</strong><span>Engenharia de Estruturas</span></div>
+      </a>
+      <button class="botao-menu" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="../sobre.html">Sobre</a></li>
+        <li><a href="../servicos.html">Serviços</a></li>
+        <li><a href="../obras.html">Obras</a></li>
+        <li><a href="../artigos.html" aria-current="page">Artigos</a></li>
+        <li><a href="../downloads.html">Downloads</a></li>
+        <li><a href="../contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="secao">
+      <article class="container artigo">
+        <span class="etiqueta">Engenharia</span>
+        <h1>Viga biapoiada em perfil W pela nova NBR 8800</h1>
+        <p class="meta">Alexandre Nasi Beltrão · <time datetime="2026-12-17">17 de dezembro de 2026</time></p>
+
+<p class="subtitulo">Exemplo resolvido passo a passo, com destaque para o que mudou da edição de 2008 para a de 2024</p>
+<p>Este exemplo dimensiona uma viga de aço simples, biapoiada e com
+carga uniforme, do jeito que se aprende na escola de engenharia:
+esquema, esforços, perfil e verificações. A diferença está na norma. A
+ABNT NBR 8800:2024 substituiu a edição de 2008 e alterou justamente o
+cálculo da flambagem lateral com torção, que governa esta viga.</p>
+<p>Os quadros <strong>O QUE MUDOU</strong> mostram cada novidade no
+ponto em que ela entra na conta.</p>
+<div class="destaque-resultado"><p><strong>Resultado em uma linha:</strong> o W 360 × 51,0 atende com
+83 % de aproveitamento. Pela edição de 2008, a mesma viga teria 78 %: a
+nova regra reduziu em 7 % o momento resistente deste caso.</p></div>
+<h2>1. O problema</h2>
+<p>Uma viga de piso de escritório tem vão de 4,50 m e recebe lajes
+alveolares dos dois lados. Cada laje tem 6,00 m de vão, portanto a faixa
+de carga da viga é de 6,00 m. As lajes se apoiam em cantoneiras soldadas
+à alma, na semialtura do perfil. O aço é o ASTM A572 grau 50.</p>
+<figure class="figura"><img src="../imagens/artigos/viga-w-1.png" alt="Figura 1 – Esquema estrutural e carregamento"><figcaption>Figura 1 – Esquema estrutural e carregamento</figcaption></figure>
+<figure class="figura"><img src="../imagens/artigos/viga-w-2.png" alt="Figura 2 – Corte transversal à viga: as lajes vencem 6,00 m e se apoiam nela, na semialtura do perfil"><figcaption>Figura 2 – Corte transversal à viga: as lajes vencem 6,00 m e se
+apoiam nela, na semialtura do perfil</figcaption></figure>
+<p><strong>Hipóteses do exemplo</strong></p>
+<ul>
+<li>A viga só tem contenção lateral nos apoios. O travamento que a laje
+daria é desprezado, a favor da segurança e para que a flambagem lateral
+apareça no cálculo.</li>
+<li>As duas lajes são iguais e carregadas ao mesmo tempo, sem torção na
+viga.</li>
+<li>As ligações nos apoios são feitas pela alma e não fazem parte do
+exemplo.</li>
+</ul>
+<div class="quadro-atencao"><p><strong>Por que insistir na semialtura?</strong> As expressões de
+C<sub>b</sub> da norma valem para carga aplicada nessa altura. Carga
+gravitacional acima dela, na mesa superior e sem travamento, empurra a
+viga para o tombamento. Nesse caso, a norma pede análise de estabilidade
+elástica ou outro procedimento reconhecido (5.4.2.3).</p></div>
+<h2>2. Dados do perfil e do aço</h2>
+<figure class="figura"><img src="../imagens/artigos/viga-w-3.png" alt="Figura 3 – Seção do W 360 × 51,0"><figcaption>Figura 3 – Seção do W 360 × 51,0</figcaption></figure>
+<div class="tabela-rolagem"><table class="tabela">
+<caption>Tabela 1 – Propriedades geométricas (tabela de perfis laminados)</caption>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Propriedade</strong></th>
+<th style="text-align: right;"><strong>Valor</strong></th>
+<th style="text-align: left;"><strong>Propriedade</strong></th>
+<th style="text-align: right;"><strong>Valor</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Área, A</td>
+<td style="text-align: right;">64,8 cm²</td>
+<td style="text-align: left;">Inércia, I<sub>y</sub></td>
+<td style="text-align: right;">968 cm⁴</td>
+</tr>
+<tr>
+<td style="text-align: left;">Inércia, I<sub>x</sub></td>
+<td style="text-align: right;">14 222 cm⁴</td>
+<td style="text-align: left;">Raio de giração, r<sub>y</sub></td>
+<td style="text-align: right;">3,87 cm</td>
+</tr>
+<tr>
+<td style="text-align: left;">Módulo elástico, W<sub>x</sub></td>
+<td style="text-align: right;">801,2 cm³</td>
+<td style="text-align: left;">Constante de torção, J</td>
+<td style="text-align: right;">24,65 cm⁴</td>
+</tr>
+<tr>
+<td style="text-align: left;">Módulo plástico, Z<sub>x</sub></td>
+<td style="text-align: right;">899,5 cm³</td>
+<td style="text-align: left;">Altura plana da alma, d′</td>
+<td style="text-align: right;">308 mm</td>
+</tr>
+</tbody>
+</table></div>
+<p>A constante de empenamento vem da geometria:</p>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>C</mi><mi>w</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>I</mi><mi>y</mi></msub><mspace width="0.167em"></mspace><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>d</mi><mo>−</mo><msub><mi>t</mi><mi>f</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><mn>4</mn></mfrac><mo>=</mo><mfrac><mrow><mn>968</mn><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>35,5</mn><mo>−</mo><mn>1,16</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><mn>4</mn></mfrac><mo>=</mo><mn>285</mn><mspace width="0.167em"></mspace><mn>375</mn><mspace width="0.222em"></mspace><msup><mtext mathvariant="normal">cm</mtext><mn>6</mn></msup></mrow></math>
+</div>
+<p><strong>Aço A572 grau 50:</strong>
+f<sub>y</sub> = 345 MPa = 34,5 kN/cm²; f<sub>u</sub> = 450 MPa; E = 200 000 MPa = 20 000 kN/cm². O coeficiente de ponderação do aço para
+escoamento e instabilidade é γ<sub>a1</sub> = 1,10.</p>
+<h2>3. Passo 1: cargas e
+combinação</h2>
+<div class="tabela-rolagem"><table class="tabela">
+<caption>Tabela 2 – Cargas características adotadas</caption>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Carga</strong></th>
+<th style="text-align: left;"><strong>Conta</strong></th>
+<th style="text-align: right;"><strong>Valor</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Peso próprio da viga</td>
+<td style="text-align: left;">tabela do perfil</td>
+<td style="text-align: right;">0,5 kN/m</td>
+</tr>
+<tr>
+<td style="text-align: left;">Laje, revestimento e forro</td>
+<td style="text-align: left;">4,5 kN/m² × 6,00 m</td>
+<td style="text-align: right;">27,0 kN/m</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Permanente, g</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;"><strong>27,5 kN/m</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Variável, q</strong> (uso e
+divisórias)</td>
+<td style="text-align: left;">3,0 kN/m² × 6,00 m</td>
+<td style="text-align: right;"><strong>18,0 kN/m</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Combinação última normal, com as permanentes agrupadas
+(γ<sub>g</sub> = 1,35) e uma só ação variável
+(γ<sub>q</sub> = 1,50):</p>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>w</mi><mi>d</mi></msub><mo>=</mo><mn>1,35</mn><mo>×</mo><mn>27,5</mn><mo>+</mo><mn>1,50</mn><mo>×</mo><mn>18,0</mn><mo>=</mo><mn>64,1</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN/m</mtext></mrow></math>
+</div>
+<h2>4. Passo 2: esforços
+solicitantes</h2>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>V</mi><mrow><mi>S</mi><mi>d</mi></mrow></msub><mo>=</mo><mfrac><mrow><msub><mi>w</mi><mi>d</mi></msub><mspace width="0.167em"></mspace><mi>L</mi></mrow><mn>2</mn></mfrac><mo>=</mo><mfrac><mrow><mn>64,1</mn><mo>×</mo><mn>4,50</mn></mrow><mn>2</mn></mfrac><mo>=</mo><mn>144,3</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN</mtext></mrow></math>
+</div>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>M</mi><mrow><mi>S</mi><mi>d</mi></mrow></msub><mo>=</mo><mfrac><mrow><msub><mi>w</mi><mi>d</mi></msub><mspace width="0.167em"></mspace><msup><mi>L</mi><mn>2</mn></msup></mrow><mn>8</mn></mfrac><mo>=</mo><mfrac><mrow><mn>64,1</mn><mo>×</mo><msup><mn>4,50</mn><mn>2</mn></msup></mrow><mn>8</mn></mfrac><mo>=</mo><mn>162,3</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN·m</mtext></mrow></math>
+</div>
+<figure class="figura"><img src="../imagens/artigos/viga-w-4.png" alt="Figura 4 – Diagramas de esforços de cálculo"><figcaption>Figura 4 – Diagramas de esforços de cálculo</figcaption></figure>
+<h2>5. Passo 3: flambagem local</h2>
+<p>Antes de usar a resistência plástica, confere-se se mesa e alma são
+compactas.</p>
+<p><strong>Mesa comprimida (FLM):</strong></p>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>λ</mi><mo>=</mo><mfrac><msub><mi>b</mi><mi>f</mi></msub><mrow><mn>2</mn><msub><mi>t</mi><mi>f</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mn>171</mn><mrow><mn>2</mn><mo>×</mo><mn>11,6</mn></mrow></mfrac><mo>=</mo><mn>7,4</mn><mspace width="0.222em"></mspace><mo>≤</mo><mspace width="0.222em"></mspace><msub><mi>λ</mi><mi>p</mi></msub><mo>=</mo><mn>0,38</mn><msqrt><mfrac><mi>E</mi><msub><mi>f</mi><mi>y</mi></msub></mfrac></msqrt><mo>=</mo><mn>9,1</mn></mrow></math>
+</div>
+<p><strong>Alma (FLA):</strong></p>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>λ</mi><mo>=</mo><mfrac><msup><mi>d</mi><mo>′</mo></msup><msub><mi>t</mi><mi>w</mi></msub></mfrac><mo>=</mo><mfrac><mn>308</mn><mrow><mn>7,2</mn></mrow></mfrac><mo>=</mo><mn>42,8</mn><mspace width="0.222em"></mspace><mo>≤</mo><mspace width="0.222em"></mspace><msub><mi>λ</mi><mi>p</mi></msub><mo>=</mo><mn>3,76</mn><msqrt><mfrac><mi>E</mi><msub><mi>f</mi><mi>y</mi></msub></mfrac></msqrt><mo>=</mo><mn>90,5</mn></mrow></math>
+</div>
+<p>As duas atendem. A seção pode atingir a plastificação total:</p>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>M</mi><mrow><mi>p</mi><mi>ℓ</mi></mrow></msub><mo>=</mo><msub><mi>Z</mi><mi>x</mi></msub><msub><mi>f</mi><mi>y</mi></msub><mo>=</mo><mn>899,5</mn><mo>×</mo><mn>34,5</mn><mo>=</mo><mn>31</mn><mspace width="0.167em"></mspace><mn>033</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN·cm</mtext><mo>=</mo><mn>310,3</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN·m</mtext></mrow></math>
+</div>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mfrac><msub><mi>M</mi><mrow><mi>p</mi><mi>ℓ</mi></mrow></msub><msub><mi>γ</mi><mrow><mi>a</mi><mn>1</mn></mrow></msub></mfrac><mo>=</mo><mfrac><mrow><mn>310,3</mn></mrow><mrow><mn>1,10</mn></mrow></mfrac><mo>=</mo><mn>282,1</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN·m</mtext></mrow></math>
+</div>
+<p>Esse é o teto. A norma também limita M<sub>Rd</sub> a 1,50
+W<sub>x</sub>f<sub>y</sub>/γ<sub>a1</sub> = 376,9 kN·m, que não
+governa.</p>
+<h2>6. Passo 4: flambagem
+lateral com torção (FLT)</h2>
+<p>Entre os apoios, a mesa comprimida está livre para se deslocar. Antes
+de plastificar, a viga pode sair do plano e girar.</p>
+<figure class="figura"><img src="../imagens/artigos/viga-w-5.png" alt="Figura 5 – Flambagem lateral com torção"><figcaption>Figura 5 – Flambagem lateral com torção</figcaption></figure>
+<h3>6.1 Fator C<sub>b</sub></h3>
+<p>C<sub>b</sub> mede quanto o diagrama de momentos é mais favorável que
+o momento constante. Com os momentos da Figura 4, em módulo:</p>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>C</mi><mi>b</mi></msub><mo>=</mo><mfrac><mrow><mn>12,5</mn><mspace width="0.167em"></mspace><msub><mi>M</mi><mrow><mi>m</mi><mi>á</mi><mi>x</mi></mrow></msub></mrow><mrow><mn>2,5</mn><msub><mi>M</mi><mrow><mi>m</mi><mi>á</mi><mi>x</mi></mrow></msub><mo>+</mo><mn>3</mn><msub><mi>M</mi><mi>A</mi></msub><mo>+</mo><mn>4</mn><msub><mi>M</mi><mi>B</mi></msub><mo>+</mo><mn>3</mn><msub><mi>M</mi><mi>C</mi></msub></mrow></mfrac></mrow></math>
+</div>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>C</mi><mi>b</mi></msub><mo>=</mo><mfrac><mrow><mn>12,5</mn><mo>×</mo><mn>162,3</mn></mrow><mrow><mn>2,5</mn><mo>×</mo><mn>162,3</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>121,7</mn><mo>+</mo><mn>4</mn><mo>×</mo><mn>162,3</mn><mo>+</mo><mn>3</mn><mo>×</mo><mn>121,7</mn></mrow></mfrac><mo>=</mo><mn>1,14</mn></mrow></math>
+</div>
+<aside class="quadro-mudou"><p class="quadro-titulo">O QUE MUDOU 1 – C<sub>b</sub> sem teto</p><p><strong>2008:</strong> C<sub>b</sub> limitado a 3,0.
+<strong>2024:</strong> o limite deixou de existir, e o item 5.4.2.5 abre
+caminho para obter C<sub>b</sub> por métodos mais precisos, inclusive
+por computador.</p><p><strong>Neste exemplo:</strong> nada muda, porque 1,14 está longe de
+3,0. Em viga biapoiada com carga para baixo, a fórmula não passa de
+1,67.</p></aside><h3>6.2 Parâmetros de esbeltez</h3>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>λ</mi><mo>=</mo><mfrac><msub><mi>L</mi><mi>b</mi></msub><msub><mi>r</mi><mi>y</mi></msub></mfrac><mo>=</mo><mfrac><mn>450</mn><mrow><mn>3,87</mn></mrow></mfrac><mo>=</mo><mn>116,3</mn></mrow></math>
+</div>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>λ</mi><mi>p</mi></msub><mo>=</mo><mn>1,76</mn><msqrt><mfrac><mi>E</mi><msub><mi>f</mi><mi>y</mi></msub></mfrac></msqrt><mo>=</mo><mn>42,4</mn></mrow></math>
+</div>
+<p>Momento de início do escoamento, já com a tensão residual de 0,3
+f<sub>y</sub>:</p>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>M</mi><mi>r</mi></msub><mo>=</mo><mn>0,7</mn><msub><mi>f</mi><mi>y</mi></msub><msub><mi>W</mi><mi>x</mi></msub><mo>=</mo><mn>0,7</mn><mo>×</mo><mn>34,5</mn><mo>×</mo><mn>801,2</mn><mo>=</mo><mn>19</mn><mspace width="0.167em"></mspace><mn>349</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN·cm</mtext></mrow></math>
+</div>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>β</mi><mn>1</mn></msub><mo>=</mo><mfrac><mrow><mn>0,7</mn><msub><mi>f</mi><mi>y</mi></msub><msub><mi>W</mi><mi>x</mi></msub></mrow><mrow><mi>E</mi><mspace width="0.167em"></mspace><mi>J</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>19</mn><mspace width="0.167em"></mspace><mn>349</mn></mrow><mrow><mn>20</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mn>24,65</mn></mrow></mfrac><mo>=</mo><mn>0,0392</mn><mspace width="0.222em"></mspace><msup><mtext mathvariant="normal">cm</mtext><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow></math>
+</div>
+<p>O limite λ<sub>r</sub> separa o trecho inelástico do elástico. Na
+edição de 2024, ele depende de C<sub>b</sub>:</p>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>λ</mi><mi>r</mi></msub><mo>=</mo><mfrac><mrow><mn>1,38</mn><mspace width="0.167em"></mspace><msub><mi>C</mi><mi>b</mi></msub><msqrt><mrow><msub><mi>I</mi><mi>y</mi></msub><mi>J</mi></mrow></msqrt></mrow><mrow><msub><mi>r</mi><mi>y</mi></msub><mspace width="0.167em"></mspace><mi>J</mi><mspace width="0.167em"></mspace><msub><mi>β</mi><mn>1</mn></msub></mrow></mfrac><msqrt><mrow><mn>1</mn><mo>+</mo><msqrt><mrow><mn>1</mn><mo>+</mo><mfrac><mrow><mn>27</mn><mspace width="0.167em"></mspace><msub><mi>C</mi><mi>w</mi></msub><mspace width="0.167em"></mspace><msubsup><mi>β</mi><mn>1</mn><mn>2</mn></msubsup></mrow><mrow><msubsup><mi>C</mi><mi>b</mi><mn>2</mn></msubsup><mspace width="0.167em"></mspace><msub><mi>I</mi><mi>y</mi></msub></mrow></mfrac></mrow></msqrt></mrow></msqrt><mo>=</mo><mn>133,2</mn></mrow></math>
+</div>
+<p>Como 42,4 &lt; 116,3 &lt; 133,2, a viga está no <strong>trecho
+inelástico</strong>.</p>
+<h3>6.3 Momento resistente</h3>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>M</mi><mrow><mi>R</mi><mi>d</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><msub><mi>γ</mi><mrow><mi>a</mi><mn>1</mn></mrow></msub></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>M</mi><mrow><mi>p</mi><mi>ℓ</mi></mrow></msub><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>M</mi><mrow><mi>p</mi><mi>ℓ</mi></mrow></msub><mo>−</mo><msub><mi>M</mi><mi>r</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mfrac><mrow><mi>λ</mi><mo>−</mo><msub><mi>λ</mi><mi>p</mi></msub></mrow><mrow><msub><mi>λ</mi><mi>r</mi></msub><mo>−</mo><msub><mi>λ</mi><mi>p</mi></msub></mrow></mfrac><mo stretchy="true" form="postfix">]</mo></mrow></mrow></math>
+</div>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>M</mi><mrow><mi>R</mi><mi>d</mi></mrow></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1,10</mn></mrow></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><mn>31</mn><mspace width="0.167em"></mspace><mn>033</mn><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mn>31</mn><mspace width="0.167em"></mspace><mn>033</mn><mo>−</mo><mn>19</mn><mspace width="0.167em"></mspace><mn>349</mn><mo stretchy="false" form="postfix">)</mo><mfrac><mrow><mn>116,3</mn><mo>−</mo><mn>42,4</mn></mrow><mrow><mn>133,2</mn><mo>−</mo><mn>42,4</mn></mrow></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>19</mn><mspace width="0.167em"></mspace><mn>571</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN·cm</mtext></mrow></math>
+</div>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>M</mi><mrow><mi>R</mi><mi>d</mi></mrow></msub><mo>=</mo><mn>195,7</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN·m</mtext><mspace width="0.222em"></mspace><mo>≥</mo><mspace width="0.222em"></mspace><msub><mi>M</mi><mrow><mi>S</mi><mi>d</mi></mrow></msub><mo>=</mo><mn>162,3</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN·m</mtext></mrow></math>
+</div>
+<p>Aproveitamento de <strong>83 %</strong>. Atende.</p>
+<aside class="quadro-mudou"><p class="quadro-titulo">O QUE MUDOU 2 – C<sub>b</sub> entra em outro lugar da conta</p><p><strong>2008:</strong> λ<sub>r</sub> era calculado sem C<sub>b</sub>,
+e o colchete inteiro era multiplicado por C<sub>b</sub>.
+<strong>2024:</strong> C<sub>b</sub> entra em λ<sub>r</sub> e no momento
+crítico, e não multiplica mais o trecho inelástico.</p><p><strong>Neste exemplo:</strong> pela regra antiga,
+λ<sub>r</sub> = 122,7 e M<sub>Rd</sub> = 209,5 kN·m. Pela nova,
+195,7 kN·m: <strong>7 % a menos</strong>. É a mudança que mais pesa
+nesta viga.</p><p><strong>Cuidado:</strong> quem multiplicar o resultado novo por
+C<sub>b</sub>, por hábito, vai contar o efeito duas vezes, contra a
+segurança.</p></aside><h3>6.4 O caminho alternativo</h3>
+<p>A nova edição oferece uma segunda forma de calcular a FLT, com um
+fator de redução χ, como já se faz em pilares. Primeiro, o momento
+crítico elástico:</p>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>M</mi><mrow><mi>c</mi><mi>r</mi></mrow></msub><mo>=</mo><mfrac><mrow><msub><mi>C</mi><mi>b</mi></msub><msup><mi>π</mi><mn>2</mn></msup><mi>E</mi><msub><mi>I</mi><mi>y</mi></msub></mrow><msubsup><mi>L</mi><mi>b</mi><mn>2</mn></msubsup></mfrac><msqrt><mrow><mfrac><msub><mi>C</mi><mi>w</mi></msub><msub><mi>I</mi><mi>y</mi></msub></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0,039</mn><mfrac><mrow><mi>J</mi><mspace width="0.167em"></mspace><msubsup><mi>L</mi><mi>b</mi><mn>2</mn></msubsup></mrow><msub><mi>C</mi><mi>w</mi></msub></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mrow></msqrt><mo>=</mo><mn>23</mn><mspace width="0.167em"></mspace><mn>878</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN·cm</mtext></mrow></math>
+</div>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>λ</mi><mrow><mi>L</mi><mi>T</mi></mrow></msub><mo>=</mo><msqrt><mfrac><msub><mi>M</mi><mrow><mi>p</mi><mi>ℓ</mi></mrow></msub><msub><mi>M</mi><mrow><mi>c</mi><mi>r</mi></mrow></msub></mfrac></msqrt><mo>=</mo><msqrt><mfrac><mrow><mn>31</mn><mspace width="0.167em"></mspace><mn>033</mn></mrow><mrow><mn>23</mn><mspace width="0.167em"></mspace><mn>878</mn></mrow></mfrac></msqrt><mo>=</mo><mn>1,14</mn></mrow></math>
+</div>
+<p>Para λ<sub>LT</sub> entre 0,4 e 1,4:</p>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>χ</mi><mo>=</mo><mn>1,0</mn><mo>−</mo><mn>0,49</mn><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>λ</mi><mrow><mi>L</mi><mi>T</mi></mrow></msub><mo>−</mo><mn>0,4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0,637</mn></mrow></math>
+</div>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>M</mi><mrow><mi>R</mi><mi>d</mi></mrow></msub><mo>=</mo><mfrac><mrow><mi>χ</mi><mspace width="0.167em"></mspace><msub><mi>M</mi><mrow><mi>p</mi><mi>ℓ</mi></mrow></msub></mrow><msub><mi>γ</mi><mrow><mi>a</mi><mn>1</mn></mrow></msub></mfrac><mo>=</mo><mfrac><mrow><mn>0,637</mn><mo>×</mo><mn>310,3</mn></mrow><mrow><mn>1,10</mn></mrow></mfrac><mo>=</mo><mn>179,8</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN·m</mtext></mrow></math>
+</div>
+<p>Aproveitamento de <strong>90 %</strong>. Atende.</p>
+<aside class="quadro-mudou"><p class="quadro-titulo">O QUE MUDOU 3 – Método alternativo para a FLT</p><p><strong>2008:</strong> só havia o cálculo por trechos, com
+λ<sub>p</sub> e λ<sub>r</sub>. <strong>2024:</strong> pode-se usar
+também o fator χ, que depende apenas de M<sub>pℓ</sub> e M<sub>cr</sub>.
+É prático quando o momento crítico vem de um programa.</p><p><strong>Neste exemplo:</strong> os dois métodos são aceitos, mas
+diferem em 8 % (195,7 e 179,8 kN·m). Escolha um e informe no
+memorial.</p></aside><h2>7. Passo 5: força cortante</h2>
+<p>Sem enrijecedores transversais, k<sub>v</sub> = 5,34:</p>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>λ</mi><mo>=</mo><mn>42,8</mn><mspace width="0.222em"></mspace><mo>≤</mo><mspace width="0.222em"></mspace><msub><mi>λ</mi><mi>p</mi></msub><mo>=</mo><mn>1,10</mn><msqrt><mfrac><mrow><msub><mi>k</mi><mi>v</mi></msub><mi>E</mi></mrow><msub><mi>f</mi><mi>y</mi></msub></mfrac></msqrt><mo>=</mo><mn>1,10</mn><msqrt><mfrac><mrow><mn>5,34</mn><mo>×</mo><mn>20</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow><mrow><mn>34,5</mn></mrow></mfrac></msqrt><mo>=</mo><mn>61,2</mn></mrow></math>
+</div>
+<p>A alma escoa antes de flambar por cisalhamento:</p>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>V</mi><mrow><mi>R</mi><mi>d</mi></mrow></msub><mo>=</mo><mfrac><mrow><mn>0,60</mn><mspace width="0.167em"></mspace><mi>d</mi><mspace width="0.167em"></mspace><msub><mi>t</mi><mi>w</mi></msub><msub><mi>f</mi><mi>y</mi></msub></mrow><msub><mi>γ</mi><mrow><mi>a</mi><mn>1</mn></mrow></msub></mfrac><mo>=</mo><mfrac><mrow><mn>0,60</mn><mo>×</mo><mn>35,5</mn><mo>×</mo><mn>0,72</mn><mo>×</mo><mn>34,5</mn></mrow><mrow><mn>1,10</mn></mrow></mfrac><mo>=</mo><mn>481,0</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN</mtext><mspace width="0.222em"></mspace><mo>≥</mo><mspace width="0.222em"></mspace><mn>144,3</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN</mtext></mrow></math>
+</div>
+<p>Aproveitamento de <strong>30 %</strong>. Atende.</p>
+<aside class="quadro-mudou"><p class="quadro-titulo">O QUE MUDOU 4 – Coeficiente k<sub>v</sub> da alma</p><p><strong>2008:</strong> k<sub>v</sub> = 5,0 para alma sem
+enrijecedores, com λ<sub>p</sub> = 59,2 neste aço.
+<strong>2024:</strong> k<sub>v</sub> = 5,34, com
+λ<sub>p</sub> = 61,2.</p><p><strong>Neste exemplo:</strong> V<sub>Rd</sub> não muda, porque a
+alma é robusta (42,8). O ganho aparece em almas mais esbeltas, comuns em
+perfis soldados.</p></aside><h2>8. Passo 6: flecha</h2>
+<p>Para o aspecto visual, a norma indica em geral a combinação quase
+permanente. Em escritórios, ψ<sub>2</sub> = 0,4:</p>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>w</mi><mrow><mi>s</mi><mi>e</mi><mi>r</mi></mrow></msub><mo>=</mo><mn>27,5</mn><mo>+</mo><mn>0,4</mn><mo>×</mo><mn>18,0</mn><mo>=</mo><mn>34,7</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN/m</mtext><mo>=</mo><mn>0,347</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kN/cm</mtext></mrow></math>
+</div>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>δ</mi><mo>=</mo><mfrac><mrow><mn>5</mn><mspace width="0.167em"></mspace><msub><mi>w</mi><mrow><mi>s</mi><mi>e</mi><mi>r</mi></mrow></msub><msup><mi>L</mi><mn>4</mn></msup></mrow><mrow><mn>384</mn><mspace width="0.167em"></mspace><mi>E</mi><mspace width="0.167em"></mspace><msub><mi>I</mi><mi>x</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>5</mn><mo>×</mo><mn>0,347</mn><mo>×</mo><msup><mn>450</mn><mn>4</mn></msup></mrow><mrow><mn>384</mn><mo>×</mo><mn>20</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mn>14</mn><mspace width="0.167em"></mspace><mn>222</mn></mrow></mfrac><mo>=</mo><mn>0,65</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">cm</mtext><mo>=</mo><mn>6,5</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">mm</mtext></mrow></math>
+</div>
+<div class="equacao"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>δ</mi><mrow><mi>l</mi><mi>i</mi><mi>m</mi></mrow></msub><mo>=</mo><mfrac><mi>L</mi><mn>350</mn></mfrac><mo>=</mo><mfrac><mn>4500</mn><mn>350</mn></mfrac><mo>=</mo><mn>12,9</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">mm</mtext></mrow></math>
+</div>
+<p>Aproveitamento de <strong>51 %</strong>. Atende.</p>
+<p>Se houver paredes ou forros sujeitos a fissura, usa-se a combinação
+rara. A flecha sobe para 8,5 mm e continua abaixo do limite. Com
+alvenaria solidária à viga, vale também o limite absoluto de 15 mm.</p>
+<h2>9. Resumo</h2>
+<div class="tabela-rolagem"><table class="tabela">
+<caption>Tabela 3 – Verificações pela edição de 2024</caption>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Verificação</strong></th>
+<th style="text-align: right;"><strong>Solicitação</strong></th>
+<th style="text-align: right;"><strong>Resistência ou
+limite</strong></th>
+<th style="text-align: right;"><strong>Aproveitamento</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Momento, FLT</strong></td>
+<td style="text-align: right;">162,3 kN·m</td>
+<td style="text-align: right;">195,7 kN·m</td>
+<td style="text-align: right;"><strong>83 %</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Momento, plastificação</td>
+<td style="text-align: right;">162,3 kN·m</td>
+<td style="text-align: right;">282,1 kN·m</td>
+<td style="text-align: right;">58 %</td>
+</tr>
+<tr>
+<td style="text-align: left;">Força cortante</td>
+<td style="text-align: right;">144,3 kN</td>
+<td style="text-align: right;">481,0 kN</td>
+<td style="text-align: right;">30 %</td>
+</tr>
+<tr>
+<td style="text-align: left;">Flecha</td>
+<td style="text-align: right;">6,5 mm</td>
+<td style="text-align: right;">12,9 mm</td>
+<td style="text-align: right;">51 %</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>O W 360 × 51,0 atende.</strong> Quem manda é a flambagem
+lateral, não a resistência do aço. Se a laje travasse a mesa comprimida
+ao longo do vão, o momento resistente subiria de 195,7 para 282,1 kN·m,
+44 % a mais com o mesmo perfil.</p>
+<h2>10. A mesma viga nas duas
+edições</h2>
+<div class="tabela-rolagem"><table class="tabela">
+<caption>Tabela 4 – O que mudou e o quanto pesou</caption>
+<thead>
+<tr>
+<th style="text-align: left;"><strong>Item</strong></th>
+<th style="text-align: left;"><strong>2008</strong></th>
+<th style="text-align: left;"><strong>2024</strong></th>
+<th style="text-align: left;"><strong>Efeito neste exemplo</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Limite de C<sub>b</sub></td>
+<td style="text-align: left;">3,0</td>
+<td style="text-align: left;">não há</td>
+<td style="text-align: left;">nenhum (C<sub>b</sub> = 1,14)</td>
+</tr>
+<tr>
+<td style="text-align: left;">C<sub>b</sub> no trecho inelástico</td>
+<td style="text-align: left;">multiplica o resultado</td>
+<td style="text-align: left;">entra em λ<sub>r</sub></td>
+<td style="text-align: left;">209,5 → 195,7 kN·m</td>
+</tr>
+<tr>
+<td style="text-align: left;">Método com χ</td>
+<td style="text-align: left;">não havia</td>
+<td style="text-align: left;">opcional</td>
+<td style="text-align: left;">179,8 kN·m</td>
+</tr>
+<tr>
+<td style="text-align: left;">k<sub>v</sub> sem enrijecedores</td>
+<td style="text-align: left;">5,0</td>
+<td style="text-align: left;">5,34</td>
+<td style="text-align: left;">nenhum (alma robusta)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Aproveitamento à FLT</td>
+<td style="text-align: left;">78 %</td>
+<td style="text-align: left;">83 %</td>
+<td style="text-align: left;">5 pontos a mais</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="figura"><img src="../imagens/artigos/viga-w-6.png" alt="Figura 6 – Momento resistente à FLT do W 360 × 51,0, com Cb = 1,14"><figcaption>Figura 6 – Momento resistente à FLT do W 360 × 51,0, com
+C<sub>b</sub> = 1,14</figcaption></figure>
+<p>O gráfico mostra onde prestar atenção. Para vãos destravados curtos,
+manda o limite plástico. Para vãos longos, a partir de cerca de 5,2 m
+neste perfil, as duas edições coincidem. <strong>A diferença está na
+faixa intermediária</strong>, muito comum em vigas de piso e de
+cobertura, em que a edição de 2024 é mais rigorosa sempre que
+C<sub>b</sub> é maior que 1,0.</p>
+<h3>Para quem vai
+revisar planilhas e programas</h3>
+<ol type="1">
+<li>Retire o C<sub>b</sub> que multiplica o trecho inelástico e inclua-o
+em λ<sub>r</sub>.</li>
+<li>Troque k<sub>v</sub> de 5,0 para 5,34 nas almas sem
+enrijecedores.</li>
+<li>Reveja o teto C<sub>b</sub> ≤ 3,0: ele não consta mais na norma. Se
+for mantido, identifique-o como critério próprio.</li>
+<li>Pergunte a altura em que a carga é aplicada antes de usar a fórmula
+de C<sub>b</sub>.</li>
+</ol>
+<h2>Referências</h2>
+<ul>
+<li>ABNT NBR 8800:2024, versão corrigida de 25.02.2025. Itens usados:
+4.6.2, 4.8, 4.9.2, 5.4.2, 5.4.3 e Anexos A, B e D.</li>
+<li>GERDAU. <a href="https://voce.mais.gerdau.com.br/construcao-metalica/novidades-da-abnt-nbr-88002024" target="_blank" rel="noopener">Novidades da ABNT NBR
+8800:2024</a>. Comparação entre as edições, inclusive
+C<sub>b</sub>.</li>
+<li>GERDAU. <a href="https://gsn.gerdau.com/sites/gsn_gerdau/files/downloadable_files/Artigo%20Vigas%20de%20Rolamento%20com%20Perfis%20Estruturais%20Gerdau.pdf" target="_blank" rel="noopener">Vigas de rolamento com perfis
+estruturais</a>. Exemplo com as expressões da edição de
+2008.</li>
+<li>FÁBRICA DO PROJETO. <a href="https://fabricadoprojeto.com.br/en/tabelas-de-laminados-trefilados-e-itens-comerciais/tabela-de-perfil-w-h-hp" target="_blank" rel="noopener">Tabela de perfis W, H e HP</a>.
+Propriedades do W 360 × 51,0.</li>
+</ul>
+<p class="nota-rodape">Exemplo didático. As cargas foram adotadas para ilustrar o cálculo e
+não substituem o levantamento pela NBR 6120. O texto explica a norma com
+palavras próprias e não a substitui: em projeto, consulte a edição
+vigente e conte com um responsável técnico habilitado.</p>
+
+
+        <a class="voltar" href="../artigos.html">← Voltar aos artigos</a>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div><strong style="color:#fff">Beltrão Engenharia de Estruturas</strong><br>Projetos estruturais em concreto armado e aço</div>
+      <div><a href="mailto:alexandre@beltrao.com.br">alexandre@beltrao.com.br</a><br>© <span id="ano">2026</span> Alexandre Nasi Beltrão<br><a href="../privacidade.html">Política de privacidade</a></div>
+    </div>
+  </footer>
+  <script src="../js/site.js"></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1bb5adcb984e46a288d49a3bdd73e391"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

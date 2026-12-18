@@ -163,3 +163,14 @@ h3{color:var(--azul-escuro);margin:0 0 8px;font-size:1.15rem}
 .nota-atual{margin:28px 0 8px;padding:16px 20px;background:#eef2f9;border-left:4px solid #1c3d7a;border-radius:4px}
 .nota-atual p{margin:0 0 10px}
 .nota-atual p:last-child{margin-bottom:0}
+.subtitulo{font-size:1.1em;color:#45506a;margin-top:-4px}
+.destaque-resultado{margin:20px 0;padding:14px 18px;background:#fff8d6;border-left:4px solid #f1d34a;border-radius:4px}
+.destaque-resultado p{margin:0}
+.quadro-atencao{margin:20px 0;padding:14px 18px;background:#f4f5f7;border-left:4px solid #8a93a6;border-radius:4px}
+.quadro-atencao p{margin:0}
+.quadro-mudou{margin:24px 0;padding:16px 20px;background:#eef2f9;border:1px solid #c9d4ea;border-left:4px solid #1c3d7a;border-radius:4px}
+.quadro-mudou p{margin:0 0 8px}
+.quadro-mudou p:last-child{margin-bottom:0}
+.quadro-titulo{font-weight:700;color:#1c3d7a;letter-spacing:.02em}
+.tabela caption{caption-side:top;text-align:left;font-weight:600;margin-bottom:6px}
+.nota-rodape{font-size:.9em;color:#596070;border-top:1px solid #d9dde3;padding-top:12px;margin-top:28px}
