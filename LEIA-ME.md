@@ -7,8 +7,9 @@ Para ver, dê dois cliques em `index.html`.
 
 | Pasta / arquivo | O que tem |
 |---|---|
-| `index.html`, `sobre.html`, `servicos.html`, `obras.html`, `artigos.html`, `downloads.html`, `contato.html` | As páginas |
+| `index.html`, `sobre.html`, `servicos.html`, `obras.html`, `artigos.html`, `programas.html`, `downloads.html`, `contato.html` | As páginas |
 | `artigos/` | Um arquivo por artigo (`modelo-texto.html` e `modelo-poesia.html` são modelos) |
+| `programas/` | Uma página por programa (`modelo-programa.html` é o modelo) |
 | `downloads/` | Os arquivos dos programas para baixar |
 | `imagens/` | Logo (`logo.png`, recortado do logo original). Os originais `logo-original.jpg` e `.cdr` ficam só neste computador, fora do GitHub |
 | `imagens/obras/` | Fotos das obras |
@@ -39,6 +40,14 @@ Salve sempre em UTF-8.
 Para criar uma categoria nova, acrescente um botão em `artigos.html`
 (`<button type="button" data-filtro="filosofia" aria-pressed="false">Filosofia</button>`)
 e use `data-categoria="filosofia"` nos artigos.
+
+## Acrescentar um programa em Programas
+
+A aba Programas apresenta os programas de uso interno do escritório (sem download) e o Septk, o único distribuído.
+
+1. Em `programas/`, copie `modelo-programa.html` com o nome do programa, ex.: `programas/vigamix.html`. O aviso de uso interno já vem no modelo.
+2. Preencha a descrição e o manual. O símbolo vai em `imagens/programas/nome.svg` (ou .png) e as figuras do manual em `imagens/programas/nome/`.
+3. Em `programas.html`, copie o bloco modelo do cartão para a lista e ajuste.
 
 ## Acrescentar um programa em Downloads
 

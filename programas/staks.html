@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staks | Beltrão Engenharia de Estruturas</title>
+  <meta name="description" content="Staks: capacidade de carga de estacas pelo SPT, conforme a ABNT NBR 6122:2019. Programa de uso interno do escritório.">
+  <link rel="icon" href="../imagens/logo.png" type="image/png">
+  <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <a class="marca" href="../index.html">
+        <img src="../imagens/logo.png" alt="" width="48" height="48">
+        <div><strong>Beltrão</strong><span>Engenharia de Estruturas</span></div>
+      </a>
+      <button class="botao-menu" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="../sobre.html">Sobre</a></li>
+        <li><a href="../servicos.html">Serviços</a></li>
+        <li><a href="../obras.html">Obras</a></li>
+        <li><a href="../artigos.html">Artigos</a></li>
+        <li><a href="../programas.html" aria-current="page">Programas</a></li>
+        <li><a href="../downloads.html">Downloads</a></li>
+        <li><a href="../contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cabeca-pagina">
+      <div class="container cabeca-programa">
+        <img src="../imagens/programas/staks.svg" alt="" width="72" height="72">
+        <div>
+          <h1>Staks</h1>
+          <p>Capacidade de carga de estacas pelo SPT, conforme a ABNT NBR 6122:2019. Manual de uso, versão 0.1.0.</p>
+        </div>
+      </div>
+    </section>
+    <section class="secao">
+      <div class="container">
+        <div class="artigo manual">
+          <p><a href="../programas.html">← Programas</a></p>
+          <div class="aviso-interno">
+            <p class="quadro-titulo">Programa de uso interno</p>
+            <p>Desenvolvido para uso exclusivo do escritório de projetos. Não é comercializado nem está disponível para download.</p>
+          </div>
+<nav class="sumario" aria-label="Sumário"><h2>Sumário</h2><ul>
+<li class="n1"><a href="#s1">1 O que o programa faz</a></li>
+<li class="n1"><a href="#s2">2 Passo a passo</a></li>
+<li class="n1"><a href="#s3">3 Unidades da tela</a></li>
+<li class="n1"><a href="#s4">4 Barra de estado, cores e dicas</a></li>
+<li class="n1"><a href="#s5">5 Aba Obra</a></li>
+<li class="n1"><a href="#s6">6 Aba Furos</a></li>
+<li class="n1"><a href="#s7">7 Aba Estacas</a></li>
+<li class="n1"><a href="#s8">8 Aba Resultados</a></li>
+<li class="n1"><a href="#s9">9 Aba Pilares</a></li>
+<li class="n1"><a href="#s10">10 Colar os esforços do Excel</a></li>
+<li class="n1"><a href="#s11">11 Memória de cálculo</a></li>
+<li class="n1"><a href="#s12">12 Catálogos e configuração</a></li>
+<li class="n1"><a href="#s13">13 Como resolver os avisos</a></li>
+<li class="n1"><a href="#s14">14 Critérios adotados</a></li>
+<li class="n1"><a href="#s15">15 Atalhos</a></li>
+</ul></nav>
+<h2 id="s1">1 O que o programa faz</h2>
+<p>Capacidade de carga de estacas pelo SPT, conforme a ABNT NBR 6122:2019: Aoki-Velloso e Décourt-Quaresma, verificação estrutural, vários furos de sondagem e escolha da estaca de cada pilar.</p>
+<p>Com as sondagens, as estacas candidatas e as cargas dos pilares, o programa dá:</p>
+<ul>
+<li>a carga admissível de cada estaca, metro a metro, em cada furo, pelo solo e pelo material;</li>
+<li>os valores característicos de uma região com vários furos (NBR 6122, Tabela 2);</li>
+<li>para cada pilar, a estaca, o número delas e a cota da ponta, com o menor volume de estacas e bloco que atende;</li>
+<li>a carga em cada estaca do bloco, o deslocamento horizontal, a flexão e a armadura das moldadas in loco;</li>
+<li>a memória de cálculo, com os critérios e as contas.</li>
+</ul>
+<p>Ficam de fora o recalque, a sapata hipotética do grupo, a armadura do bloco, as vigas de travamento e a flexão das estacas metálicas e pré-moldadas. Quando um desses casos aparece, o programa dá um alerta, e a verificação é do projetista.</p>
+<h2 id="s2">2 Passo a passo</h2>
+<div class="tabela-rolagem"><table><caption>Tabela 1: Da sondagem à memória de cálculo</caption>
+<thead><tr><th>Passo</th><th>O que fazer</th></tr></thead>
+<tbody><tr><td class="num">1</td><td>Arquivo &gt; Nova obra. Na aba Obra, preencha a identificação e confira os critérios: eles já vêm com os da norma ou os da configuração.</td></tr>
+<tr><td class="num">2</td><td>Na aba Furos, crie cada furo com Novo, informe a cota da boca e as coordenadas, e digite as leituras ou cole o boletim do Excel.</td></tr>
+<tr><td class="num">3</td><td>Na aba Estacas, crie as estacas candidatas com Nova: o tipo, a seção e o material de cada uma.</td></tr>
+<tr><td class="num">4</td><td>Na aba Resultados, escolha o furo e a estaca e veja a capacidade em cada cota.</td></tr>
+<tr><td class="num">5</td><td>Na aba Pilares, digite os pilares ou cole os esforços do Excel. A estaca, o comprimento e a cota da ponta aparecem na hora.</td></tr>
+<tr><td class="num">6</td><td>Resolva os avisos em amarelo e em vermelho: pare o ponteiro sobre eles para ver o que fazer.</td></tr>
+<tr><td class="num">7</td><td>Arquivo &gt; Memória de cálculo gera o documento. Arquivo &gt; Salvar grava a obra (.stk).</td></tr>
+</tbody></table></div>
+<p>Não há botão de calcular: tudo é refeito a cada mudança. As figuras deste manual são de uma obra fictícia, o Exemplo 5 furos.stk.</p>
+<h2 id="s3">3 Unidades da tela</h2>
+<p>No lado direito da barra de estado ficam a unidade de força e a de comprimento. Clique em uma delas e escolha outra: kN, tf ou kgf; m, cm ou mm. Os campos, as tabelas e os desenhos passam a mostrar e a aceitar os valores na unidade nova, e a escolha fica gravada para a próxima vez.</p>
+<figure><img src="../imagens/programas/staks/figura-01.png" loading="lazy" alt="As unidades no lado direito da barra de estado, com o menu da força aberto"><figcaption>Figura 1: As unidades no lado direito da barra de estado, com o menu da força aberto</figcaption></figure>
+<ul>
+<li>Trocar a unidade não muda a obra: os dados e o cálculo são sempre em kN e m (1 tf = 1.000 kgf = 9,80665 kN).</li>
+<li>Os momentos usam as duas unidades: com tf e cm, aparecem em tf·cm.</li>
+<li>Os valores digitados ou colados são lidos na unidade da tela, a do cabeçalho da coluna. Confira-a antes de colar.</li>
+<li>Não mudam: as dimensões da seção (cm), os deslocamentos (mm), as tensões (MPa e kPa), as áreas (m²) e os volumes (m³).</li>
+<li>Ficam sempre em kN e m: os textos das verificações, o passo a passo, os avisos de dados e a memória de cálculo.</li>
+</ul>
+<h2 id="s4">4 Barra de estado, cores e dicas</h2>
+<p>No lado esquerdo da barra de estado, o programa diz a situação da obra, com um resumo ao lado. As mesmas cores valem nas tabelas:</p>
+<div class="tabela-rolagem"><table><caption>Tabela 2: Situações</caption>
+<thead><tr><th>Situação</th><th>Cor</th><th>O que significa</th></tr></thead>
+<tbody><tr><td>Atende</td><td>verde</td><td>o critério está satisfeito</td></tr>
+<tr><td>Alerta</td><td>amarelo</td><td>pede a sua atenção, mas não impede o uso do resultado: um critério de projeto, uma opção fora do padrão ou algo a verificar à parte</td></tr>
+<tr><td>Não atende</td><td>vermelho</td><td>um requisito não está satisfeito, ou nenhuma estaca serve ao pilar</td></tr>
+<tr><td>Atende axial</td><td>amarelo</td><td>o pilar atende à carga vertical, mas falta verificar a flexão da estaca</td></tr>
+<tr><td>Incompleto</td><td>amarelo</td><td>faltam dados para calcular o pilar</td></tr>
+</tbody></table></div>
+<p>Para saber o que fazer, pare o ponteiro do mouse sobre o alerta ou o "Não atende", numa tabela ou na barra de estado. A dica diz como resolver e em que campo. Na tabela da aba Resultados, "2 alertas" mostra as dicas dos dois.</p>
+<ul>
+<li>Nas tabelas, a coluna cinza à esquerda tem o número da linha; o asterisco marca a linha para um item novo.</li>
+<li>Nas colunas de caixas, como Conta na memória, o duplo clique no cabeçalho marca todas; se todas já estão marcadas, desmarca.</li>
+</ul>
+<p>Nos campos, o fundo rosado marca um valor que não é um número (ele não é usado), e o texto em vermelho, um valor fora do limite.</p>
+<h2 id="s5">5 Aba Obra</h2>
+<figure><img src="../imagens/programas/staks/figura-02.png" loading="lazy" alt="Aba Obra: identificação, segurança, métodos, blocos e flexão"><figcaption>Figura 2: Aba Obra: identificação, segurança, métodos, blocos e flexão</figcaption></figure>
+<ul>
+<li>Identificação: entra na capa e nos dados da memória. Sem responsável na obra, a capa usa o da configuração.</li>
+<li>Fator de segurança global: 2,0 nos métodos semiempíricos. Outro valor pede uma justificativa, que vai à memória.</li>
+<li>N mínimo na ponta e comprimento mínimo: uma cota abaixo deles recebe um alerta e não é escolhida para um pilar. A distância mínima ao fim do furo só alerta.</li>
+<li>Métodos: Aoki-Velloso, Décourt-Quaresma ou os dois, e o critério entre eles (mínimo, média, máximo ou um só).</li>
+<li>Ponta em hélice e escavada com fluido: a norma limita a ponta ao atrito (Rp ≤ Rl) ou, sem contato assegurado, a despreza.</li>
+<li>Décourt: os limites do N no atrito e, para reproduzir a planilha antiga, o atrito nos metros com N = 0.</li>
+<li>Blocos e tração: o espaçamento, em vezes a dimensão da estaca, a altura do bloco, o peso dele e o atrito que vale na tração. Um pilar pode ter os seus, na aba Pilares.</li>
+<li>Vento: com a opção marcada, a carga admissível sobe até 15% nas combinações em que o vento é a ação principal.</li>
+<li>Força horizontal e flexão: o módulo do solo por golpe do SPT, o deslocamento máximo no topo, a excentricidade executiva, o cobrimento e a rigidez da estaca.</li>
+</ul>
+<h2 id="s6">6 Aba Furos</h2>
+<figure><img src="../imagens/programas/staks/figura-03.png" loading="lazy" alt="Aba Furos: os dados e as leituras de um furo, com o perfil ao lado, e as regiões"><figcaption>Figura 3: Aba Furos: os dados e as leituras de um furo, com o perfil ao lado, e as regiões</figcaption></figure>
+<ul>
+<li>À esquerda, a lista dos furos. Novo cria um, Duplicar copia o escolhido e Remover o apaga.</li>
+<li>Cota da boca: na mesma referência da cota de arrasamento das estacas. X e Y: no mesmo sistema dos pilares, para achar o furo mais próximo de cada um.</li>
+<li>Nível d'água: a profundidade; vazio, se não foi encontrado.</li>
+<li>Leituras: a profundidade (Prof.), o N do SPT e o solo, um metro por linha. Uma linha nova já vem um metro abaixo, com o mesmo solo. O N vazio é um metro sem leitura.</li>
+<li>Solo: um dos 15 tipos da lista, os das tabelas dos métodos. A descrição do boletim é livre e vai à memória.</li>
+<li>Colar o boletim troca todas as leituras pela tabela copiada do Excel, com a profundidade, o N, o solo e, se houver, a descrição. Ctrl+V cola a partir da célula atual.</li>
+<li>Uma colagem com erro é recusada inteira, com a linha de cada erro.</li>
+<li>Regiões representativas: os furos do mesmo terreno, separados por ponto e vírgula, para os valores característicos. Com ensaios complementares, descreva quais são.</li>
+</ul>
+<h2 id="s7">7 Aba Estacas</h2>
+<figure><img src="../imagens/programas/staks/figura-04.png" loading="lazy" alt="Aba Estacas: uma hélice contínua de 30 cm"><figcaption>Figura 4: Aba Estacas: uma hélice contínua de 30 cm</figcaption></figure>
+<ul>
+<li>Cada estaca da lista é uma candidata: em cada pilar, o programa escolhe entre elas. Um diâmetro por candidata.</li>
+<li>Tipo: dá os coeficientes dos métodos e a verificação do material. Só a metálica aceita perfil ou trilho.</li>
+<li>Cota de arrasamento: o topo da estaca, e não a base do pilar; vazia, é a boca de cada furo. Um pilar pode ter a sua.</li>
+<li>Moldada in loco: a classe de agressividade e o fck; vazio, vale o da Tabela 4 da NBR 6122.</li>
+<li>Metálica: o perfil ou o trilho, o fy, o solo para a corrosão e a espessura de sacrifício (vazia, a da Tabela 5). Um trilho usado é peça reutilizada, com a perda de seção.</li>
+<li>Pré-moldada: a carga admissível do catálogo do fabricante, digitada ou por Escolher do catálogo.</li>
+<li>Os campos que não valem para o tipo ficam em cinza.</li>
+</ul>
+<h2 id="s8">8 Aba Resultados</h2>
+<p>Em cima, escolha um furo ou uma região, e a estaca. Com um furo, a tabela tem uma linha para cada cota em que a ponta pode ficar.</p>
+<figure><img src="../imagens/programas/staks/figura-05.png" loading="lazy" alt="Aba Resultados: a capacidade em cada cota e as verificações da cota escolhida"><figcaption>Figura 5: Aba Resultados: a capacidade em cada cota e as verificações da cota escolhida</figcaption></figure>
+<div class="tabela-rolagem"><table><caption>Tabela 3: Colunas da tabela</caption>
+<thead><tr><th>Coluna</th><th>O que é</th></tr></thead>
+<tbody><tr><td>Prof., Cota, L</td><td>a profundidade e a cota da ponta, e o comprimento da estaca</td></tr>
+<tr><td>AV: Rp, Rl, Qadm</td><td>Aoki-Velloso: a ponta, o atrito e a carga admissível</td></tr>
+<tr><td>DQ: Rp, Rl, Qadm</td><td>o mesmo, por Décourt-Quaresma</td></tr>
+<tr><td>Geotécnica</td><td>a carga admissível pelo solo, com o critério entre os métodos</td></tr>
+<tr><td>Estrutural</td><td>a carga admissível pelo material da estaca</td></tr>
+<tr><td>Capacidade</td><td>a menor das duas: é a que vale</td></tr>
+<tr><td>Situação</td><td>Atende, ou o número de alertas da cota, com as dicas ao parar o ponteiro</td></tr>
+</tbody></table></div>
+<p>Embaixo, para a linha escolhida, as verificações e o passo a passo da conta, com as fórmulas e os valores.</p>
+<figure><img src="../imagens/programas/staks/figura-06.png" loading="lazy" alt="Aba Resultados, Gráfico: a carga admissível ao lado do perfil"><figcaption>Figura 6: Aba Resultados, Gráfico: a carga admissível ao lado do perfil</figcaption></figure>
+<p>O gráfico mostra a carga admissível com a ponta em cada cota, ao lado do perfil. Um clique nele escolhe a cota mais próxima.</p>
+<figure><img src="../imagens/programas/staks/figura-07.png" loading="lazy" alt="Aba Resultados, Comparação dos furos"><figcaption>Figura 7: Aba Resultados, Comparação dos furos</figcaption></figure>
+<p>A comparação põe os furos lado a lado, na mesma escala de cotas, com a faixa entre a menor e a maior capacidade. Ela é informativa: cada pilar usa o seu furo de referência.</p>
+<p>Com uma região, a tabela dá os valores característicos: n, ξ1 e ξ2, a média e o mínimo das cargas de ruptura dos furos, Rk e Padm. O botão do alto copia a tabela, para o Excel, ou o desenho.</p>
+<h2 id="s9">9 Aba Pilares</h2>
+<figure><img src="../imagens/programas/staks/figura-08.png" loading="lazy" alt="Aba Pilares: a estaca escolhida em cada pilar e as candidatas do pilar atual"><figcaption>Figura 8: Aba Pilares: a estaca escolhida em cada pilar e as candidatas do pilar atual</figcaption></figure>
+<p>As colunas até o arrasamento, e a da conta na memória, são dados; as outras são o resultado.</p>
+<ul>
+<li>Carga: a vertical, característica. Com combinações, é a maior delas e não pode ser digitada.</li>
+<li>Estacas: o número, ou auto, para o programa escolher de 1 a 6.</li>
+<li>Furo de referência: um da lista, ou o mais próximo do pilar.</li>
+<li>Arrasamento: vazio, é o da estaca.</li>
+<li>Aproveitamento: a carga sobre a admissível, na combinação mais desfavorável.</li>
+<li>Conta na memória: marque os pilares com o passo a passo completo na memória. Sem nenhum, sai o do mais solicitado.</li>
+</ul>
+<p>Embaixo, os detalhes do pilar da linha atual. Candidatas: o resultado de cada estaca e, nas que não servem, o motivo.</p>
+<figure><img src="../imagens/programas/staks/figura-09.png" loading="lazy" alt="Aba Pilares, Combinações: os esforços do pilar atual"><figcaption>Figura 9: Aba Pilares, Combinações: os esforços do pilar atual</figcaption></figure>
+<p>Combinações: os esforços do pilar, sempre característicos, e as que têm o vento como ação variável principal. Todas são verificadas. A primeira linha nasce com a carga digitada.</p>
+<figure><img src="../imagens/programas/staks/figura-10.png" loading="lazy" alt="Aba Pilares, Bloco: a planta e a carga em cada estaca"><figcaption>Figura 10: Aba Pilares, Bloco: a planta e a carga em cada estaca</figcaption></figure>
+<ul>
+<li>Espaçamento, giro e altura do bloco só deste pilar; vazios, os da aba Obra.</li>
+<li>Divisa em X e em Y: a fila de estacas do lado da divisa fica no eixo do pilar, e as outras, para dentro do terreno.</li>
+<li>Viga de travamento: equilibra os momentos nos blocos de uma ou duas estacas. Ela não é dimensionada.</li>
+<li>A tabela dá a carga na estaca mais e na menos comprimida, com a admissível ao lado. Negativa é tração.</li>
+</ul>
+<figure><img src="../imagens/programas/staks/figura-11.png" loading="lazy" alt="Aba Pilares, Flexão: o deslocamento, o momento no fuste e a armadura"><figcaption>Figura 11: Aba Pilares, Flexão: o deslocamento, o momento no fuste e a armadura</figcaption></figure>
+<p>Flexão: a força horizontal na estaca mais solicitada, o momento e o deslocamento no topo, o maior momento no fuste e, nas moldadas in loco, a armadura e os estribos.</p>
+<figure><img src="../imagens/programas/staks/figura-12.png" loading="lazy" alt="Aba Pilares, Verificações: os alertas do pilar atual"><figcaption>Figura 12: Aba Pilares, Verificações: os alertas do pilar atual</figcaption></figure>
+<p>Verificações: as do pilar, as da cota e as da estaca, com a dica em cada alerta.</p>
+<h2 id="s10">10 Colar os esforços do Excel</h2>
+<p>Na planilha das reações, copie oito colunas: apoio, combinação, FX, FY, FZ, MX, MY e MZ, com ou sem o cabeçalho. Depois, na aba Pilares, clique em Colar os esforços.</p>
+<figure><img src="../imagens/programas/staks/figura-13.png" loading="lazy" alt="A janela Colar os esforços, com a prévia"><figcaption>Figura 13: A janela Colar os esforços, com a prévia</figcaption></figure>
+<ul>
+<li>Unidade da tabela: a da planilha, e não a da tela.</li>
+<li>Valores: se são de cálculo, informe o coeficiente embutido, e o programa divide por ele; os da obra são característicos.</li>
+<li>FZ positivo comprime a fundação: desmarque se, na planilha, o FZ positivo é para cima.</li>
+<li>Vento como ação variável principal: confira as combinações que o programa marcou.</li>
+<li>Confira a prévia e clique em Aplicar. Um apoio sem pilar de mesmo nome cria um pilar na posição (0; 0): informe depois as coordenadas.</li>
+</ul>
+<h2 id="s11">11 Memória de cálculo</h2>
+<p>Arquivo &gt; Memória de cálculo (Ctrl+M) abre a lista dos capítulos. Marque os que quer, clique em Gerar e escolha o arquivo: é uma página HTML, que o navegador abre e imprime em PDF.</p>
+<figure><img src="../imagens/programas/staks/figura-14.png" loading="lazy" alt="Os capítulos da memória de cálculo"><figcaption>Figura 14: Os capítulos da memória de cálculo</figcaption></figure>
+<p>A memória sai sempre em kN e m, qualquer que seja a unidade da tela. A empresa, o responsável e o logotipo da capa vêm da configuração. O código de verificação, na conclusão, muda se algum dado da obra mudar: serve para saber se a memória é a da obra gravada.</p>
+<h2 id="s12">12 Catálogos e configuração</h2>
+<p>O menu Ferramentas tem os catálogos e a configuração. Eles valem para as próximas escolhas: cada obra gravada guarda os próprios dados.</p>
+<figure><img src="../imagens/programas/staks/figura-15.png" loading="lazy" alt="O catálogo de trilhos"><figcaption>Figura 15: O catálogo de trilhos</figcaption></figure>
+<p>Catálogo de trilhos: a área e o perímetro de cada um. Restaurar padrões traz de volta os de fábrica.</p>
+<figure><img src="../imagens/programas/staks/figura-16.png" loading="lazy" alt="O catálogo de pré-moldadas, vazio de fábrica"><figcaption>Figura 16: O catálogo de pré-moldadas, vazio de fábrica</figcaption></figure>
+<p>Catálogo de pré-moldadas: preencha com as estacas dos fabricantes que usa e a carga admissível de cada uma, em kN.</p>
+<figure><img src="../imagens/programas/staks/figura-17.png" loading="lazy" alt="As configurações, na aba Programa"><figcaption>Figura 17: As configurações, na aba Programa</figcaption></figure>
+<p>Configurações: os padrões de uma obra nova, os dados da capa da memória e as unidades da tela. Ficam em %APPDATA%\Staks\Staks.ini.</p>
+<h2 id="s13">13 Como resolver os avisos</h2>
+<div class="tabela-rolagem"><table><caption>Tabela 4: Avisos mais comuns</caption>
+<thead><tr><th>Aviso</th><th>Por que aparece</th><th>O que fazer</th></tr></thead>
+<tbody><tr><td>Dados incompletos</td><td>falta um dado, ou um valor não serve</td><td>pare o ponteiro sobre ele, na barra de estado, e corrija os itens da lista</td></tr>
+<tr><td>Não atende, num pilar</td><td>nenhuma candidata suporta a carga no furo de referência</td><td>veja o motivo em Candidatas; aumente a seção ou o número de estacas, inclua outra candidata ou aprofunde a sondagem</td></tr>
+<tr><td>Atende axial</td><td>a estaca é metálica ou pré-moldada e recebe flexão</td><td>verifique a flexão à parte, com os esforços da aba Flexão, ou use uma moldada in loco</td></tr>
+<tr><td>Ponta em solo fraco</td><td>o N na ponta é menor que o mínimo</td><td>desça a ponta ou reveja o N mínimo, na aba Obra</td></tr>
+<tr><td>Estaca curta</td><td>o comprimento é menor que o mínimo</td><td>desça a ponta ou reveja o comprimento mínimo, na aba Obra</td></tr>
+<tr><td>Fim do furo</td><td>a ponta está perto do fim da sondagem</td><td>aprofunde a sondagem ou pare a estaca mais acima</td></tr>
+<tr><td>Ponta limitada</td><td>a ponta calculada é maior que o atrito, na hélice ou na escavada com fluido</td><td>nada, se a capacidade basta: a redução já está nela</td></tr>
+<tr><td>Resistência estrutural</td><td>o solo suporta mais que o material da estaca</td><td>nada, se a capacidade basta; senão, aumente a seção ou a resistência do material</td></tr>
+<tr><td>Armadura</td><td>a tensão no concreto passa do limite para dispensar a armadura</td><td>use a armadura da aba Flexão, ou aumente a seção</td></tr>
+<tr><td>Coeficientes de Décourt</td><td>os α e β do tipo de estaca são orientativos</td><td>confirme com prova de carga ou com a experiência local</td></tr>
+<tr><td>Grupo de estacas</td><td>há duas ou mais estacas no bloco</td><td>verifique à parte a sapata hipotética e o recalque</td></tr>
+</tbody></table></div>
+<h2 id="s14">14 Critérios adotados</h2>
+<ul>
+<li>Cada cota com N, abaixo do arrasamento, é uma ponta possível. A carga admissível pelo solo é (Rp + Rl)/FS.</li>
+<li>Num pilar, entre as cotas e os arranjos que atendem a todas as combinações, é escolhido o menor volume de estacas e bloco.</li>
+<li>O bloco é rígido e as estacas são rotuladas nele: a carga de cada uma é N/n ± M·x/Σx². A força horizontal vezes a altura do bloco soma-se ao momento.</li>
+<li>A força horizontal é resistida pelo solo como meio elástico, com o coeficiente tirado do N.</li>
+<li>Na tração, só vale o atrito, reduzido pelo fator da aba Obra.</li>
+<li>Os valores característicos das regiões são informativos: os pilares usam o furo de referência com o fator de segurança global.</li>
+</ul>
+<h2 id="s15">15 Atalhos</h2>
+<div class="tabela-rolagem"><table><caption>Tabela 5: Atalhos</caption>
+<thead><tr><th>Tecla</th><th>Ação</th></tr></thead>
+<tbody><tr><td>Ctrl+N</td><td>Nova obra</td></tr>
+<tr><td>Ctrl+O</td><td>Abrir</td></tr>
+<tr><td>Ctrl+S</td><td>Salvar</td></tr>
+<tr><td>Ctrl+M</td><td>Memória de cálculo</td></tr>
+<tr><td>F1</td><td>Manual de uso</td></tr>
+<tr><td>Ctrl+V</td><td>Colar do Excel, nas tabelas de dados</td></tr>
+<tr><td>Duplo clique no cabeçalho de uma coluna de caixas</td><td>Marcar ou desmarcar todas</td></tr>
+<tr><td>Delete</td><td>Apagar a linha escolhida pelo cabeçalho dela, à esquerda</td></tr>
+</tbody></table></div>
+          <p class="acoes-manual"><a href="../programas.html">← Voltar para Programas</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div><strong style="color:#fff">Beltrão Engenharia de Estruturas</strong><br>Projetos estruturais em concreto armado e aço</div>
+      <div><a href="mailto:alexandre@beltrao.com.br">alexandre@beltrao.com.br</a><br>© <span id="ano">2026</span> Alexandre Nasi Beltrão<br><a href="../privacidade.html">Política de privacidade</a></div>
+    </div>
+  </footer>
+  <script src="../js/site.js"></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1bb5adcb984e46a288d49a3bdd73e391"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

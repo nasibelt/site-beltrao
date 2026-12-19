@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programas | Beltrão Engenharia de Estruturas</title>
+  <meta name="description" content="Programas de engenharia desenvolvidos por Alexandre Nasi Beltrão para uso do escritório de projetos.">
+  <link rel="icon" href="imagens/logo.png" type="image/png">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <a class="marca" href="index.html">
+        <img src="imagens/logo.png" alt="" width="48" height="48">
+        <div><strong>Beltrão</strong><span>Engenharia de Estruturas</span></div>
+      </a>
+      <button class="botao-menu" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="obras.html">Obras</a></li>
+        <li><a href="artigos.html">Artigos</a></li>
+        <li><a href="programas.html" aria-current="page">Programas</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cabeca-pagina">
+      <div class="container">
+        <h1>Programas</h1>
+        <p>Programas de engenharia que desenvolvi para o dia a dia do escritório.</p>
+      </div>
+    </section>
+    <section class="secao">
+      <div class="container">
+        <div class="aviso-interno">
+          <p class="quadro-titulo">Programas de uso interno</p>
+          <p>Estes programas foram desenvolvidos para uso exclusivo do escritório de projetos. Não são comercializados nem estão disponíveis para download. Esta página apresenta o que cada um faz e o seu manual de uso.</p>
+          <p>A exceção é o <a href="programas/septk.html">Septk</a>, distribuído gratuitamente na página <a href="downloads.html">Downloads</a>.</p>
+        </div>
+        <div class="grade" id="lista-programas">
+<!--
+  PARA ACRESCENTAR UM PROGRAMA DE USO INTERNO:
+  1. Em programas/, copie modelo-programa.html com o nome do programa, ex.: programas/nome-do-programa.html,
+     e preencha a descrição e o manual (o aviso de uso interno já vem no modelo).
+     O símbolo do programa vai em imagens/programas/ (SVG ou PNG) e as figuras do manual em imagens/programas/nome-do-programa/.
+  2. Copie o bloco abaixo para a lista e troque nome, descrição e o nome do arquivo.
+  <div class="cartao programa">
+    <img class="simbolo" src="imagens/programas/nome-do-programa.svg" alt="" width="56" height="56">
+    <span class="etiqueta interno">Uso interno</span>
+    <h3>Nome do programa</h3>
+    <p>O que o programa faz, em uma ou duas frases.</p>
+    <a class="rodape-cartao" href="programas/nome-do-programa.html">Conhecer o programa e o manual →</a>
+  </div>
+-->
+          <div class="cartao programa">
+            <img class="simbolo" src="imagens/programas/septk.svg" alt="" width="56" height="56">
+            <span class="etiqueta">Download gratuito</span>
+            <h3>Septk</h3>
+            <p>Dimensionamento de tanque séptico e filtro anaeróbio pela ABNT NBR 17076:2024, com verificações da norma, análise de eficiência do efluente, croqui e memória de cálculo.</p>
+            <a class="rodape-cartao" href="programas/septk.html">Conhecer o programa e o manual →</a>
+          </div>
+          <div class="cartao programa">
+            <img class="simbolo" src="imagens/programas/staks.svg" alt="" width="56" height="56">
+            <span class="etiqueta interno">Uso interno</span>
+            <h3>Staks</h3>
+            <p>Capacidade de carga de estacas pelo SPT (NBR 6122:2019), por Aoki-Velloso e Décourt-Quaresma, com vários furos, escolha da estaca de cada pilar, bloco, flexão e memória de cálculo.</p>
+            <a class="rodape-cartao" href="programas/staks.html">Conhecer o programa e o manual →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div><strong style="color:#fff">Beltrão Engenharia de Estruturas</strong><br>Projetos estruturais em concreto armado e aço</div>
+      <div><a href="mailto:alexandre@beltrao.com.br">alexandre@beltrao.com.br</a><br>© <span id="ano">2026</span> Alexandre Nasi Beltrão<br><a href="privacidade.html">Política de privacidade</a></div>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1bb5adcb984e46a288d49a3bdd73e391"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

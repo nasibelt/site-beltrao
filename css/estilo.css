@@ -27,7 +27,7 @@ a:hover{color:var(--azul-escuro)}
 .menu a:hover{background:var(--cinza-claro);color:var(--azul)}
 .menu a[aria-current=page]{color:var(--azul);box-shadow:inset 0 -3px 0 var(--amarelo)}
 .botao-menu{display:none;background:none;border:1px solid var(--linha);border-radius:4px;padding:8px 10px;cursor:pointer;font:inherit;color:var(--cinza)}
-@media (max-width:900px){
+@media (max-width:1060px){
   .botao-menu{display:block}
   .menu{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--linha)}
   .menu.aberto{display:block}
@@ -174,3 +174,28 @@ h3{color:var(--azul-escuro);margin:0 0 8px;font-size:1.15rem}
 .quadro-titulo{font-weight:700;color:#1c3d7a;letter-spacing:.02em}
 .tabela caption{caption-side:top;text-align:left;font-weight:600;margin-bottom:6px}
 .nota-rodape{font-size:.9em;color:#596070;border-top:1px solid #d9dde3;padding-top:12px;margin-top:28px}
+
+/* Programas */
+.aviso-interno{margin:0 0 32px;padding:16px 20px;background:#fff8d6;border:1px solid #efdf94;border-left:4px solid var(--amarelo);border-radius:4px}
+.aviso-interno p{margin:0 0 8px}
+.aviso-interno p:last-child{margin-bottom:0}
+.aviso-gratuito{margin:8px 0 24px;padding:12px 18px;background:#eef2f9;border-left:4px solid var(--azul);border-radius:4px}
+.aviso-gratuito p{margin:0}
+.etiqueta.interno{background:#fff4c2;color:#6b5600}
+.cartao a.rodape-cartao{font-weight:600;text-decoration:none}
+.cartao a.rodape-cartao:hover{text-decoration:underline}
+.licenca{background:var(--cinza-claro);border-radius:6px;padding:16px 22px;font-size:.95rem}
+.licenca ol{margin:6px 0 10px;padding-left:22px}
+.licenca li{font-size:.95rem;margin:4px 0}
+.licenca p{margin:0}
+.baixar-licenca{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:start;margin:16px 0}
+.baixar-licenca.so-licenca{grid-template-columns:1fr;margin-top:24px;max-width:760px}
+@media (max-width:700px){.baixar-licenca{grid-template-columns:1fr}}
+.cabeca-programa{display:flex;align-items:center;gap:20px}
+.cabeca-programa img{width:72px;height:72px;flex:none;border-radius:16px}
+.cartao .simbolo{width:56px;height:56px;margin-bottom:14px;border-radius:12px}
+.manual .formula{font-family:"Cambria Math",Cambria,Georgia,serif;margin:.5em 0 .5em 2em}
+.manual .aviso{border-left:4px solid #c80;background:#fff6e0;padding:.5em .9em;margin:.9em 0}
+.manual td.num{text-align:right;font-variant-numeric:tabular-nums}
+.manual .tabela-rolagem table{margin:0}
+.manual figcaption{font-weight:600}
