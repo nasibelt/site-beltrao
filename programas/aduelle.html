@@ -64,6 +64,8 @@
 <li class="n1"><a href="#s12">12 Atalhos</a></li>
 <li class="n1"><a href="#s13">13 Convenções de sinal</a></li>
 <li class="n1"><a href="#s14">14 Perguntas comuns</a></li>
+<li class="n1"><a href="#s15">15 Atualizações e termos de uso</a></li>
+<li class="n1"><a href="#s16">16 Histórico de versões</a></li>
 </ul></nav>
 <h2 id="s1">1 O que o programa faz</h2>
 <p>Cálculo, dimensionamento e verificação de aduelas (galerias celulares de concreto): análise pelo método dos elementos finitos em estado plano, esforços nas seções, envoltória, armadura principal pela NBR 6118, verificação à flexo-compressão, deformações e memória de cálculo.</p>
@@ -87,7 +89,7 @@
 <li>Gere a memória de cálculo (Arquivo &gt; Memória de cálculo, Ctrl+M) e salve o projeto (.adu, Ctrl+S).</li>
 </ul>
 <p>Mudar os dados da aduela invalida os resultados até processar de novo; mudar os parâmetros do dimensionamento não exige reprocessar a análise: uma faixa amarela avisa quando os resultados estão desatualizados.</p>
-<p>As figuras deste manual são as de uma galeria de exemplo, com os valores da figura da aba Dados e os parâmetros de fábrica: com os mesmos valores, os resultados devem ser os mesmos.</p>
+<p>As figuras deste manual são as de uma galeria de exemplo, que vai com o instalador (Exemplos\Galeria de exemplo.adu), com os parâmetros de fábrica: com os mesmos valores, os resultados devem ser os mesmos. Para mudar o exemplo, salve-o antes noutra pasta (Arquivo &gt; Salvar como).</p>
 <p>Unidades da tela: no lado direito da barra de estado, clique na unidade para trocar a de força (kN, tf ou kgf) e a de comprimento (m, cm ou mm). A troca vale para os campos da aba Dados, as tabelas e o diagrama de interação, e fica na configuração. O projeto não muda. Continuam nas suas unidades as medidas da armadura (cobrimento e espaçamentos em cm, bitolas em mm), as tensões (MPa), os deslocamentos (mm), os mapas da aba Resultados (kN e cm), a calculadora do recalque, os textos dos avisos e a memória.</p>
 <figure><img src="../imagens/programas/aduelle/figura-01.png" loading="lazy" alt="As unidades da tela, no lado direito da barra de estado"><figcaption>Figura 1: As unidades da tela, no lado direito da barra de estado</figcaption></figure>
 <p>Tabelas: descanse o cursor sobre o título de uma coluna para ver o que ela é. Nas tabelas das abas Seções e Dimensionamento, um clique no título ordena as linhas por ela, e outro clique inverte a ordem.</p>
@@ -96,7 +98,7 @@
 <figure><img src="../imagens/programas/aduelle/figura-02.png" loading="lazy" alt="Aba Dados, com a aduela de exemplo"><figcaption>Figura 2: Aba Dados, com a aduela de exemplo</figcaption></figure>
 <div class="tabela-rolagem"><table><caption>Tabela 1: Campos da aba Dados</caption>
 <thead><tr><th>Campo</th><th>Significado</th></tr></thead>
-<tbody><tr><td>Largura interna, altura interna</td><td>Vão livre e altura livre da célula.</td></tr>
+<tr><td>Largura interna, altura interna</td><td>Vão livre e altura livre da célula.</td></tr>
 <tr><td>Espessura da parede</td><td>Espessura das paredes e das lajes, a mesma para todas.</td></tr>
 <tr><td>Chanfro interno</td><td>Cateto dos chanfros a 45° nos quatro cantos internos; zero, sem chanfro.</td></tr>
 <tr><td>Comprimento da faixa</td><td>Comprimento de galeria calculado (a espessura do estado plano); os resultados são dados por metro.</td></tr>
@@ -108,7 +110,7 @@
 <tr><td>Peso do solo, coeficiente de empuxo</td><td>Para o peso da terra sobre a aduela e o empuxo nas paredes.</td></tr>
 <tr><td>Pavimento, móvel distribuída, móvel concentrada, lado</td><td>Cargas na superfície, espalhadas pelo solo até a laje.</td></tr>
 <tr><td>Peso da água, lençol, enchimento</td><td>Água no solo (empuxo hidrostático abaixo do lençol) e dentro da galeria (0 vazia, 1 cheia).</td></tr>
-</tbody></table></div>
+</table></div>
 <figure><img src="../imagens/programas/aduelle/figura-03.png" loading="lazy" style="width:480px" alt="Aduela de exemplo: 200 × 200 cm, paredes de 20 cm, chanfros de 20 cm"><figcaption>Figura 3: Aduela de exemplo: 200 × 200 cm, paredes de 20 cm, chanfros de 20 cm</figcaption></figure>
 <p>Calcular pelo solo: escolha o método e preencha só os campos que ficam liberados. A conta aparece embaixo, com o aviso se o valor sai da faixa típica do solo escolhido; OK leva os coeficientes para a aba Dados, e a conta vai para a memória.</p>
 <figure><img src="../imagens/programas/aduelle/figura-04.png" loading="lazy" alt="O coeficiente de recalque pelo solo"><figcaption>Figura 4: O coeficiente de recalque pelo solo</figcaption></figure>
@@ -122,20 +124,21 @@
 <figure><img src="../imagens/programas/aduelle/figura-08.png" loading="lazy" alt="Aba Seções: a envoltória das hipóteses últimas"><figcaption>Figura 8: Aba Seções: a envoltória das hipóteses últimas</figcaption></figure>
 <figure><img src="../imagens/programas/aduelle/figura-09.png" loading="lazy" style="width:480px" alt="Cortes da aduela de exemplo"><figcaption>Figura 9: Cortes da aduela de exemplo</figcaption></figure>
 <h2 id="s6">6 Aba Dimensionamento</h2>
-<p>À esquerda, os parâmetros do dimensionamento; à direita, a armadura de cada face de cada corte, a dos chanfros e os avisos. Cada mudança refaz o cálculo depois de uma pausa curta. O botão Salvar como padrão grava os parâmetros na configuração, para os projetos novos. As linhas em vermelho têm aviso, escrito embaixo.</p>
+<p>Em cima, a armadura de cada face de cada corte; embaixo, os parâmetros do dimensionamento, a armadura dos chanfros e os avisos. Cada mudança refaz o cálculo depois de uma pausa curta. O botão Salvar como padrão grava os parâmetros na configuração, para os projetos novos.</p>
+<p>Situação: verde, a face atende; amarelo, atende, mas tem um aviso a conferir (As,T/As fora da faixa ou bitola maior que h/8); vermelho, não atende (a armadura adotada não cobre a necessária, passa da máxima, ou a seção precisa de armadura comprimida). O motivo aparece com o cursor sobre a situação e no quadro dos avisos, que traz também os gerais (cobrimento, fck e módulo de elasticidade). As abas Verificação, Cisalhamento e Deformações usam o mesmo verde e vermelho.</p>
 <figure><img src="../imagens/programas/aduelle/figura-10.png" loading="lazy" alt="Aba Dimensionamento: os parâmetros e a armadura"><figcaption>Figura 10: Aba Dimensionamento: os parâmetros e a armadura</figcaption></figure>
 <div class="tabela-rolagem"><table><caption>Tabela 2: Parâmetros do dimensionamento</caption>
 <thead><tr><th>Parâmetro</th><th>Significado</th></tr></thead>
-<tbody><tr><td>Estado plano</td><td>EPD ou EPT, o usado no dimensionamento e na verificação (veja as perguntas comuns).</td></tr>
+<tr><td>Estado plano</td><td>EPD ou EPT, o usado no dimensionamento e na verificação (veja as perguntas comuns).</td></tr>
 <tr><td>fck, γc, αE, fyk, γs</td><td>Materiais e coeficientes de ponderação; αE só confere o módulo de elasticidade dado.</td></tr>
 <tr><td>Cobrimento nominal</td><td>Da face ao lado de fora da armadura; avisa se é menor que o da classe de agressividade.</td></tr>
-<tr><td>Afastamento dos cortes nos cantos</td><td>Distância dos cortes junto aos cantos ao fim do chanfro; zero, no fim dele.</td></tr>
+<tr><td>Afastamento nos cantos</td><td>Distância dos cortes junto aos cantos ao fim do chanfro; zero, no fim dele.</td></tr>
 <tr><td>Bitolas, espaçamentos mínimo, máximo e múltiplo</td><td>Para escolher as barras de cada face.</td></tr>
 <tr><td>As,T/As mínima e máxima</td><td>Faixa da razão entre a armadura pela resultante de tração e a da flexão; fora dela, aviso.</td></tr>
 <tr><td>Tela soldada de base</td><td>Tela em todas as faces; as barras de complemento ficam no cobrimento, por fora do fio secundário. O banco de telas é editado em Ferramentas &gt; Telas soldadas.</td></tr>
-<tr><td>Prolongamento da barra do chanfro</td><td>Comprimento da barra do chanfro depois de cada dobra.</td></tr>
+<tr><td>Prolongamento no chanfro</td><td>Comprimento da barra do chanfro depois de cada dobra.</td></tr>
 <tr><td>Idades t0 e t</td><td>Para a flecha diferida (fluência).</td></tr>
-</tbody></table></div>
+</table></div>
 <figure><img src="../imagens/programas/aduelle/figura-11.png" loading="lazy" alt="Ferramentas &gt; Telas soldadas"><figcaption>Figura 11: Ferramentas &gt; Telas soldadas</figcaption></figure>
 <figure><img src="../imagens/programas/aduelle/figura-12.png" loading="lazy" style="width:420px" alt="Barra do chanfro, a mesma nos quatro cantos"><figcaption>Figura 12: Barra do chanfro, a mesma nos quatro cantos</figcaption></figure>
 <h2 id="s7">7 Aba Verificação</h2>
@@ -156,12 +159,11 @@
 <h2 id="s11">11 Configuração e arquivos</h2>
 <p>A configuração fica em %APPDATA%\Aduelle\Aduelle.ini, um texto com partes entre colchetes, editável em Ferramentas &gt; Configurações. Ela dá os valores iniciais dos projetos novos (dados, cargas e parâmetros), a exibição, a identificação da memória, o cálculo do recalque e as dicas das tabelas (que podem ser desligadas na parte Exibição). Os botões Salvar como padrão das abas gravam ali os valores da tela. O banco de telas soldadas fica em Telas.ini, na mesma pasta, criado com as telas do catálogo da ArcelorMittal (séries Q, R, M, L e T, nervuradas, CA-60); Restaurar fábrica, na janela das telas, volta a elas.</p>
 <figure><img src="../imagens/programas/aduelle/figura-20.png" loading="lazy" alt="Ferramentas &gt; Configurações"><figcaption>Figura 20: Ferramentas &gt; Configurações</figcaption></figure>
-<p>Termos de uso: no primeiro uso, o programa pede o aceite, registrado em Termos.ini, na mesma pasta. O texto fica em Ajuda &gt; Termos de uso.</p>
 <p>O projeto é gravado em .adu (JSON), com os dados, os parâmetros e o cálculo do recalque; os resultados são refeitos ao abrir. Um .adu de versão anterior abre com os valores que faltam tirados da configuração, com aviso.</p>
 <h2 id="s12">12 Atalhos</h2>
 <div class="tabela-rolagem"><table><caption>Tabela 3: Atalhos de teclado</caption>
 <thead><tr><th>Tecla</th><th>Ação</th></tr></thead>
-<tbody><tr><td>Ctrl+N</td><td>Novo projeto</td></tr>
+<tr><td>Ctrl+N</td><td>Novo projeto</td></tr>
 <tr><td>Ctrl+O</td><td>Abrir</td></tr>
 <tr><td>Ctrl+S</td><td>Salvar</td></tr>
 <tr><td>Ctrl+Shift+S</td><td>Salvar como</td></tr>
@@ -169,7 +171,7 @@
 <tr><td>F5</td><td>Processar</td></tr>
 <tr><td>F1</td><td>Este manual</td></tr>
 <tr><td>Ctrl+1 a Ctrl+7</td><td>Abas Dados, Resultados, Seções, Dimensionamento, Verificação, Cisalhamento e Deformações</td></tr>
-</tbody></table></div>
+</table></div>
 <h2 id="s13">13 Convenções de sinal</h2>
 <ul>
 <li>Coordenadas: x horizontal, com origem no eixo de simetria; y vertical, com origem na face inferior externa.</li>
@@ -183,6 +185,16 @@
 <p>Por que o fim do chanfro concentra tensão? O chanfro enrijece o canto, e a mudança brusca de espessura no fim dele concentra a tensão na face interna, como um entalhe. O valor do pico depende da malha; por isso os cortes junto aos cantos podem ser afastados do fim do chanfro (parâmetro Afastamento), e a razão As,T/As avisa quando a tração na face é um pico localizado.</p>
 <p>Quando usar EPD ou EPT? O EPD representa melhor as peças longas, em que a deformação na direção do eixo da galeria é impedida pelas faixas vizinhas. O EPT é usado em seções de comprimento menor, segmentos curtos em que a deformação longitudinal não é totalmente impedida, como as aduelas segmentadas. A escolha do estado plano é critério do projetista.</p>
 <p>Por que o chanfro tem barras próprias? A tela e as barras das faces seguem os cantos vivos e passam por dentro do concreto do chanfro, afastadas da face inclinada; a barra do chanfro, paralela a ela, recebe a armadura mínima da seção diagonal do canto.</p>
+<h2 id="s15">15 Atualizações e termos de uso</h2>
+<ul>
+<li>Ao abrir, o programa consulta o site www.beltrao.com.br e avisa se há uma versão nova; nada é enviado, baixado nem instalado sozinho. A consulta pode ser desligada na configuração (Programa) e pedida em Ajuda &gt; Verificar atualizações.</li>
+<li>Termos de uso: aceitos no primeiro uso, com o aceite registrado em %APPDATA%\Aduelle\Termos.ini. Ajuda &gt; Termos de uso mostra o texto.</li>
+</ul>
+<h2 id="s16">16 Histórico de versões</h2>
+<p>Versão 0.9.0:</p>
+<ul>
+<li>Primeira versão, para testes.</li>
+</ul>
           <p class="acoes-manual"><a href="../programas.html">← Voltar para Programas</a></p>
         </div>
       </div>
