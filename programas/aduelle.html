@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aduelle | Beltrão Engenharia de Estruturas</title>
+  <meta name="description" content="Aduelle: Aduelas (galerias celulares de concreto) pelo método dos elementos finitos e pela ABNT NBR 6118. Programa de uso interno do escritório.">
+  <link rel="icon" href="../imagens/logo.png" type="image/png">
+  <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <a class="marca" href="../index.html">
+        <img src="../imagens/logo.png" alt="" width="48" height="48">
+        <div><strong>Beltrão</strong><span>Engenharia de Estruturas</span></div>
+      </a>
+      <button class="botao-menu" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="../sobre.html">Sobre</a></li>
+        <li><a href="../servicos.html">Serviços</a></li>
+        <li><a href="../obras.html">Obras</a></li>
+        <li><a href="../artigos.html">Artigos</a></li>
+        <li><a href="../programas.html" aria-current="page">Programas</a></li>
+        <li><a href="../downloads.html">Downloads</a></li>
+        <li><a href="../contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cabeca-pagina">
+      <div class="container cabeca-programa">
+        <img src="../imagens/programas/aduelle.svg" alt="" width="72" height="72">
+        <div>
+          <h1>Aduelle</h1>
+          <p>Aduelas (galerias celulares de concreto) pelo método dos elementos finitos e pela ABNT NBR 6118. Manual de uso, versão 0.9.0.</p>
+        </div>
+      </div>
+    </section>
+    <section class="secao">
+      <div class="container">
+        <div class="artigo manual">
+          <p><a href="../programas.html">← Programas</a></p>
+          <div class="aviso-interno">
+            <p class="quadro-titulo">Programa de uso interno</p>
+            <p>Desenvolvido para uso exclusivo do escritório de projetos. Não é comercializado nem está disponível para download.</p>
+          </div>
+<nav class="sumario" aria-label="Sumário"><h2>Sumário</h2><ul>
+<li class="n1"><a href="#s1">1 O que o programa faz</a></li>
+<li class="n1"><a href="#s2">2 Fluxo de trabalho</a></li>
+<li class="n1"><a href="#s3">3 Aba Dados</a></li>
+<li class="n1"><a href="#s4">4 Aba Resultados</a></li>
+<li class="n1"><a href="#s5">5 Aba Seções</a></li>
+<li class="n1"><a href="#s6">6 Aba Dimensionamento</a></li>
+<li class="n1"><a href="#s7">7 Aba Verificação</a></li>
+<li class="n1"><a href="#s8">8 Aba Cisalhamento</a></li>
+<li class="n1"><a href="#s9">9 Aba Deformações</a></li>
+<li class="n1"><a href="#s10">10 Memória de cálculo</a></li>
+<li class="n1"><a href="#s11">11 Configuração e arquivos</a></li>
+<li class="n1"><a href="#s12">12 Atalhos</a></li>
+<li class="n1"><a href="#s13">13 Convenções de sinal</a></li>
+<li class="n1"><a href="#s14">14 Perguntas comuns</a></li>
+</ul></nav>
+<h2 id="s1">1 O que o programa faz</h2>
+<p>Cálculo, dimensionamento e verificação de aduelas (galerias celulares de concreto): análise pelo método dos elementos finitos em estado plano, esforços nas seções, envoltória, armadura principal pela NBR 6118, verificação à flexo-compressão, deformações e memória de cálculo.</p>
+<p>A aduela é uma galeria celular de concreto de uma célula, retangular, com as paredes e as lajes da mesma espessura e chanfros iguais a 45° nos quatro cantos internos, enterrada e apoiada sobre o solo. Pode ser inteira ou bipartida (com uma junta articulada, a rótula, numa altura dada das paredes).</p>
+<p>A seção transversal é calculada como uma faixa de comprimento dado, em estado plano, pelo método dos elementos finitos, com o solo representado por molas (coeficientes de recalque vertical e horizontal). Os esforços (N, M, V) são integrados das tensões em cortes nas lajes e nas paredes; a armadura principal de cada face sai da tração nela, a seção armada é verificada à flexo-compressão em todas as hipóteses últimas, e as lajes e as paredes, à força cortante sem armadura transversal.</p>
+<p>Limites do programa:</p>
+<ul>
+<li>uma célula, simétrica, com uma espessura só para paredes e lajes e chanfros a 45° iguais nos quatro cantos;</li>
+<li>o solo é um meio elástico de molas independentes (Winkler), sem atrito na interface;</li>
+<li>a força cortante é verificada sem armadura transversal (NBR 6118, 19.4.1): o programa não dimensiona estribos, só avisa quando eles seriam necessários. A abertura de fissuras não é verificada (as deformações só avisam quando o momento passa do de fissuração);</li>
+<li>a armadura calculada é a principal, no plano da seção; a de distribuição, ao longo da galeria, fica a cargo do projetista (ou da direção secundária da tela soldada);</li>
+<li>as cargas são as do programa (solo, empuxo, pavimento, carga móvel, água e peso próprio), combinadas pelas hipóteses geradas por ele.</li>
+</ul>
+<h2 id="s2">2 Fluxo de trabalho</h2>
+<ul>
+<li>Na aba Dados, informe a geometria, o concreto, o solo e as cargas (os valores iniciais são os da configuração).</li>
+<li>Processe com F5 (Análise &gt; Processar): o programa gera a malha, as cargas e as hipóteses, calcula a aduela nos dois estados planos e, em seguida, os esforços nas seções, o dimensionamento, a verificação, o cisalhamento e as deformações.</li>
+<li>Veja as tensões e a deformada na aba Resultados e os esforços na aba Seções.</li>
+<li>Ajuste os parâmetros na aba Dimensionamento: cada mudança refaz o dimensionamento, a verificação, o cisalhamento e as deformações.</li>
+<li>Confira a verificação (aba Verificação, com ✓ ou ✗ no título), o cisalhamento (aba Cisalhamento) e as flechas (aba Deformações).</li>
+<li>Gere a memória de cálculo (Arquivo &gt; Memória de cálculo, Ctrl+M) e salve o projeto (.adu, Ctrl+S).</li>
+</ul>
+<p>Mudar os dados da aduela invalida os resultados até processar de novo; mudar os parâmetros do dimensionamento não exige reprocessar a análise: uma faixa amarela avisa quando os resultados estão desatualizados.</p>
+<p>As figuras deste manual são as de uma galeria de exemplo, com os valores da figura da aba Dados e os parâmetros de fábrica: com os mesmos valores, os resultados devem ser os mesmos.</p>
+<p>Unidades da tela: no lado direito da barra de estado, clique na unidade para trocar a de força (kN, tf ou kgf) e a de comprimento (m, cm ou mm). A troca vale para os campos da aba Dados, as tabelas e o diagrama de interação, e fica na configuração. O projeto não muda. Continuam nas suas unidades as medidas da armadura (cobrimento e espaçamentos em cm, bitolas em mm), as tensões (MPa), os deslocamentos (mm), os mapas da aba Resultados (kN e cm), a calculadora do recalque, os textos dos avisos e a memória.</p>
+<figure><img src="../imagens/programas/aduelle/figura-01.png" loading="lazy" alt="As unidades da tela, no lado direito da barra de estado"><figcaption>Figura 1: As unidades da tela, no lado direito da barra de estado</figcaption></figure>
+<p>Tabelas: descanse o cursor sobre o título de uma coluna para ver o que ela é. Nas tabelas das abas Seções e Dimensionamento, um clique no título ordena as linhas por ela, e outro clique inverte a ordem.</p>
+<h2 id="s3">3 Aba Dados</h2>
+<p>Os dados da aduela, em duas colunas: a geometria, o concreto e o apoio, à esquerda, e o solo, as cargas e a água, à direita, cada campo com a unidade ao lado. O botão Gerar aduela monta a malha e a mostra, sem calcular; o F5 gera e calcula.</p>
+<figure><img src="../imagens/programas/aduelle/figura-02.png" loading="lazy" alt="Aba Dados, com a aduela de exemplo"><figcaption>Figura 2: Aba Dados, com a aduela de exemplo</figcaption></figure>
+<div class="tabela-rolagem"><table><caption>Tabela 1: Campos da aba Dados</caption>
+<thead><tr><th>Campo</th><th>Significado</th></tr></thead>
+<tbody><tr><td>Largura interna, altura interna</td><td>Vão livre e altura livre da célula.</td></tr>
+<tr><td>Espessura da parede</td><td>Espessura das paredes e das lajes, a mesma para todas.</td></tr>
+<tr><td>Chanfro interno</td><td>Cateto dos chanfros a 45° nos quatro cantos internos; zero, sem chanfro.</td></tr>
+<tr><td>Comprimento da faixa</td><td>Comprimento de galeria calculado (a espessura do estado plano); os resultados são dados por metro.</td></tr>
+<tr><td>Tamanho máximo do elemento</td><td>Lado máximo dos elementos da malha; menor, mais preciso e mais lento.</td></tr>
+<tr><td>Bipartida, altura da rótula</td><td>Aduela com junta articulada nas paredes, na proporção dada da altura externa.</td></tr>
+<tr><td>Módulo de elasticidade, Poisson, peso específico</td><td>Do concreto.</td></tr>
+<tr><td>Recalque vertical e horizontal</td><td>Coeficientes de recalque das molas do solo, sob a laje inferior e ao lado das paredes. O botão Calcular pelo solo os estima pelo módulo do solo (Vesic, sapata corrida), pelo SPT ou por uma tabela de valores típicos.</td></tr>
+<tr><td>Embutimento</td><td>Altura de terra sobre a laje superior.</td></tr>
+<tr><td>Peso do solo, coeficiente de empuxo</td><td>Para o peso da terra sobre a aduela e o empuxo nas paredes.</td></tr>
+<tr><td>Pavimento, móvel distribuída, móvel concentrada, lado</td><td>Cargas na superfície, espalhadas pelo solo até a laje.</td></tr>
+<tr><td>Peso da água, lençol, enchimento</td><td>Água no solo (empuxo hidrostático abaixo do lençol) e dentro da galeria (0 vazia, 1 cheia).</td></tr>
+</tbody></table></div>
+<figure><img src="../imagens/programas/aduelle/figura-03.png" loading="lazy" style="width:480px" alt="Aduela de exemplo: 200 × 200 cm, paredes de 20 cm, chanfros de 20 cm"><figcaption>Figura 3: Aduela de exemplo: 200 × 200 cm, paredes de 20 cm, chanfros de 20 cm</figcaption></figure>
+<p>Calcular pelo solo: escolha o método e preencha só os campos que ficam liberados. A conta aparece embaixo, com o aviso se o valor sai da faixa típica do solo escolhido; OK leva os coeficientes para a aba Dados, e a conta vai para a memória.</p>
+<figure><img src="../imagens/programas/aduelle/figura-04.png" loading="lazy" alt="O coeficiente de recalque pelo solo"><figcaption>Figura 4: O coeficiente de recalque pelo solo</figcaption></figure>
+<h2 id="s4">4 Aba Resultados</h2>
+<p>A aduela calculada, com os mapas de tensão (σx, σy, τxy, principais), a malha, as cargas e a deformada. O menu Exibir e os controles da barra escolhem o estado plano (EPD ou EPT), o carregamento ou a hipótese, a componente e a escala da deformada. Esses controles só agem sobre os mapas, e por isso só aparecem nesta aba: nas outras, ficam escondidos. Os padrões da exibição ficam na configuração.</p>
+<figure><img src="../imagens/programas/aduelle/figura-05.png" loading="lazy" alt="Aba Resultados: as tensões, as cargas e a deformada"><figcaption>Figura 5: Aba Resultados: as tensões, as cargas e a deformada</figcaption></figure>
+<figure><img src="../imagens/programas/aduelle/figura-06.png" loading="lazy" style="width:480px" alt="Malha de elementos da aduela de exemplo"><figcaption>Figura 6: Malha de elementos da aduela de exemplo</figcaption></figure>
+<h2 id="s5">5 Aba Seções</h2>
+<p>Os cortes nas lajes e nas paredes (no meio e junto aos cantos, no fim do chanfro, ou afastados dele pelo parâmetro Afastamento), com a tabela dos esforços de cada hipótese, o diagrama das tensões ao longo de um corte e a envoltória: a tração máxima em cada face, para o dimensionamento, e os pares (N, M) extremos, para a verificação. Clicar numa linha destaca o corte na figura, e a seção escolhida vale também nas outras abas. O botão Tensões liga e desliga os diagramas.</p>
+<figure><img src="../imagens/programas/aduelle/figura-07.png" loading="lazy" alt="Aba Seções: os esforços por hipótese"><figcaption>Figura 7: Aba Seções: os esforços por hipótese</figcaption></figure>
+<figure><img src="../imagens/programas/aduelle/figura-08.png" loading="lazy" alt="Aba Seções: a envoltória das hipóteses últimas"><figcaption>Figura 8: Aba Seções: a envoltória das hipóteses últimas</figcaption></figure>
+<figure><img src="../imagens/programas/aduelle/figura-09.png" loading="lazy" style="width:480px" alt="Cortes da aduela de exemplo"><figcaption>Figura 9: Cortes da aduela de exemplo</figcaption></figure>
+<h2 id="s6">6 Aba Dimensionamento</h2>
+<p>À esquerda, os parâmetros do dimensionamento; à direita, a armadura de cada face de cada corte, a dos chanfros e os avisos. Cada mudança refaz o cálculo depois de uma pausa curta. O botão Salvar como padrão grava os parâmetros na configuração, para os projetos novos. As linhas em vermelho têm aviso, escrito embaixo.</p>
+<figure><img src="../imagens/programas/aduelle/figura-10.png" loading="lazy" alt="Aba Dimensionamento: os parâmetros e a armadura"><figcaption>Figura 10: Aba Dimensionamento: os parâmetros e a armadura</figcaption></figure>
+<div class="tabela-rolagem"><table><caption>Tabela 2: Parâmetros do dimensionamento</caption>
+<thead><tr><th>Parâmetro</th><th>Significado</th></tr></thead>
+<tbody><tr><td>Estado plano</td><td>EPD ou EPT, o usado no dimensionamento e na verificação (veja as perguntas comuns).</td></tr>
+<tr><td>fck, γc, αE, fyk, γs</td><td>Materiais e coeficientes de ponderação; αE só confere o módulo de elasticidade dado.</td></tr>
+<tr><td>Cobrimento nominal</td><td>Da face ao lado de fora da armadura; avisa se é menor que o da classe de agressividade.</td></tr>
+<tr><td>Afastamento dos cortes nos cantos</td><td>Distância dos cortes junto aos cantos ao fim do chanfro; zero, no fim dele.</td></tr>
+<tr><td>Bitolas, espaçamentos mínimo, máximo e múltiplo</td><td>Para escolher as barras de cada face.</td></tr>
+<tr><td>As,T/As mínima e máxima</td><td>Faixa da razão entre a armadura pela resultante de tração e a da flexão; fora dela, aviso.</td></tr>
+<tr><td>Tela soldada de base</td><td>Tela em todas as faces; as barras de complemento ficam no cobrimento, por fora do fio secundário. O banco de telas é editado em Ferramentas &gt; Telas soldadas.</td></tr>
+<tr><td>Prolongamento da barra do chanfro</td><td>Comprimento da barra do chanfro depois de cada dobra.</td></tr>
+<tr><td>Idades t0 e t</td><td>Para a flecha diferida (fluência).</td></tr>
+</tbody></table></div>
+<figure><img src="../imagens/programas/aduelle/figura-11.png" loading="lazy" alt="Ferramentas &gt; Telas soldadas"><figcaption>Figura 11: Ferramentas &gt; Telas soldadas</figcaption></figure>
+<figure><img src="../imagens/programas/aduelle/figura-12.png" loading="lazy" style="width:420px" alt="Barra do chanfro, a mesma nos quatro cantos"><figcaption>Figura 12: Barra do chanfro, a mesma nos quatro cantos</figcaption></figure>
+<h2 id="s7">7 Aba Verificação</h2>
+<p>Em cima, as seções com a armadura, as resistências e o maior aproveitamento η; embaixo, os pares (Nd, Md) de todas as hipóteses últimas da seção escolhida e, ao lado, duas vistas: o diagrama de interação, com os pares (azuis dentro, vermelhos fora; o escolhido na tabela, em laranja), e a seção armada, com as barras, a tela, as alturas úteis e as deformações do par crítico no estado-limite, com o domínio. Duplo clique numa seção a abre no programa FlexoCompressão.</p>
+<figure><img src="../imagens/programas/aduelle/figura-13.png" loading="lazy" alt="Aba Verificação: as seções, os pares e o diagrama de interação"><figcaption>Figura 13: Aba Verificação: as seções, os pares e o diagrama de interação</figcaption></figure>
+<figure><img src="../imagens/programas/aduelle/figura-14.png" loading="lazy" alt="Aba Verificação: a seção armada"><figcaption>Figura 14: Aba Verificação: a seção armada</figcaption></figure>
+<figure><img src="../imagens/programas/aduelle/figura-15.png" loading="lazy" style="width:480px" alt="Diagrama de interação: Meio da laje superior"><figcaption>Figura 15: Diagrama de interação: Meio da laje superior</figcaption></figure>
+<figure><img src="../imagens/programas/aduelle/figura-16.png" loading="lazy" style="width:640px" alt="Seção armada: Meio da laje superior"><figcaption>Figura 16: Seção armada: Meio da laje superior</figcaption></figure>
+<h2 id="s8">8 Aba Cisalhamento</h2>
+<p>Em cima, uma linha por seção com a hipótese crítica ao cisalhamento: a face tracionada, cuja armadura entra na taxa ρ1, a altura útil, a normal, a cortante Vd e as resistências VRd1 (sem armadura transversal, NBR 6118, 19.4.1) e VRd2 (bielas), com o aproveitamento η. Na aduela bipartida, a última linha é a rótula, em que a força horizontal passa pelo atrito, VRd = μ·Nd,c. Embaixo, todas as hipóteses últimas da linha escolhida. Uma seção que não atende precisaria de estribos, de mais espessura ou de mais armadura na face tracionada.</p>
+<figure><img src="../imagens/programas/aduelle/figura-17.png" loading="lazy" alt="Aba Cisalhamento"><figcaption>Figura 17: Aba Cisalhamento</figcaption></figure>
+<h2 id="s9">9 Aba Deformações</h2>
+<p>Para cada hipótese de serviço (ELS): o recalque, as variações da altura e da largura, a flecha imediata e a total da laje superior, com a fluência, contra o limite ℓ/250, e o aviso quando o momento passa do de fissuração. A deformada desenhada desconta o movimento rígido do apoio.</p>
+<figure><img src="../imagens/programas/aduelle/figura-18.png" loading="lazy" alt="Aba Deformações"><figcaption>Figura 18: Aba Deformações</figcaption></figure>
+<h2 id="s10">10 Memória de cálculo</h2>
+<p>Arquivo &gt; Memória de cálculo (Ctrl+M) abre a lista dos capítulos (capa, sumário, um por módulo e a conclusão), com os que podem entrar; os desmarcados ficam guardados na configuração. Cada aba tem também o botão Memória, com só o capítulo dela. A memória é um HTML, aberto no navegador, de onde pode ser impresso ou salvo em PDF. A capa leva a empresa, o responsável pelo projeto e o logotipo da empresa, da configuração.</p>
+<figure><img src="../imagens/programas/aduelle/figura-19.png" loading="lazy" alt="Os capítulos da memória de cálculo"><figcaption>Figura 19: Os capítulos da memória de cálculo</figcaption></figure>
+<h2 id="s11">11 Configuração e arquivos</h2>
+<p>A configuração fica em %APPDATA%\Aduelle\Aduelle.ini, um texto com partes entre colchetes, editável em Ferramentas &gt; Configurações. Ela dá os valores iniciais dos projetos novos (dados, cargas e parâmetros), a exibição, a identificação da memória, o cálculo do recalque e as dicas das tabelas (que podem ser desligadas na parte Exibição). Os botões Salvar como padrão das abas gravam ali os valores da tela. O banco de telas soldadas fica em Telas.ini, na mesma pasta, criado com as telas do catálogo da ArcelorMittal (séries Q, R, M, L e T, nervuradas, CA-60); Restaurar fábrica, na janela das telas, volta a elas.</p>
+<figure><img src="../imagens/programas/aduelle/figura-20.png" loading="lazy" alt="Ferramentas &gt; Configurações"><figcaption>Figura 20: Ferramentas &gt; Configurações</figcaption></figure>
+<p>Termos de uso: no primeiro uso, o programa pede o aceite, registrado em Termos.ini, na mesma pasta. O texto fica em Ajuda &gt; Termos de uso.</p>
+<p>O projeto é gravado em .adu (JSON), com os dados, os parâmetros e o cálculo do recalque; os resultados são refeitos ao abrir. Um .adu de versão anterior abre com os valores que faltam tirados da configuração, com aviso.</p>
+<h2 id="s12">12 Atalhos</h2>
+<div class="tabela-rolagem"><table><caption>Tabela 3: Atalhos de teclado</caption>
+<thead><tr><th>Tecla</th><th>Ação</th></tr></thead>
+<tbody><tr><td>Ctrl+N</td><td>Novo projeto</td></tr>
+<tr><td>Ctrl+O</td><td>Abrir</td></tr>
+<tr><td>Ctrl+S</td><td>Salvar</td></tr>
+<tr><td>Ctrl+Shift+S</td><td>Salvar como</td></tr>
+<tr><td>Ctrl+M</td><td>Memória de cálculo</td></tr>
+<tr><td>F5</td><td>Processar</td></tr>
+<tr><td>F1</td><td>Este manual</td></tr>
+<tr><td>Ctrl+1 a Ctrl+7</td><td>Abas Dados, Resultados, Seções, Dimensionamento, Verificação, Cisalhamento e Deformações</td></tr>
+</tbody></table></div>
+<h2 id="s13">13 Convenções de sinal</h2>
+<ul>
+<li>Coordenadas: x horizontal, com origem no eixo de simetria; y vertical, com origem na face inferior externa.</li>
+<li>σ: positiva na tração.</li>
+<li>N: positiva na tração, por metro de galeria.</li>
+<li>M: positivo quando traciona a face interna (a do lado da galeria), por metro de galeria.</li>
+<li>Faces: a externa é a do lado do solo; a interna, a do lado da galeria. Na seção armada desenhada, a externa fica em cima.</li>
+<li>Deformações na seção armada: positivas no encurtamento.</li>
+</ul>
+<h2 id="s14">14 Perguntas comuns</h2>
+<p>Por que o fim do chanfro concentra tensão? O chanfro enrijece o canto, e a mudança brusca de espessura no fim dele concentra a tensão na face interna, como um entalhe. O valor do pico depende da malha; por isso os cortes junto aos cantos podem ser afastados do fim do chanfro (parâmetro Afastamento), e a razão As,T/As avisa quando a tração na face é um pico localizado.</p>
+<p>Quando usar EPD ou EPT? O EPD representa melhor as peças longas, em que a deformação na direção do eixo da galeria é impedida pelas faixas vizinhas. O EPT é usado em seções de comprimento menor, segmentos curtos em que a deformação longitudinal não é totalmente impedida, como as aduelas segmentadas. A escolha do estado plano é critério do projetista.</p>
+<p>Por que o chanfro tem barras próprias? A tela e as barras das faces seguem os cantos vivos e passam por dentro do concreto do chanfro, afastadas da face inclinada; a barra do chanfro, paralela a ela, recebe a armadura mínima da seção diagonal do canto.</p>
+          <p class="acoes-manual"><a href="../programas.html">← Voltar para Programas</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div><strong style="color:#fff">Beltrão Engenharia de Estruturas</strong><br>Projetos estruturais em concreto armado e aço</div>
+      <div><a href="mailto:alexandre@beltrao.com.br">alexandre@beltrao.com.br</a><br>© <span id="ano">2026</span> Alexandre Nasi Beltrão<br><a href="../privacidade.html">Política de privacidade</a></div>
+    </div>
+  </footer>
+  <script src="../js/site.js"></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1bb5adcb984e46a288d49a3bdd73e391"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
