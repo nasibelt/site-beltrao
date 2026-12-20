@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vigamix | Beltrão Engenharia de Estruturas</title>
+  <meta name="description" content="Vigamix: Vigas mistas de aço e concreto biapoiadas, conforme a ABNT NBR 8800:2024. Programa de uso interno do escritório.">
+  <link rel="icon" href="../imagens/logo.png" type="image/png">
+  <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <a class="marca" href="../index.html">
+        <img src="../imagens/logo.png" alt="" width="48" height="48">
+        <div><strong>Beltrão</strong><span>Engenharia de Estruturas</span></div>
+      </a>
+      <button class="botao-menu" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="../sobre.html">Sobre</a></li>
+        <li><a href="../servicos.html">Serviços</a></li>
+        <li><a href="../obras.html">Obras</a></li>
+        <li><a href="../artigos.html">Artigos</a></li>
+        <li><a href="../programas.html" aria-current="page">Programas</a></li>
+        <li><a href="../downloads.html">Downloads</a></li>
+        <li><a href="../contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cabeca-pagina">
+      <div class="container cabeca-programa">
+        <img src="../imagens/programas/vigamix.png" alt="" width="72" height="72">
+        <div>
+          <h1>Vigamix</h1>
+          <p>Vigas mistas de aço e concreto biapoiadas, conforme a ABNT NBR 8800:2024. Manual de uso, versão 0.1.0.</p>
+        </div>
+      </div>
+    </section>
+    <section class="secao">
+      <div class="container">
+        <div class="artigo manual">
+          <p><a href="../programas.html">← Programas</a></p>
+          <div class="aviso-interno">
+            <p class="quadro-titulo">Programa de uso interno</p>
+            <p>Desenvolvido para uso exclusivo do escritório de projetos. Não é comercializado nem está disponível para download.</p>
+          </div>
+<nav class="sumario" aria-label="Sumário"><h2>Sumário</h2><ul>
+<li class="n1"><a href="#s1">1 O que o programa faz</a></li>
+<li class="n1"><a href="#s2">2 Fluxo de trabalho</a></li>
+<li class="n1"><a href="#s3">3 Exemplo passo a passo</a></li>
+<li class="n2"><a href="#s3-1">3.1 As ações da obra</a></li>
+<li class="n2"><a href="#s3-2">3.2 A secundária VM1</a></li>
+<li class="n2"><a href="#s3-3">3.3 A viga de borda VM2</a></li>
+<li class="n2"><a href="#s3-4">3.4 A principal VP1</a></li>
+<li class="n2"><a href="#s3-5">3.5 A vibração do piso</a></li>
+<li class="n1"><a href="#s4">4 Lista de vigas</a></li>
+<li class="n1"><a href="#s5">5 Aba Obra</a></li>
+<li class="n1"><a href="#s6">6 Aba Ações</a></li>
+<li class="n1"><a href="#s7">7 Aba Viga</a></li>
+<li class="n2"><a href="#s7-1">7.1 Viga</a></li>
+<li class="n2"><a href="#s7-2">7.2 Perfil de aço</a></li>
+<li class="n2"><a href="#s7-3">7.3 Laje de concreto</a></li>
+<li class="n2"><a href="#s7-4">7.4 Pinos com cabeça</a></li>
+<li class="n2"><a href="#s7-5">7.5 Serviço, costura e peso próprio</a></li>
+<li class="n1"><a href="#s8">8 Aba Cargas</a></li>
+<li class="n1"><a href="#s9">9 Aba Vibração</a></li>
+<li class="n1"><a href="#s10">10 Aba Resultados</a></li>
+<li class="n1"><a href="#s11">11 Aba Desenhos</a></li>
+<li class="n1"><a href="#s12">12 Aba Perfis</a></li>
+<li class="n1"><a href="#s13">13 Memória de cálculo</a></li>
+<li class="n1"><a href="#s14">14 Configuração e arquivos</a></li>
+<li class="n1"><a href="#s15">15 Critérios adotados</a></li>
+<li class="n1"><a href="#s16">16 Atalhos</a></li>
+<li class="n1"><a href="#s17">17 O que mudou</a></li>
+</ul></nav>
+<h2 id="s1">1 O que o programa faz</h2>
+<p>Vigas mistas de aço e concreto biapoiadas, conforme a ABNT NBR 8800:2024: perfis I, W e H, laje maciça ou com fôrma incorporada, pinos com cabeça, concretagem, flechas, escolha do perfil e memória de cálculo.</p>
+<p>Limites desta versão:</p>
+<ul>
+<li>vigas biapoiadas, só com momento positivo e cargas para baixo;</li>
+<li>perfis I e H duplamente simétricos, laminados (W e HP do catálogo Gerdau) ou soldados (VS e CVS da NBR 5884, ou com as medidas digitadas), com a alma vertical; a alma precisa ser compacta;</li>
+<li>laje maciça ou com fôrma de aço incorporada, com as nervuras perpendiculares ou paralelas à viga, e pinos com cabeça;</li>
+<li>a vibração do piso é a do método simplificado do Anexo I, para o caminhar de pessoas;</li>
+<li>ficam de fora as vigas contínuas, as treliças, os perfis U e formados a frio, a pré-laje, as aberturas na alma, as ligações e a análise dinâmica do piso.</li>
+</ul>
+<h2 id="s2">2 Fluxo de trabalho</h2>
+<ul>
+<li>Arquivo &gt; Nova obra começa com uma viga e com as ações mais comuns (sobrecarga de construção, revestimento e sobrecarga), com os padrões da configuração.</li>
+<li>Na aba Ações, as ações da obra, as mesmas em todas as vigas: o nome, a categoria, a fase e o uso. Elas dão as combinações, também iguais em todas as vigas.</li>
+<li>Na aba Viga, o vão, as distâncias até as vigas vizinhas ou à borda, o perfil, a laje, os pinos e as opções de serviço.</li>
+<li>Na aba Cargas, as cargas da viga, uma linha por carga, cada uma de uma ação da obra. O peso próprio do perfil e da laje entra sozinho.</li>
+<li>O cálculo é refeito a cada mudança: a barra de estado mostra a situação (Atende, Não atende, dados incompletos) e o que governa.</li>
+<li>Na aba Perfis, o programa procura o perfil mais leve que atende, laminado ou soldado, conforme o tipo da viga; o botão Adotar troca o perfil da viga.</li>
+<li>As abas Resultados e Desenhos mostram as verificações, o passo a passo e as figuras; Arquivo &gt; Memória de cálculo gera o documento.</li>
+<li>Arquivo &gt; Salvar grava a obra (.vgx), com todas as vigas.</li>
+</ul>
+<h2 id="s3">3 Exemplo passo a passo</h2>
+<p>Um piso de escritório com módulos de 9 m por 8 m. As secundárias vencem os 8 m, a cada 3 m, e apoiam-se nas principais, de 9 m. Na borda, a laje passa 30 cm da viga e há uma parede de 5 kN/m. As figuras deste manual são as deste exemplo: preenchendo os mesmos valores, os resultados devem ser os mesmos.</p>
+<h3 id="s3-1">3.1 As ações da obra</h3>
+<ul>
+<li>Arquivo &gt; Nova obra. Na aba Obra, preencha a identificação.</li>
+<li>Na aba Ações, já estão a Sobrecarga de construção, o Revestimento e a Sobrecarga. Confira o uso do piso da sobrecarga.</li>
+</ul>
+<h3 id="s3-2">3.2 A secundária VM1</h3>
+<ul>
+<li>Na aba Viga: nome VM1, vão 8 m, e "viga vizinha a" 3 m dos dois lados.</li>
+<li>Na laje, o tipo "fôrma, nervuras perpendiculares" e o botão Fôrma: escolha a Metform MF-75 e, em Vãos contínuos, 3 ou mais. A linha da laje de 140 mm com a fôrma de 0,80 mm atende aos 4 kN/m² em 3 m, sem escoras. Ok. O tc passa a 65 mm.</li>
+<li>Nos pinos: diâmetro 19 e altura 115 mm (75 da nervura + 40, o mínimo acima da fôrma). Deixe os outros vazios.</li>
+<li>Em Estado de serviço, marque Adotar a contraflecha sugerida. Em Armadura de costura, marque Informar e ponha 1,96 cm²/m na superior (uma tela Q196).</li>
+<li>Na aba Cargas: Sobrecarga de construção, por área, 1; Revestimento, por área, 1; Sobrecarga, por área, 3. O peso do perfil, da laje e da fôrma entra sozinho.</li>
+<li>Na aba Perfis, Procurar mostra os que atendem. Escolha o W 360 x 32,9 e Adotar.</li>
+</ul>
+<h3 id="s3-3">3.3 A viga de borda VM2</h3>
+<ul>
+<li>Com a VM1 escolhida, o botão Duplicar, e o nome VM2.</li>
+<li>Do lado direito, troque "viga vizinha a" por "borda da laje a" e ponha 0,3 m. O croqui passa a mostrar a borda.</li>
+<li>Na aba Cargas, acrescente a parede: Revestimento, por comprimento, 5. A mesma ação pode ter várias linhas.</li>
+</ul>
+<h3 id="s3-4">3.4 A principal VP1</h3>
+<ul>
+<li>Duplique a VM1 e troque o nome para VP1. Vão 9 m; vigas vizinhas a 8 m dos dois lados (as distâncias dão a largura efetiva).</li>
+<li>Na laje, o tipo "fôrma, nervuras paralelas": a fôrma que é perpendicular às secundárias corre ao longo da principal.</li>
+<li>Mesa destravada em 3 m: durante a concretagem, só as secundárias travam a mesa.</li>
+<li>Em Peso próprio, deixe marcado o do perfil, que é só desta viga, e desmarque "Somar o da laje e o da fôrma": ele já vem nas reações das secundárias, e marcado entraria duas vezes.</li>
+<li>Na aba Cargas, apague as cargas por área, pela mesma razão.</li>
+<li>Acrescente uma linha com a forma "reação de viga", o valor VM1;1 e a posição 2x3;2x6: duas reações a 3 m (uma secundária de cada lado) e duas a 6 m. A VM1 é simétrica, e as reações dos dois apoios são iguais; se não fossem, seriam duas linhas, VM1;1 e VM1;2, cada uma em 3;6.</li>
+<li>Escolha o W 530 x 66,0 pelo botão Perfil, ou pela aba Perfis.</li>
+</ul>
+<figure><img src="../imagens/programas/vigamix/figura-01.png" loading="lazy" alt="Na principal, só o peso do perfil fica marcado"><figcaption>Figura 1: Na principal, só o peso do perfil fica marcado</figcaption></figure>
+<h3 id="s3-5">3.5 A vibração do piso</h3>
+<ul>
+<li>Com a VM1 escolhida, marque na aba Vibração a análise do piso: escritório, aceleração de pico e forro suspenso.</li>
+<li>Viga principal: ne = 3 (três espaços de 3 m nos 9 m) e Ip = 123.900 cm⁴. A seção da aba Vibração mostra de onde sai esse valor.</li>
+<li>Tamanho do piso: 3 vãos desta viga e 3 da principal. É a vibração que passa a governar a VM1, e por isso ela fica com o W 360 x 32,9, e não com o W 310 x 32,7, que atende no limite.</li>
+</ul>
+<p>As repetições são as de um piso de 3 por 3 módulos: são 10 linhas de secundárias em 3 vãos, e as duas linhas de fora são de borda, o que dá 24 VM1 e 6 VM2. As principais das duas linhas internas são 6 VP1; as das linhas de fora recebem secundárias de um lado só, e seriam outra viga.</p>
+<div class="tabela-rolagem"><table><caption>Tabela 1: Os resultados do exemplo</caption>
+<thead><tr><th>Viga</th><th>Perfil</th><th>MSd (kN·m)</th><th>MRd (kN·m)</th><th>Reação de cálculo (kN)</th><th>Pinos por lado</th><th>Contraflecha (mm)</th><th>Flecha final (mm)</th><th>Governa</th></tr></thead>
+<tbody><tr><td>VM1</td><td>W 360 x 32,9</td><td class="num">233</td><td class="num">291</td><td class="num">116,6</td><td class="num">7</td><td class="num">25</td><td class="num">10,3</td><td>vibração, 88%</td></tr>
+<tr><td>VM2</td><td>W 360 x 32,9</td><td class="num">201</td><td class="num">288</td><td class="num">100,6</td><td class="num">7</td><td class="num">15</td><td class="num">14,8</td><td>momento, 70%</td></tr>
+<tr><td>VP1</td><td>W 530 x 66,0</td><td class="num">708</td><td class="num">834</td><td class="num">236,8</td><td class="num">18</td><td class="num">25</td><td class="num">10,0</td><td>concretagem, 98%</td></tr>
+</tbody></table></div>
+<p>Confira à mão: cada ponto da VP1 recebe duas reações de 116,6 kN. A 3 m de cada apoio, elas dão 2 · 116,6 · 3 = 699 kN·m, e o resto dos 708 kN·m é o peso da própria viga. Na concretagem, a VP1 fica perto do limite, e o programa alerta para a mesa destravada: trave-a, ou analise a estabilidade à parte.</p>
+<h2 id="s4">4 Lista de vigas</h2>
+<p>À esquerda, as vigas da obra, cada uma com a situação na frente: ✓ atende, ✗ não atende e ? dados incompletos. Nova cria uma viga com os padrões, Duplicar copia a escolhida (o caso comum de vigas parecidas) e Remover a apaga. As abas mostram sempre a viga escolhida; nas abas Obra e Ações, que são da obra inteira, a lista fica bloqueada. Uma viga que recebe a reação de outra é calculada depois dela; numa referência circular (a VM1 recebe da VM2, e a VM2 da VM1), o programa pergunta se tenta por iterações: a primeira volta começa com as reações que faltam iguais a zero, e as vigas são recalculadas até as reações se estabilizarem. Sem as iterações, ou se elas não convergirem (uma viga apoiada sobre o apoio da outra, por exemplo), as vigas do ciclo ficam como não atendidas.</p>
+<h2 id="s5">5 Aba Obra</h2>
+<p>Identificação da obra (nome, local, cliente, responsável técnico, registro, ART, data e observações), que entra na capa e nos dados da memória. Sem responsável na obra, a capa usa o da configuração. Nenhum campo é obrigatório para o cálculo.</p>
+<figure><img src="../imagens/programas/vigamix/figura-02.png" loading="lazy" alt="Aba Obra"><figcaption>Figura 2: Aba Obra</figcaption></figure>
+<h2 id="s6">6 Aba Ações</h2>
+<p>As ações da obra (os estados de carga), uma por linha. Elas são as mesmas em todas as vigas, e por isso as combinações também: cada viga só dá as suas cargas de cada ação, na aba Cargas, e a ação sem carga numa viga entra nela com zero.</p>
+<ul>
+<li>Categoria: dá o γ (Tabela 1): permanentes (estrutura de aço, industrializados, moldados no local, construtivos em geral) ou variáveis (uso e ocupação, ou truncada).</li>
+<li>Fase: só na concretagem (a sobrecarga de construção, que sai depois), antes da cura (pesos que ficam) ou depois da cura, na viga já mista. Uma variável não pode ser de antes da cura, nem uma permanente só da concretagem.</li>
+<li>Uso do piso: dá os ψ (Tabela 2); só vale nas variáveis de uso e ocupação, e fica cinzento nas outras.</li>
+<li>Trocar o nome de uma ação leva as cargas das vigas junto. Uma ação com cargas não pode ser apagada: apague ou troque as cargas antes.</li>
+<li>O peso do perfil, o da laje e o da fôrma entram sozinhos (aba Viga, Peso próprio), e os nomes deles não podem ser usados.</li>
+</ul>
+<p>Embaixo, as combinações da obra, com as expressões (γ e ψ de cada ação). As de construção só valem nas vigas sem escoras.</p>
+<figure><img src="../imagens/programas/vigamix/figura-03.png" loading="lazy" alt="Aba Ações: as ações da obra e, embaixo, as combinações que elas dão"><figcaption>Figura 3: Aba Ações: as ações da obra e, embaixo, as combinações que elas dão</figcaption></figure>
+<div class="tabela-rolagem"><table><caption>Tabela 2: Que categoria e fase usar</caption>
+<thead><tr><th>Ação</th><th>Categoria</th><th>Fase</th></tr></thead>
+<tbody><tr><td>Sobrecarga de construção (gente e equipamento na concretagem; a norma pede ao menos 1 kN/m²)</td><td>variável, uso e ocupação</td><td>só na concretagem</td></tr>
+<tr><td>Contrapiso, revestimento, forro, instalações, paredes</td><td>permanente, construtivos em geral</td><td>depois da cura</td></tr>
+<tr><td>Sobrecarga de uso do piso</td><td>variável, uso e ocupação, com o uso do piso</td><td>depois da cura</td></tr>
+<tr><td>Peso de outra peça de aço apoiada na viga antes da concretagem</td><td>permanente, estrutura de aço</td><td>antes da cura</td></tr>
+</tbody></table></div>
+<h2 id="s7">7 Aba Viga</h2>
+<p>Os dados da viga escolhida na lista. Ao lado dos campos, os croquis mostram onde fica cada medida e acompanham o que é digitado. Os comprimentos da viga são em m, e as medidas do perfil, da laje e dos pinos, em mm. Um valor fora do limite fica em vermelho ao ser digitado, e os campos que não valem na escolha ficam bloqueados. O texto cinza dentro de um campo vazio é o que o programa adota.</p>
+<figure><img src="../imagens/programas/vigamix/figura-04.png" loading="lazy" alt="Aba Viga, com a secundária VM1"><figcaption>Figura 4: Aba Viga, com a secundária VM1</figcaption></figure>
+<h3 id="s7-1">7.1 Viga</h3>
+<figure><img src="../imagens/programas/vigamix/figura-05.png" loading="lazy" alt="Viga: o vão e as vigas vizinhas"><figcaption>Figura 5: Viga: o vão e as vigas vizinhas</figcaption></figure>
+<div class="tabela-rolagem"><table><caption>Tabela 3: Campos da viga</caption>
+<thead><tr><th>Campo</th><th>Como preencher</th><th>Vazio ou cinza</th></tr></thead>
+<tbody><tr><td>Nome</td><td>O da planta. É por ele que outra viga recebe a reação desta (VM1;1)</td><td>obrigatório, sem repetir</td></tr>
+<tr><td>Repetições</td><td>Quantas vigas iguais a esta há na obra, contando com ela. Aparece na lista depois do nome, (8x), e multiplica os materiais (comprimento, peso e pinos) no resumo para detalhamento e na memória. Não muda as cargas: as reações que vão para outra viga dependem só das posições digitadas nela</td><td>1, o mínimo</td></tr>
+<tr><td>Vão entre apoios</td><td>Entre os centros dos apoios, em m</td><td>obrigatório</td></tr>
+<tr><td>Esquerda e Direita</td><td>"viga vizinha a": a distância entre os eixos das vigas. "borda da laje a": a distância do eixo até a borda, no lado em balanço. A esquerda é a de quem vai do apoio esquerdo ao direito, e fica em cima na planta</td><td>não há viga vizinha</td></tr>
+<tr><td>Escorada durante a concretagem</td><td>Marque se a viga fica sobre escoras até a cura: ela não recebe o concreto fresco sozinha</td><td>sem escoras</td></tr>
+<tr><td>Mesa destravada em</td><td>A distância entre as travas da mesa de cima durante a concretagem, em m. Com as nervuras perpendiculares e a fôrma fixada, a fôrma trava a mesa: deixe vazio. Com as nervuras paralelas, em geral é a distância entre as secundárias</td><td>mesa travada</td></tr>
+</tbody></table></div>
+<p>Viga principal sem vizinhas: deixe as distâncias em branco, ou em zero. O programa entende que a laje continua dos dois lados, e usa a largura efetiva de L/8 de cada lado, mas nenhuma carga da laje vai direto para a viga: nem o peso, nem as cargas por área. Elas só vêm pelas reações das secundárias. Confira se a laje existe mesmo nessa largura. Num lado sem laje, escolha "borda da laje a", com zero.</p>
+<p>No croqui, a faixa sombreada é a laje que a viga carrega: metade da distância até cada vizinha, e o balanço inteiro. Do lado da borda, a laje aparece em vermelho:</p>
+<figure><img src="../imagens/programas/vigamix/figura-06.png" loading="lazy" alt="A VM2: à direita, a borda da laje em balanço"><figcaption>Figura 6: A VM2: à direita, a borda da laje em balanço</figcaption></figure>
+<h3 id="s7-2">7.2 Perfil de aço</h3>
+<figure><img src="../imagens/programas/vigamix/figura-07.png" loading="lazy" alt="Perfil: o tipo, o botão que abre a biblioteca e as medidas"><figcaption>Figura 7: Perfil: o tipo, o botão que abre a biblioteca e as medidas</figcaption></figure>
+<div class="tabela-rolagem"><table><caption>Tabela 4: Campos do perfil</caption>
+<thead><tr><th>Campo</th><th>Como preencher</th><th>Vazio ou cinza</th></tr></thead>
+<tbody><tr><td>Tipo</td><td>Laminado W ou HP, ou soldado. Ele escolhe a biblioteca que o botão Perfil abre, e a da busca na aba Perfis</td><td>laminado</td></tr>
+<tr><td>Perfil</td><td>O botão abre a biblioteca</td><td>obrigatório</td></tr>
+<tr><td>d, bf, tf e tw</td><td>Só mostram o perfil escolhido: as medidas de um soldado são digitadas na biblioteca</td><td>não se digitam</td></tr>
+<tr><td>Filete de solda</td><td>A perna do filete entre a alma e as mesas, em mm</td><td>só nos soldados</td></tr>
+<tr><td>fy</td><td>345 MPa no ASTM A572 Gr. 50, comum nos laminados. Confira o do aço especificado, sobretudo nos soldados</td><td>obrigatório</td></tr>
+</tbody></table></div>
+<p>Na biblioteca, filtre pela série e pela altura nominal. O clique no cabeçalho de uma coluna ordena por ela, e outro clique inverte: o clique em kg/m, por exemplo, põe os mais leves em cima. O duplo clique numa linha escolhe o perfil. Os laminados são os do catálogo Gerdau:</p>
+<figure><img src="../imagens/programas/vigamix/figura-08.png" loading="lazy" alt="Biblioteca dos laminados W e HP"><figcaption>Figura 8: Biblioteca dos laminados W e HP</figcaption></figure>
+<p>Os soldados são os VS e CVS da NBR 5884. Para outro I de três chapas, com as mesas iguais, escolha a série "medidas livres" e digite as quatro medidas à direita. Algumas designações da norma valem para dois perfis de larguras diferentes: nelas, o nome leva a largura, como VS 300 x 28 (bf 120).</p>
+<figure><img src="../imagens/programas/vigamix/figura-09.png" loading="lazy" alt="Biblioteca dos soldados, com as medidas livres"><figcaption>Figura 9: Biblioteca dos soldados, com as medidas livres</figcaption></figure>
+<h3 id="s7-3">7.3 Laje de concreto</h3>
+<figure><img src="../imagens/programas/vigamix/figura-10.png" loading="lazy" alt="Laje, com a fôrma escolhida na biblioteca"><figcaption>Figura 10: Laje, com a fôrma escolhida na biblioteca</figcaption></figure>
+<div class="tabela-rolagem"><table><caption>Tabela 5: Campos da laje</caption>
+<thead><tr><th>Campo</th><th>Como preencher</th><th>Vazio ou cinza</th></tr></thead>
+<tbody><tr><td>Tipo</td><td>Maciça, ou com fôrma e as nervuras perpendiculares à viga (o caso das secundárias) ou paralelas (o das principais)</td><td>obrigatório</td></tr>
+<tr><td>Fôrma</td><td>O botão abre a biblioteca dos fabricantes</td><td>medidas livres</td></tr>
+<tr><td>Espessura tc</td><td>Na maciça, a da laje; com fôrma, só a do concreto acima dela, ao menos 50 mm. Laje de 140 com nervura de 75: tc = 65</td><td>obrigatório</td></tr>
+<tr><td>hF, bF e passo</td><td>Vêm da biblioteca. Só se digitam nas medidas livres: hF é a altura da nervura, até 75 mm (NBR 8800:2024, L.2.6); bF, a largura média dela; o passo, a distância entre os eixos das nervuras</td><td>bloqueados com a fôrma da biblioteca</td></tr>
+<tr><td>fck e Agregado</td><td>A resistência do concreto, e a rocha da brita, que muda o módulo de elasticidade (basalto, mais rígido; calcário e arenito, menos)</td><td>granito</td></tr>
+<tr><td>Fôrma na costura</td><td>A área de aço da fôrma por metro, se ela é contínua ou ancorada sobre a viga, com as nervuras perpendiculares</td><td>a fôrma não conta</td></tr>
+</tbody></table></div>
+<p>Na biblioteca de fôrmas, do alto para baixo:</p>
+<ul>
+<li>Vão da laje: a maior distância até uma viga vizinha. Já vem preenchido, e pode ser trocado.</li>
+<li>Vãos contínuos: quantos vãos da laje uma fôrma vence sem emenda. Muda o vão sem escoras.</li>
+<li>Carga sobreposta: a característica, sem o peso da laje. Vem da aba Cargas, com a soma das cargas por área de depois da cura.</li>
+<li>Tabela: cada linha é uma altura de laje com uma espessura de fôrma. A coluna hF é a altura da nervura, e tc, o concreto acima dela. Escolha uma que atende e que não precise de escoras. O clique no cabeçalho ordena: por Laje (kN/m²), a mais leve fica em cima.</li>
+<li>Fôrma contínua, ou ancorada, sobre a viga: marque só se for assim na obra. A área da fôrma passa a contar na costura.</li>
+</ul>
+<figure><img src="../imagens/programas/vigamix/figura-11.png" loading="lazy" alt="Biblioteca das lajes com fôrma incorporada"><figcaption>Figura 11: Biblioteca das lajes com fôrma incorporada</figcaption></figure>
+<p>As cargas são as da tabela do fabricante, no vão tabelado igual ou logo acima do da laje: confira com a edição atual do catálogo. O programa não verifica a laje entre as vigas, nem a armadura negativa. A Tibre entra só com as medidas do desenho dela, sem tabela de cargas e com o peso calculado; a altura cotada, de 76 mm, passa do limite de 75 mm da norma, e a viga mista não atende com ela: confirme a cota com o fabricante.</p>
+<p>Para uma fôrma de outro fabricante, o botão Minhas fôrmas: uma linha por fôrma e espessura, com os dados do catálogo. As bases inferior e superior são as da nervura de concreto, isto é, da onda baixa da chapa. Elas ficam em %APPDATA%\Vigamix\Fôrmas.ini. A obra guarda as medidas da fôrma escolhida, e não muda com a biblioteca.</p>
+<figure><img src="../imagens/programas/vigamix/figura-12.png" loading="lazy" alt="Minhas fôrmas: as de outros fabricantes"><figcaption>Figura 12: Minhas fôrmas: as de outros fabricantes</figcaption></figure>
+<h3 id="s7-4">7.4 Pinos com cabeça</h3>
+<figure><img src="../imagens/programas/vigamix/figura-13.png" loading="lazy" alt="Pinos, com as medidas nos dois cortes"><figcaption>Figura 13: Pinos, com as medidas nos dois cortes</figcaption></figure>
+<div class="tabela-rolagem"><table><caption>Tabela 6: Campos dos pinos</caption>
+<thead><tr><th>Campo</th><th>Como preencher</th><th>Vazio ou cinza</th></tr></thead>
+<tbody><tr><td>Diâmetro</td><td>Até 19 mm com fôrma</td><td>obrigatório</td></tr>
+<tr><td>Altura soldada</td><td>Depois da solda. Com fôrma, ao menos hF + 40 mm, e deixando 10 mm de concreto em cima: numa laje de 140 com nervura de 75, de 115 a 130 mm</td><td>obrigatório</td></tr>
+<tr><td>fucs</td><td>A resistência à ruptura do aço do pino, em MPa</td><td>420 numa viga nova</td></tr>
+<tr><td>Lado a lado</td><td>Quantos pinos em cada seção, atravessados na mesa</td><td>1 numa viga nova</td></tr>
+<tr><td>Distância entre eles</td><td>Entre os eixos, só com dois ou mais lado a lado</td><td>quatro diâmetros</td></tr>
+<tr><td>emh</td><td>Da face do pino à alma da nervura, a meia altura dela, do lado do momento máximo (o do meio do vão). Em vermelho no croqui. Menos de 50 mm reduz a resistência do pino</td><td>no meio da nervura</td></tr>
+<tr><td>Soldado direto no perfil</td><td>Com as nervuras paralelas, se a fôrma é interrompida sobre a viga</td><td>através da fôrma</td></tr>
+<tr><td>Pinos por lado</td><td>De cada lado do momento máximo, para impor um número</td><td>o menor que atende</td></tr>
+</tbody></table></div>
+<h3 id="s7-5">7.5 Serviço, costura e peso próprio</h3>
+<figure><img src="../imagens/programas/vigamix/figura-14.png" loading="lazy" alt="Estado de serviço"><figcaption>Figura 14: Estado de serviço</figcaption></figure>
+<div class="tabela-rolagem"><table><caption>Tabela 7: Campos do estado de serviço</caption>
+<thead><tr><th>Campo</th><th>Como preencher</th><th>Vazio ou cinza</th></tr></thead>
+<tbody><tr><td>Combinação</td><td>A da verificação da flecha</td><td>quase permanente</td></tr>
+<tr><td>Limite da flecha</td><td>Piso, L/350; cobertura, L/250; viga que suporta pilares, L/500</td><td>piso, L/350</td></tr>
+<tr><td>Alvenaria solidarizada</td><td>Marque se há parede ligada à viga: a flecha também fica limitada a 15 mm</td><td>sem parede</td></tr>
+<tr><td>Contraflecha</td><td>A informada, ou a sugerida pelo programa, que é a flecha dos pesos de antes da cura, arredondada para baixo a 5 mm</td><td>0</td></tr>
+</tbody></table></div>
+<figure><img src="../imagens/programas/vigamix/figura-15.png" loading="lazy" alt="Armadura de costura"><figcaption>Figura 15: Armadura de costura</figcaption></figure>
+<p>Armadura de costura: a transversal à viga, contínua sobre ela, em cm²/m. Uma tela Q196 tem 1,96. Inferior é a de baixo da cabeça dos pinos, e superior, a de cima. Sem informar, o programa dá a necessária, com um alerta.</p>
+<p>Peso próprio: são duas opções. O do perfil é sempre desta viga: deixe marcado. O da laje, com o da fôrma, é o da faixa que a viga carrega: desmarque numa viga que recebe a laje pelas reações de outras (a principal do exemplo), senão ele entra duas vezes. Numa obra gravada antes desta divisão, a opção única vale para os dois.</p>
+<h2 id="s8">8 Aba Cargas</h2>
+<p>Uma linha por carga desta viga: a ação da obra (escolhida na lista), a forma, o valor e a posição. Uma ação pode ter várias linhas: várias concentradas da mesma sobrecarga, por exemplo. A coluna Unidade mostra a unidade do valor, conforme a forma.</p>
+<ul>
+<li>Concentrada: o valor em kN e, em "Posição ou início", a distância da carga ao apoio esquerdo, em m (vazia: o meio do vão). Fim e Valor no fim não valem e ficam cinzentos.</li>
+<li>Por comprimento (kN/m) ou por área (kN/m², multiplicada pela faixa de laje da viga): o trecho vai de "Posição ou início" a "Fim", medidos do apoio esquerdo (vazios: o vão todo). "Valor no fim" faz a carga trapezoidal (vazio: uniforme).</li>
+<li>Reação de viga: a viga apoiada em outra (uma secundária numa principal). No valor, o nome da viga de origem e o apoio, separados por ponto e vírgula: VM1;1 é o apoio esquerdo da VM1, e VM1;2 o direito; em "Posição ou início", onde ela se apoia nesta viga (vazia: o meio do vão). Não tem ação: vem ação por ação, cada reação característica da viga de origem (também a do peso próprio e as que ela recebe) na ação de mesmo nome desta viga. Trocar o nome da viga de origem leva a reação junto.</li>
+<li>Várias posições: na concentrada e na reação, uma linha vale por várias cargas iguais, com as posições separadas por ponto e vírgula e as repetições na frente, com um x. Por exemplo, 2x2,1;2x4,8;2x3,6 põe seis cargas, duas em cada posição, e 1,5;3;4,5 põe três. O valor é o de cada carga, e não a soma.</li>
+<li>Exemplo: uma parede de 4 kN/m entre 1 m e 7 m: por comprimento, 4, início 1, fim 7. Um equipamento de 20 kN a 3 m: concentrada, 20, posição 3. A VM1 apoiada a 4 m: reação de viga, VM1;2, posição 4.</li>
+<li>Ctrl+V cola uma tabela do Excel a partir da célula atual, nas colunas Ação, Forma, Valor, Posição ou início, Fim e Valor no fim; uma colagem com erro é recusada inteira, com a linha e a coluna de cada erro.</li>
+</ul>
+<figure><img src="../imagens/programas/vigamix/figura-16.png" loading="lazy" alt="Aba Cargas da VM2: as cargas por área e a parede, por comprimento"><figcaption>Figura 16: Aba Cargas da VM2: as cargas por área e a parede, por comprimento</figcaption></figure>
+<p>Na principal, só as reações: o peso do perfil entra sozinho. As duas em cada ponto, 2x3;2x6, são as secundárias dos dois lados:</p>
+<figure><img src="../imagens/programas/vigamix/figura-17.png" loading="lazy" alt="Aba Viga, com a principal VP1"><figcaption>Figura 17: Aba Viga, com a principal VP1</figcaption></figure>
+<figure><img src="../imagens/programas/vigamix/figura-18.png" loading="lazy" alt="Aba Cargas da VP1: as reações das secundárias, numa linha só"><figcaption>Figura 18: Aba Cargas da VP1: as reações das secundárias, numa linha só</figcaption></figure>
+<p>Embaixo, as combinações da obra com os esforços desta viga: o momento máximo, a posição dele, o cortante e as reações. Enquanto a viga tem dados incompletos, as combinações aparecem sem os esforços, e a barra de estado diz o que falta.</p>
+<h2 id="s9">9 Aba Vibração</h2>
+<p>Opcional: com "Analisar a vibração do piso" marcado, a viga é tratada como a secundária de um piso, pelo método simplificado do Anexo I (caminhar de pessoas, frequência de 3 a 9 Hz). Desmarcado, fica só a frequência da viga isolada, informativa.</p>
+<ul>
+<li>Ocupação: dá o amortecimento da Tabela I.2, os limites da Tabela I.3 e se a sobrecarga entra na massa (0,1 dela; nada nas garagens, passarelas e circulação de público). Nos hospitais a norma dá uma faixa de limites, e vale o menor.</li>
+<li>Critério: aceleração de pico ou fator de resposta. Os dois são calculados e podem discordar; o escolhido decide, e o outro só alerta.</li>
+<li>Amortecimento: o do sistema estrutural (0,010), o do forro e o das paredes do piso ao teto (0,020 a 0,050), somados ao da ocupação.</li>
+<li>Viga principal: ne é o número de espaços entre secundárias no vão da principal (Lp = ne·b). Com ne = 1 a viga se apoia em pilares ou paredes, e só há o modo A. Com ne ≥ 2, informe a inércia mista da principal (com a largura efetiva, Ec = 38 GPa e o concreto não fissurado).</li>
+<li>Tamanho do piso: nb e np, os vãos em sequência desta viga e da principal, limitam a largura da faixa que vibra.</li>
+<li>Borda livre: a viga ou a principal na borda da laje, sem ligação com a fachada, vibram com uma faixa menor.</li>
+</ul>
+<p>À direita, a massa, as inércias, cada modo com a flecha, a frequência, a massa modal e as respostas, e os limites. A busca de perfis leva a vibração em conta.</p>
+<p>No exemplo, a principal tem 9 m com secundárias a cada 3 m: ne = 3. Para achar a inércia dela, escolha a VP1, marque a análise e leia o Ib à direita (123.900 cm⁴); depois desmarque-a ali e ponha o valor no Ip da VM1.</p>
+<figure><img src="../imagens/programas/vigamix/figura-19.png" loading="lazy" alt="Aba Vibração, com a VM1"><figcaption>Figura 19: Aba Vibração, com a VM1</figcaption></figure>
+<h2 id="s10">10 Aba Resultados</h2>
+<p>Em cima, o resumo: momento, cortante, as maiores reações de cálculo (para as ligações e os apoios), pinos, grau de interação, flecha e o uso de cada resistência. A aba Verificações traz a tabela com a situação em cor (verde atende, amarelo é alerta e vermelho não atende) e, nas que não atendem, a sugestão do que mudar. A aba Passo a passo mostra cada conta, com a fórmula, os valores e o resultado, como na memória.</p>
+<p>Se não atende, comece pelo que governa, na barra de estado. Flecha: adote a contraflecha ou um perfil mais alto. Concretagem: escore, trave a mesa ou aumente o perfil. Momento: mais pinos, se a interação é parcial, ou um perfil maior. Vibração: mais inércia ou mais massa.</p>
+<figure><img src="../imagens/programas/vigamix/figura-20.png" loading="lazy" alt="Aba Resultados: as verificações"><figcaption>Figura 20: Aba Resultados: as verificações</figcaption></figure>
+<figure><img src="../imagens/programas/vigamix/figura-21.png" loading="lazy" alt="Aba Resultados: o passo a passo"><figcaption>Figura 21: Aba Resultados: o passo a passo</figcaption></figure>
+<h2 id="s11">11 Aba Desenhos</h2>
+<p>A seção, em escala, com a linha neutra plástica e as tensões que dão o momento resistente; e a viga ao longo do vão, com as cargas, os pinos, as maiores reações de cálculo (das combinações últimas) e os diagramas. O momento resistente sobe em degraus a partir dos apoios, com os pinos até cada seção. O botão direito copia o desenho.</p>
+<figure><img src="../imagens/programas/vigamix/figura-22.png" loading="lazy" alt="Aba Desenhos: a seção"><figcaption>Figura 22: Aba Desenhos: a seção</figcaption></figure>
+<figure><img src="../imagens/programas/vigamix/figura-23.png" loading="lazy" alt="Aba Desenhos: as cargas, os pinos e os diagramas"><figcaption>Figura 23: Aba Desenhos: as cargas, os pinos e os diagramas</figcaption></figure>
+<h2 id="s12">12 Aba Perfis</h2>
+<p>Procurar testa na viga escolhida, do mais leve ao mais pesado, os perfis da biblioteca do tipo dela (aba Viga): os laminados W ou os soldados VS, com os outros dados mantidos, e mostra a situação, o uso da resistência que governa, os pinos, a contraflecha, a flecha e o que não atende. Os HP, de estacas, e os CVS, de mesas largas, só entram se marcados, e a altura pode ser limitada. Adotar o perfil escolhido troca o perfil da viga. Com os pinos e a contraflecha automáticos, cada perfil fica com os seus.</p>
+<p>O clique no cabeçalho de uma coluna ordena a tabela por ela, e outro inverte: por d, os mais baixos ficam em cima; por Uso, os de menor folga no fim. Uma busca nova volta à ordem do peso.</p>
+<figure><img src="../imagens/programas/vigamix/figura-24.png" loading="lazy" alt="Aba Perfis, depois de Procurar"><figcaption>Figura 24: Aba Perfis, depois de Procurar</figcaption></figure>
+<h2 id="s13">13 Memória de cálculo</h2>
+<p>Arquivo &gt; Memória de cálculo (Ctrl+M) abre a lista dos capítulos: capa, sumário, dados e critérios, resumo das vigas, um capítulo por viga e a conclusão. As vigas de dados incompletos ficam de fora. O documento é uma página HTML, sempre em kN, que o navegador imprime em PDF; a capa usa a empresa, o responsável e o logotipo da configuração.</p>
+<p>Arquivo &gt; Resumo para detalhamento (Ctrl+R) grava uma planilha do Excel com uma linha por viga: a quantidade, o perfil e as dimensões, o vão, o peso, o escoramento, a contraflecha, os pinos (grupos, pinos por grupo, total, espaçamento, diâmetro e altura), a laje, a armadura de costura e as maiores reações de cálculo, para as ligações. No fim, os totais (comprimento, peso e pinos) e o resumo por perfil, com o comprimento e o peso, já multiplicados pelas repetições de cada viga. Os comprimentos são os vãos teóricos, sem as ligações; as forças ficam na unidade da tela.</p>
+<p>Código de verificação dos dados: a conclusão traz um código de 10 caracteres, o início do SHA-256 do que o arquivo .vgx guarda. Com os mesmos dados o código é o mesmo, e qualquer mudança muda o código. Não é assinatura digital e não cobre o cálculo: leia-o com a versão do programa.</p>
+<figure><img src="../imagens/programas/vigamix/figura-25.png" loading="lazy" alt="Os capítulos da memória de cálculo"><figcaption>Figura 25: Os capítulos da memória de cálculo</figcaption></figure>
+<h2 id="s14">14 Configuração e arquivos</h2>
+<ul>
+<li>Obra: arquivo .vgx (JSON), com a identificação, as ações e todas as vigas. Os resultados são recalculados ao abrir. Uma obra do formato anterior é convertida ao abrir e, depois de salva, só abre nesta versão do programa ou nas mais novas.</li>
+<li>Fôrmas do usuário: %APPDATA%\Vigamix\Fôrmas.ini, escrito pela janela Minhas fôrmas.</li>
+<li>Configuração: %APPDATA%\Vigamix\Vigamix.ini (Ferramentas &gt; Configurações), com os padrões de uma viga nova, a identificação da memória, a unidade da tela (kN ou kgf) e os recentes.</li>
+<li>Atualizações: ao abrir, o programa consulta o site do autor e avisa se há uma versão nova (nada é enviado nem instalado). Ajuda &gt; Verificar atualizações faz a consulta na hora; a automática é desligada em Ferramentas &gt; Configurações, aba Programa.</li>
+<li>Termos de uso: aceitos no primeiro uso, com o aceite registrado em %APPDATA%\Vigamix\Termos.ini. Ajuda &gt; Termos de uso mostra o texto.</li>
+</ul>
+<figure><img src="../imagens/programas/vigamix/figura-26.png" loading="lazy" alt="Configurações"><figcaption>Figura 26: Configurações</figcaption></figure>
+<h2 id="s15">15 Critérios adotados</h2>
+<ul>
+<li>Momento resistente: a seção mista plastificada, com uma expressão só para a linha neutra na laje ou no perfil, e os raios de concordância dos laminados.</li>
+<li>Pinos: o número de cada lado da seção de momento máximo; espaçamento constante, múltiplo do passo das nervuras perpendiculares.</li>
+<li>Concretagem: Cb = 1, com alerta para a mesa destravada.</li>
+<li>Concreto fresco: ação variável na combinação de construção, com γ = 1,30.</li>
+<li>Flecha: só a de flexão, em três parcelas, com a fluência pela razão modular triplicada; a contraflecha sugerida é a flecha dos pesos de antes da cura, arredondada para baixo a 5 mm.</li>
+<li>Alvenaria solidarizada: o limite de 15 mm vale para a flecha final inteira.</li>
+<li>Frequência da viga isolada: informativa, quando a vibração do piso não é analisada.</li>
+<li>Vibração do piso: a inércia da viga é a da seção mista inteira, não fissurada, com Ec = 38 GPa e sem a redução da interação parcial; a da laje, na direção perpendicular à viga (com as nervuras perpendiculares, capa e nervuras); a massa sai das ações, sem as da concretagem, sobre a área L·b, com b a faixa de influência.</li>
+</ul>
+<h2 id="s16">16 Atalhos</h2>
+<div class="tabela-rolagem"><table><caption>Tabela 8: Atalhos</caption>
+<thead><tr><th>Tecla</th><th>Ação</th></tr></thead>
+<tbody><tr><td>Ctrl+N</td><td>Nova obra</td></tr>
+<tr><td>Ctrl+O</td><td>Abrir</td></tr>
+<tr><td>Ctrl+S</td><td>Salvar</td></tr>
+<tr><td>Ctrl+M</td><td>Memória de cálculo</td></tr>
+<tr><td>Ctrl+R</td><td>Resumo para detalhamento</td></tr>
+<tr><td>F1</td><td>Manual de uso</td></tr>
+<tr><td>Ctrl+V</td><td>Colar nas grades de ações e de cargas</td></tr>
+</tbody></table></div>
+<h2 id="s17">17 O que mudou</h2>
+<p>Versão 0.1.0:</p>
+<ul>
+<li>Primeira versão, para testes.</li>
+</ul>
+          <p class="acoes-manual"><a href="../programas.html">← Voltar para Programas</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div><strong style="color:#fff">Beltrão Engenharia de Estruturas</strong><br>Projetos estruturais em concreto armado e aço</div>
+      <div><a href="mailto:alexandre@beltrao.com.br">alexandre@beltrao.com.br</a><br>© <span id="ano">2026</span> Alexandre Nasi Beltrão<br><a href="../privacidade.html">Política de privacidade</a></div>
+    </div>
+  </footer>
+  <script src="../js/site.js"></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1bb5adcb984e46a288d49a3bdd73e391"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
