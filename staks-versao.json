@@ -1,5 +1,5 @@
 {
-  "versao": "0.1.0",
+  "versao": "0.3.0",
   "pagina": "https://www.beltrao.com.br/programas/staks.html",
-  "novidades": "Primeira versão, para testes."
+  "novidades": "Espaçamento das estacas e seção do pilar na tabela dos pilares; Ctrl+Z e F5 nas tabelas; espaçamento pela roda do mouse e o comando que espaça os blocos de 2 estacas até atender; bloco de divisa enviesado envolvendo o pilar; cópia para o Excel com números e cores em qualquer idioma. Os blocos de divisa com giro que não é múltiplo de 90° mudam de peso e de volume."
 }

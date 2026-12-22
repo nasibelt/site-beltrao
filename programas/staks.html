@@ -37,7 +37,7 @@
         <img src="../imagens/programas/staks.svg" alt="" width="72" height="72">
         <div>
           <h1>Staks</h1>
-          <p>Capacidade de carga de estacas pelo SPT, conforme a ABNT NBR 6122:2019. Manual de uso, versão 0.1.0.</p>
+          <p>Capacidade de carga de estacas pelo SPT, conforme a ABNT NBR 6122:2019. Manual de uso, versão 0.3.0.</p>
         </div>
       </div>
     </section>
@@ -60,7 +60,7 @@
 <li class="n1"><a href="#s8">8 Aba Resultados</a></li>
 <li class="n1"><a href="#s9">9 Aba Pilares</a></li>
 <li class="n1"><a href="#s10">10 Colar os esforços do Excel</a></li>
-<li class="n1"><a href="#s11">11 Memória de cálculo</a></li>
+<li class="n1"><a href="#s11">11 Memória de cálculo e desenho das estacas</a></li>
 <li class="n1"><a href="#s12">12 Catálogos e configuração</a></li>
 <li class="n1"><a href="#s13">13 Como resolver os avisos</a></li>
 <li class="n1"><a href="#s14">14 Critérios adotados</a></li>
@@ -80,16 +80,16 @@
 </ul>
 <p>Ficam de fora o recalque, a sapata hipotética do grupo, a armadura do bloco, as vigas de travamento e a flexão das estacas metálicas e pré-moldadas. Quando um desses casos aparece, o programa dá um alerta, e a verificação é do projetista.</p>
 <h2 id="s2">2 Passo a passo</h2>
-<div class="tabela-rolagem"><table><caption>Tabela 1: Da sondagem à memória de cálculo</caption>
+<table><caption>Tabela 1: Da sondagem à memória de cálculo</caption>
 <thead><tr><th>Passo</th><th>O que fazer</th></tr></thead>
-<tbody><tr><td class="num">1</td><td>Arquivo &gt; Nova obra. Na aba Obra, preencha a identificação e confira os critérios: eles já vêm com os da norma ou os da configuração.</td></tr>
+<tr><td class="num">1</td><td>Arquivo &gt; Nova obra. Na aba Obra, preencha a identificação e confira os critérios: eles já vêm com os da norma ou os da configuração.</td></tr>
 <tr><td class="num">2</td><td>Na aba Furos, crie cada furo com Novo, informe a cota da boca e as coordenadas, e digite as leituras ou cole o boletim do Excel.</td></tr>
 <tr><td class="num">3</td><td>Na aba Estacas, crie as estacas candidatas com Nova: o tipo, a seção e o material de cada uma.</td></tr>
 <tr><td class="num">4</td><td>Na aba Resultados, escolha o furo e a estaca e veja a capacidade em cada cota.</td></tr>
 <tr><td class="num">5</td><td>Na aba Pilares, digite os pilares ou cole os esforços do Excel. A estaca, o comprimento e a cota da ponta aparecem na hora.</td></tr>
 <tr><td class="num">6</td><td>Resolva os avisos em amarelo e em vermelho: pare o ponteiro sobre eles para ver o que fazer.</td></tr>
 <tr><td class="num">7</td><td>Arquivo &gt; Memória de cálculo gera o documento. Arquivo &gt; Salvar grava a obra (.stk).</td></tr>
-</tbody></table></div>
+</table>
 <p>Não há botão de calcular: tudo é refeito a cada mudança. As figuras deste manual são de uma obra fictícia, o Exemplo 5 furos.stk, que vai na pasta Exemplos do programa instalado.</p>
 <h2 id="s3">3 Unidades da tela</h2>
 <p>No lado direito da barra de estado ficam a unidade de força e a de comprimento. Clique em uma delas e escolha outra: kN, tf ou kgf; m, cm ou mm. Os campos, as tabelas e os desenhos passam a mostrar e a aceitar os valores na unidade nova, e a escolha fica gravada para a próxima vez.</p>
@@ -103,15 +103,15 @@
 </ul>
 <h2 id="s4">4 Barra de estado, cores e dicas</h2>
 <p>No lado esquerdo da barra de estado, o programa diz a situação da obra, com um resumo ao lado. As mesmas cores valem nas tabelas:</p>
-<div class="tabela-rolagem"><table><caption>Tabela 2: Situações</caption>
+<table><caption>Tabela 2: Situações</caption>
 <thead><tr><th>Situação</th><th>Cor</th><th>O que significa</th></tr></thead>
-<tbody><tr><td>Atende</td><td>verde</td><td>o critério está satisfeito</td></tr>
+<tr><td>Atende</td><td>verde</td><td>o critério está satisfeito</td></tr>
 <tr><td>Alerta</td><td>amarelo</td><td>pede a sua atenção, mas não impede o uso do resultado: um critério de projeto, uma opção fora do padrão ou algo a verificar à parte</td></tr>
 <tr><td>Não atende</td><td>vermelho</td><td>um requisito não está satisfeito, ou nenhuma estaca serve ao pilar</td></tr>
 <tr><td>Atende axial</td><td>amarelo</td><td>o pilar atende à carga vertical, mas falta verificar a flexão da estaca</td></tr>
 <tr><td>Incompleto</td><td>amarelo</td><td>faltam dados para calcular o pilar</td></tr>
-</tbody></table></div>
-<p>Para saber o que fazer, pare o ponteiro do mouse sobre o alerta ou o "Não atende", numa tabela ou na barra de estado. A dica diz como resolver e em que campo. Na tabela da aba Resultados, "2 alertas" mostra as dicas dos dois.</p>
+</table>
+<p>Para saber o que fazer, pare o ponteiro do mouse sobre o alerta ou o &quot;Não atende&quot;, numa tabela ou na barra de estado. A dica diz como resolver e em que campo. Na tabela da aba Resultados, &quot;2 alertas&quot; mostra as dicas dos dois.</p>
 <ul>
 <li>Nas tabelas, a coluna cinza à esquerda tem o número da linha; o asterisco marca a linha para um item novo.</li>
 <li>Nas colunas de caixas, como Conta na memória, o duplo clique no cabeçalho marca todas; se todas já estão marcadas, desmarca.</li>
@@ -156,40 +156,49 @@
 <h2 id="s8">8 Aba Resultados</h2>
 <p>Em cima, escolha um furo ou uma região, e a estaca. Com um furo, a tabela tem uma linha para cada cota em que a ponta pode ficar.</p>
 <figure><img src="../imagens/programas/staks/figura-05.png" loading="lazy" alt="Aba Resultados: a capacidade em cada cota e as verificações da cota escolhida"><figcaption>Figura 5: Aba Resultados: a capacidade em cada cota e as verificações da cota escolhida</figcaption></figure>
-<div class="tabela-rolagem"><table><caption>Tabela 3: Colunas da tabela</caption>
+<table><caption>Tabela 3: Colunas da tabela</caption>
 <thead><tr><th>Coluna</th><th>O que é</th></tr></thead>
-<tbody><tr><td>Prof., Cota, L</td><td>a profundidade e a cota da ponta, e o comprimento da estaca</td></tr>
+<tr><td>Prof., Cota, L</td><td>a profundidade e a cota da ponta, e o comprimento da estaca</td></tr>
 <tr><td>AV: Rp, Rl, Qadm</td><td>Aoki-Velloso: a ponta, o atrito e a carga admissível</td></tr>
 <tr><td>DQ: Rp, Rl, Qadm</td><td>o mesmo, por Décourt-Quaresma</td></tr>
 <tr><td>Geotécnica</td><td>a carga admissível pelo solo, com o critério entre os métodos</td></tr>
 <tr><td>Estrutural</td><td>a carga admissível pelo material da estaca</td></tr>
 <tr><td>Capacidade</td><td>a menor das duas: é a que vale</td></tr>
 <tr><td>Situação</td><td>Atende, ou o número de alertas da cota, com as dicas ao parar o ponteiro</td></tr>
-</tbody></table></div>
+</table>
 <p>Embaixo, para a linha escolhida, as verificações e o passo a passo da conta, com as fórmulas e os valores.</p>
 <figure><img src="../imagens/programas/staks/figura-06.png" loading="lazy" alt="Aba Resultados, Gráfico: a carga admissível ao lado do perfil"><figcaption>Figura 6: Aba Resultados, Gráfico: a carga admissível ao lado do perfil</figcaption></figure>
 <p>O gráfico mostra a carga admissível com a ponta em cada cota, ao lado do perfil. Um clique nele escolhe a cota mais próxima.</p>
 <figure><img src="../imagens/programas/staks/figura-07.png" loading="lazy" alt="Aba Resultados, Comparação dos furos"><figcaption>Figura 7: Aba Resultados, Comparação dos furos</figcaption></figure>
 <p>A comparação põe os furos lado a lado, na mesma escala de cotas, com a faixa entre a menor e a maior capacidade. Ela é informativa: cada pilar usa o seu furo de referência.</p>
-<p>Com uma região, a tabela dá os valores característicos: n, ξ1 e ξ2, a média e o mínimo das cargas de ruptura dos furos, Rk e Padm. O botão do alto copia a tabela, para o Excel, ou o desenho.</p>
+<p>Com uma região, a tabela dá os valores característicos: n, ξ1 e ξ2, a média e o mínimo das cargas de ruptura dos furos, Rk e Padm. O botão do alto copia a tabela, para o Excel, ou o desenho. A tabela vai com os números como números e com as cores, em qualquer idioma do Excel. Para colar só os valores no Excel, sem as cores: Ctrl+Alt+V e depois V (Colar valores). Não escolha &quot;Texto&quot; no Colar especial: o texto volta a ser lido no idioma do Excel.</p>
 <h2 id="s9">9 Aba Pilares</h2>
 <figure><img src="../imagens/programas/staks/figura-08.png" loading="lazy" alt="Aba Pilares: a estaca escolhida em cada pilar e as candidatas do pilar atual"><figcaption>Figura 8: Aba Pilares: a estaca escolhida em cada pilar e as candidatas do pilar atual</figcaption></figure>
-<p>As colunas até o arrasamento, e a da conta na memória, são dados; as outras são o resultado.</p>
+<p>As colunas até o arrasamento, a da bitola e a da conta na memória são dados; as outras, com o fundo cinza claro, são o resultado.</p>
 <ul>
+<li>Seção X e Y: as dimensões do pilar, logo depois das coordenadas; são as mesmas da aba Bloco. Vazias, a seção é desconhecida.</li>
 <li>Carga: a vertical, característica. Com combinações, é a maior delas e não pode ser digitada.</li>
 <li>Estacas: o número, ou auto, para o programa escolher de 1 a 6.</li>
+<li>Espaçamento: a distância entre os eixos das estacas do bloco. Vazio, é o da aba Obra, em vezes a dimensão da estaca.</li>
 <li>Furo de referência: um da lista, ou o mais próximo do pilar.</li>
 <li>Arrasamento: vazio, é o da estaca.</li>
+<li>φ long.: a bitola das barras longitudinais das estacas do pilar, nas moldadas in loco. Em auto, o programa escolhe a bitola e a quantidade de menor área de aço; com a bitola escolhida, ele define só a quantidade. A armadura aparece em Flexão e na dica da célula: pare o ponteiro sobre ela para ver a quantidade e o diâmetro que resultaram.</li>
 <li>Aproveitamento: a carga sobre a admissível, na combinação mais desfavorável.</li>
 <li>Conta na memória: marque os pilares com o passo a passo completo na memória. Sem nenhum, sai o do mais solicitado.</li>
 </ul>
+<p>Ctrl+Z desfaz a última mudança feita na tabela, e F5 copia o valor da célula atual para todas as linhas da coluna, depois de confirmar: serve para dar a todos os pilares o mesmo arrasamento, a mesma bitola ou a mesma seção. O mesmo vale nas outras tabelas de dados. Uma mudança feita fora da tabela, num campo da aba Bloco, por exemplo, não é desfeita pelo Ctrl+Z, e as anteriores a ela também não.</p>
 <p>Embaixo, os detalhes do pilar da linha atual. Candidatas: o resultado de cada estaca e, nas que não servem, o motivo.</p>
 <figure><img src="../imagens/programas/staks/figura-09.png" loading="lazy" alt="Aba Pilares, Combinações: os esforços do pilar atual"><figcaption>Figura 9: Aba Pilares, Combinações: os esforços do pilar atual</figcaption></figure>
 <p>Combinações: os esforços do pilar, sempre característicos, e as que têm o vento como ação variável principal. Todas são verificadas. A primeira linha nasce com a carga digitada.</p>
 <figure><img src="../imagens/programas/staks/figura-10.png" loading="lazy" alt="Aba Pilares, Bloco: a planta e a carga em cada estaca"><figcaption>Figura 10: Aba Pilares, Bloco: a planta e a carga em cada estaca</figcaption></figure>
 <ul>
 <li>Espaçamento, giro e altura do bloco só deste pilar; vazios, os da aba Obra.</li>
-<li>Divisa em X e em Y: a fila de estacas do lado da divisa fica no eixo do pilar, e as outras, para dentro do terreno.</li>
+<li>Com o cursor no campo do espaçamento, a roda do mouse muda o valor de 5 em 5 cm, e o bloco é recalculado a cada passo: gire até a situação passar a Atende.</li>
+<li>Ferramentas &gt; Espaçar os blocos de 2 estacas faz essa procura em todos os pilares com 2 estacas na coluna Estacas: em cada um fica o menor espaçamento que atende, a partir do da aba Obra. O pilar em que nenhum atende fica como estava, e o programa diz quais são.</li>
+<li>Divisa em X e em Y: a face do pilar fica na divisa; a fila de estacas do lado dela fica ao afastamento da divisa, e as outras, para dentro do terreno, pelo espaçamento. O bloco vai até a divisa.</li>
+<li>Giro num pilar de divisa: com um ângulo que não é múltiplo de 90°, como no bloco de duas estacas que sai do pilar de canto na diagonal do terreno, a estaca mais próxima fica ao afastamento das divisas e o bloco é o das estacas esticado até envolver a seção do pilar. Sem a seção do pilar, o bloco vai até as duas divisas, e fica bem maior: informe a seção.</li>
+<li>Estaca à divisa: a distância do eixo da primeira fila de estacas à divisa, que o equipamento precisa para executar. Vazio, vale o da aba Obra (0,50 m de fábrica).</li>
+<li>Seção do pilar: as dimensões em X e em Y. Aparece tracejada sobre o bloco e, na divisa, dá a posição do eixo do pilar: a primeira fila fica a (afastamento − meia dimensão) dele. Sem a seção, o eixo do pilar é tomado na divisa, a favor da segurança.</li>
 <li>Viga de travamento: equilibra os momentos nos blocos de uma ou duas estacas. Ela não é dimensionada.</li>
 <li>A tabela dá a carga na estaca mais e na menos comprimida, com a admissível ao lado. Negativa é tração.</li>
 </ul>
@@ -207,10 +216,19 @@
 <li>Vento como ação variável principal: confira as combinações que o programa marcou.</li>
 <li>Confira a prévia e clique em Aplicar. Um apoio sem pilar de mesmo nome cria um pilar na posição (0; 0): informe depois as coordenadas.</li>
 </ul>
-<h2 id="s11">11 Memória de cálculo</h2>
+<h2 id="s11">11 Memória de cálculo e desenho das estacas</h2>
 <p>Arquivo &gt; Memória de cálculo (Ctrl+M) abre a lista dos capítulos. Marque os que quer, clique em Gerar e escolha o arquivo: é uma página HTML, que o navegador abre e imprime em PDF.</p>
 <figure><img src="../imagens/programas/staks/figura-14.png" loading="lazy" alt="Os capítulos da memória de cálculo"><figcaption>Figura 14: Os capítulos da memória de cálculo</figcaption></figure>
 <p>A memória sai sempre em kN e m, qualquer que seja a unidade da tela. A empresa, o responsável e o logotipo da capa vêm da configuração. O código de verificação, na conclusão, muda se algum dado da obra mudar: serve para saber se a memória é a da obra gravada.</p>
+<p>Arquivo &gt; Desenho das estacas (Ctrl+D) grava o desenho para o AutoCAD, em centímetros: em DWG, se há AutoCAD neste computador (o programa o usa para gravar, sem abrir a janela dele), ou em DXF, que o AutoCAD abre do mesmo modo.</p>
+<ul>
+<li>Quadro de estacas: uma linha para cada grupo de estacas iguais, com os pilares (Ponto), a seção com o estribo e as barras em verdadeira grandeza, a armação, a quantidade, a profundidade estimada, o volume de concreto e a cota de arrasamento.</li>
+<li>Relação do aço, com o resumo por bitola, o volume de concreto por resistência e a contagem das estacas por tipo. São tabelas de linhas e textos, com os valores já calculados: não têm as fórmulas das tabelas do AutoCAD.</li>
+<li>O volume conta a estaca concretada até o terreno, com o trecho acima do arrasamento, mais o sobreconsumo que for informado.</li>
+<li>Na janela, informe o sobreconsumo de concreto, a espera das barras acima do arrasamento, para a ancoragem no bloco, e as pontas retas do estribo, que é circular. Vêm zerados o sobreconsumo e a espera: são critérios do projeto.</li>
+<li>Notas gerais: o programa propõe um modelo, com o tipo de estaca e o fck da obra. Revise e complete o texto, por exemplo com o documento de locação e cargas que serviu de base; ele fica gravado com a obra.</li>
+<li>Só entram as estacas moldadas in loco armadas pelo programa; as metálicas e as pré-moldadas aparecem sem armação. Os pilares sem estaca escolhida ficam de fora, e a janela diz quais são.</li>
+</ul>
 <h2 id="s12">12 Catálogos e configuração</h2>
 <p>O menu Ferramentas tem os catálogos e a configuração. Eles valem para as próximas escolhas: cada obra gravada guarda os próprios dados.</p>
 <figure><img src="../imagens/programas/staks/figura-15.png" loading="lazy" alt="O catálogo de trilhos"><figcaption>Figura 15: O catálogo de trilhos</figcaption></figure>
@@ -220,9 +238,9 @@
 <figure><img src="../imagens/programas/staks/figura-17.png" loading="lazy" alt="As configurações, na aba Programa"><figcaption>Figura 17: As configurações, na aba Programa</figcaption></figure>
 <p>Configurações: os padrões de uma obra nova, os dados da capa da memória e as unidades da tela. Ficam em %APPDATA%\Staks\Staks.ini.</p>
 <h2 id="s13">13 Como resolver os avisos</h2>
-<div class="tabela-rolagem"><table><caption>Tabela 4: Avisos mais comuns</caption>
+<table><caption>Tabela 4: Avisos mais comuns</caption>
 <thead><tr><th>Aviso</th><th>Por que aparece</th><th>O que fazer</th></tr></thead>
-<tbody><tr><td>Dados incompletos</td><td>falta um dado, ou um valor não serve</td><td>pare o ponteiro sobre ele, na barra de estado, e corrija os itens da lista</td></tr>
+<tr><td>Dados incompletos</td><td>falta um dado, ou um valor não serve</td><td>pare o ponteiro sobre ele, na barra de estado, e corrija os itens da lista</td></tr>
 <tr><td>Não atende, num pilar</td><td>nenhuma candidata suporta a carga no furo de referência</td><td>veja o motivo em Candidatas; aumente a seção ou o número de estacas, inclua outra candidata ou aprofunde a sondagem</td></tr>
 <tr><td>Atende axial</td><td>a estaca é metálica ou pré-moldada e recebe flexão</td><td>verifique a flexão à parte, com os esforços da aba Flexão, ou use uma moldada in loco</td></tr>
 <tr><td>Ponta em solo fraco</td><td>o N na ponta é menor que o mínimo</td><td>desça a ponta ou reveja o N mínimo, na aba Obra</td></tr>
@@ -233,7 +251,7 @@
 <tr><td>Armadura</td><td>a tensão no concreto passa do limite para dispensar a armadura</td><td>use a armadura da aba Flexão, ou aumente a seção</td></tr>
 <tr><td>Coeficientes de Décourt</td><td>os α e β do tipo de estaca são orientativos</td><td>confirme com prova de carga ou com a experiência local</td></tr>
 <tr><td>Grupo de estacas</td><td>há duas ou mais estacas no bloco</td><td>verifique à parte a sapata hipotética e o recalque</td></tr>
-</tbody></table></div>
+</table>
 <h2 id="s14">14 Critérios adotados</h2>
 <ul>
 <li>Cada cota com N, abaixo do arrasamento, é uma ponta possível. A carga admissível pelo solo é (Rp + Rl)/FS.</li>
@@ -244,23 +262,48 @@
 <li>Os valores característicos das regiões são informativos: os pilares usam o furo de referência com o fator de segurança global.</li>
 </ul>
 <h2 id="s15">15 Atalhos</h2>
-<div class="tabela-rolagem"><table><caption>Tabela 5: Atalhos</caption>
+<table><caption>Tabela 5: Atalhos</caption>
 <thead><tr><th>Tecla</th><th>Ação</th></tr></thead>
-<tbody><tr><td>Ctrl+N</td><td>Nova obra</td></tr>
+<tr><td>Ctrl+N</td><td>Nova obra</td></tr>
 <tr><td>Ctrl+O</td><td>Abrir</td></tr>
 <tr><td>Ctrl+S</td><td>Salvar</td></tr>
 <tr><td>Ctrl+M</td><td>Memória de cálculo</td></tr>
+<tr><td>Ctrl+D</td><td>Desenho das estacas (DWG ou DXF)</td></tr>
 <tr><td>F1</td><td>Manual de uso</td></tr>
 <tr><td>Ctrl+V</td><td>Colar do Excel, nas tabelas de dados</td></tr>
+<tr><td>Ctrl+Z</td><td>Desfazer a última mudança da tabela</td></tr>
+<tr><td>F5</td><td>Copiar a célula atual para a coluna toda</td></tr>
+<tr><td>Roda do mouse no espaçamento do bloco</td><td>Mudar de 5 em 5 cm</td></tr>
 <tr><td>Duplo clique no cabeçalho de uma coluna de caixas</td><td>Marcar ou desmarcar todas</td></tr>
 <tr><td>Delete</td><td>Apagar a linha escolhida pelo cabeçalho dela, à esquerda</td></tr>
-</tbody></table></div>
+</table>
 <h2 id="s16">16 Atualizações e termos de uso</h2>
 <ul>
 <li>Atualizações: ao abrir, o programa consulta o site do autor e avisa se há uma versão nova (nada é enviado nem instalado). Ajuda &gt; Verificar atualizações faz a consulta na hora; a automática é desligada em Ferramentas &gt; Configurações, aba Programa.</li>
 <li>Termos de uso: aceitos no primeiro uso, com o aceite registrado em %APPDATA%\Staks\Termos.ini. Ajuda &gt; Termos de uso mostra o texto.</li>
 </ul>
 <h2 id="s17">17 Histórico de versões</h2>
+<p>Versão 0.3.0:</p>
+<ul>
+<li>Tabela dos pilares com a seção do pilar, logo depois das coordenadas, e o espaçamento entre as estacas, depois do número delas.</li>
+<li>Arquivo &gt; Desenho das estacas (Ctrl+D): grava em DWG, se há AutoCAD no computador, ou em DXF, o quadro de estacas (pilares, seção com a armadura, armação, quantidade, profundidade, volume e arrasamento), a relação do aço com o resumo por bitola, o concreto e as notas gerais.</li>
+<li>Ctrl+Z desfaz a última mudança feita numa tabela de dados: uma célula, uma colagem, uma linha apagada.</li>
+<li>F5 copia o valor da célula atual para todas as linhas da coluna, depois de confirmar.</li>
+<li>Espaçamento do bloco pela roda do mouse, de 5 em 5 cm, e Ferramentas &gt; Espaçar os blocos de 2 estacas, que põe em cada um o menor espaçamento que atende.</li>
+<li>Bloco de divisa com o arranjo enviesado (giro que não é múltiplo de 90°): com a seção do pilar, o bloco é o das estacas esticado até envolver o pilar, e não mais até as duas divisas. O peso e o volume desses blocos mudam.</li>
+<li>Cópia das tabelas para o Excel com o tipo de cada valor (número, lógico) e as cores, igual em qualquer idioma do Excel.</li>
+<li>Células de resultado com o fundo cinza claro; a dica da célula da bitola mostra a armadura que resultou; a janela abre com 80% do monitor.</li>
+<li>Seção do pilar em azul-marinho na planta do bloco.</li>
+<li>Barra de estado com a frase concordando em número: &quot;todos atendem&quot;, &quot;nenhum atende&quot;, &quot;15 atendem e 1 não atende&quot;.</li>
+</ul>
+<p>Versão 0.2.0:</p>
+<ul>
+<li>Pilar de divisa: a primeira fila de estacas fica ao afastamento da divisa que o equipamento pede (0,50 m de fábrica, na aba Obra, ou o do pilar), e não mais no eixo do pilar. O bloco vai até a divisa. Os pilares de divisa das obras já gravadas mudam de resultado.</li>
+<li>Seção do pilar, na aba Bloco: aparece tracejada na planta do bloco e, na divisa, dá a posição do eixo do pilar.</li>
+<li>Bitola das barras longitudinais da estaca escolhida por pilar, na tabela dos pilares; em auto, o programa escolhe, como antes.</li>
+<li>Quando nenhum arranjo atende, o bloco mostrado e o motivo são os do arranjo que chegou mais perto, e não os do último tentado.</li>
+<li>A linha nova das tabelas fica em branco quando o cursor sai dela: não parece mais um item que não se consegue excluir.</li>
+</ul>
 <p>Versão 0.1.0:</p>
 <ul>
 <li>Primeira versão, para testes.</li>
