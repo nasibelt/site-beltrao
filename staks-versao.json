@@ -1,5 +1,5 @@
 {
-  "versao": "0.3.1",
+  "versao": "0.3.2",
   "pagina": "https://www.beltrao.com.br/programas/staks.html",
   "novidades": "Desenho das estacas em DWG ou DXF (quadro de estacas, relação do aço e notas gerais), com as barras limitadas a 12 m e emendadas por traspasse; Ctrl+Z e F5 nas tabelas; seção do pilar e espaçamento na tabela dos pilares; espaçamento dos blocos de 2 estacas até atender; cópia para o Excel com números e cores."
 }
