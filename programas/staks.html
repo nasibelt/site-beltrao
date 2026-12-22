@@ -37,7 +37,7 @@
         <img src="../imagens/programas/staks.svg" alt="" width="72" height="72">
         <div>
           <h1>Staks</h1>
-          <p>Capacidade de carga de estacas pelo SPT, conforme a ABNT NBR 6122:2019. Manual de uso, versão 0.3.0.</p>
+          <p>Capacidade de carga de estacas pelo SPT, conforme a ABNT NBR 6122:2019. Manual de uso, versão 0.3.1.</p>
         </div>
       </div>
     </section>
@@ -226,6 +226,7 @@
 <li>Relação do aço, com o resumo por bitola, o volume de concreto por resistência e a contagem das estacas por tipo. São tabelas de linhas e textos, com os valores já calculados: não têm as fórmulas das tabelas do AutoCAD.</li>
 <li>O volume conta a estaca concretada até o terreno, com o trecho acima do arrasamento, mais o sobreconsumo que for informado.</li>
 <li>Na janela, informe o sobreconsumo de concreto, a espera das barras acima do arrasamento, para a ancoragem no bloco, e as pontas retas do estribo, que é circular. Vêm zerados o sobreconsumo e a espera: são critérios do projeto.</li>
+<li>Nenhuma barra passa de 12 m, o comprimento comercial. A barra mais comprida (o comprimento armado mais a espera) é dividida em trechos iguais, emendados por traspasse de 40 diâmetros, ou do valor informado na janela; a armação sai como &quot;2x9∅20.0 L: 990cm (emenda 80cm)&quot;: dois trechos em cada uma das 9 barras. As emendas ficam todas na mesma seção: se o projeto pedir emendas alternadas, ajuste no desenho.</li>
 <li>Notas gerais: o programa propõe um modelo, com o tipo de estaca e o fck da obra. Revise e complete o texto, por exemplo com o documento de locação e cargas que serviu de base; ele fica gravado com a obra.</li>
 <li>Só entram as estacas moldadas in loco armadas pelo programa; as metálicas e as pré-moldadas aparecem sem armação. Os pilares sem estaca escolhida ficam de fora, e a janela diz quais são.</li>
 </ul>
@@ -283,6 +284,11 @@
 <li>Termos de uso: aceitos no primeiro uso, com o aceite registrado em %APPDATA%\Staks\Termos.ini. Ajuda &gt; Termos de uso mostra o texto.</li>
 </ul>
 <h2 id="s17">17 Histórico de versões</h2>
+<p>Versão 0.3.1:</p>
+<ul>
+<li>Desenho das estacas: nenhuma barra passa de 12 m. A barra mais comprida é dividida em trechos iguais, emendados por traspasse (40 diâmetros, ou o valor informado na janela), e a relação do aço conta os trechos.</li>
+<li>Ícone da aba Obra: um prédio, no lugar do somatório.</li>
+</ul>
 <p>Versão 0.3.0:</p>
 <ul>
 <li>Tabela dos pilares com a seção do pilar, logo depois das coordenadas, e o espaçamento entre as estacas, depois do número delas.</li>
