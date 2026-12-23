@@ -37,7 +37,7 @@
         <img src="../imagens/programas/staks.svg" alt="" width="72" height="72">
         <div>
           <h1>Staks</h1>
-          <p>Capacidade de carga de estacas pelo SPT, conforme a ABNT NBR 6122:2019. Manual de uso, versão 0.3.2.</p>
+          <p>Capacidade de carga de estacas pelo SPT, conforme a ABNT NBR 6122:2019. Manual de uso, versão 0.4.0.</p>
         </div>
       </div>
     </section>
@@ -222,8 +222,9 @@
 <p>A memória sai sempre em kN e m, qualquer que seja a unidade da tela. A empresa, o responsável e o logotipo da capa vêm da configuração. O código de verificação, na conclusão, muda se algum dado da obra mudar: serve para saber se a memória é a da obra gravada.</p>
 <p>Arquivo &gt; Desenho das estacas (Ctrl+D) grava o desenho para o AutoCAD, em centímetros: em DWG, se há AutoCAD neste computador (o programa o usa para gravar, sem abrir a janela dele), ou em DXF, que o AutoCAD abre do mesmo modo.</p>
 <ul>
-<li>Quadro de estacas: uma linha para cada grupo de estacas iguais, com os pilares (Ponto), a seção com o estribo e as barras em verdadeira grandeza, a armação, a quantidade, a profundidade estimada, o volume de concreto e a cota de arrasamento.</li>
-<li>Relação do aço, com o resumo por bitola, o volume de concreto por resistência e a contagem das estacas por tipo. São tabelas de linhas e textos, com os valores já calculados: não têm as fórmulas das tabelas do AutoCAD.</li>
+<li>Quadro de estacas: uma linha para cada grupo de estacas iguais, com os pilares (Ponto), a seção com o estribo e as barras em verdadeira grandeza, a armação, a quantidade, a profundidade estimada, o volume de concreto, a cota de arrasamento e a cota da ponta. A profundidade estimada é o comprimento a partir do arrasamento; a cota da ponta diz até onde perfurar.</li>
+<li>No mesmo quadro, as cargas de trabalho numa estaca: compressão, tração e força horizontal, características e sempre em kN. Com vários pilares na linha, vale a maior de cada uma.</li>
+<li>Relação do aço, com o resumo por bitola, o volume de concreto por resistência e a contagem das estacas por tipo, escrito por extenso (&quot;Hélice contínua monitorada ∅40 cm&quot;). São tabelas de linhas e textos, com os valores já calculados: não têm as fórmulas das tabelas do AutoCAD.</li>
 <li>O volume conta a estaca concretada até o terreno, com o trecho acima do arrasamento, mais o sobreconsumo que for informado.</li>
 <li>Na janela, informe o sobreconsumo de concreto, a espera das barras acima do arrasamento, para a ancoragem no bloco, e as pontas retas do estribo, que é circular. Vêm zerados o sobreconsumo e a espera: são critérios do projeto.</li>
 <li>Nenhuma barra passa de 12 m, o comprimento comercial. A barra mais comprida (o comprimento armado mais a espera) é dividida em trechos iguais, emendados por traspasse de 40 diâmetros, ou do valor informado na janela; a armação sai como &quot;2x9∅20.0 L: 990cm (emenda 80cm)&quot;: dois trechos em cada uma das 9 barras. As emendas ficam todas na mesma seção: se o projeto pedir emendas alternadas, ajuste no desenho.</li>
@@ -284,6 +285,11 @@
 <li>Termos de uso: aceitos no primeiro uso, com o aceite registrado em %APPDATA%\Staks\Termos.ini. Ajuda &gt; Termos de uso mostra o texto.</li>
 </ul>
 <h2 id="s17">17 Histórico de versões</h2>
+<p>Versão 0.4.0:</p>
+<ul>
+<li>Desenho das estacas: o quadro ganhou a cota da ponta, que diz até onde perfurar, e as cargas de trabalho numa estaca (compressão, tração e horizontal, características, em kN), a maior entre os pilares de cada linha.</li>
+<li>Desenho das estacas: o tipo da estaca vai por extenso na legenda (&quot;Hélice contínua monitorada ∅40 cm&quot;, no lugar de &quot;C40&quot;), e a medida da seção fica sob o desenho dela.</li>
+</ul>
 <p>Versão 0.3.2:</p>
 <ul>
 <li>Verificar atualizações: numa rede com proxy que pede autenticação, o programa se identifica com o usuário do Windows; se mesmo assim a consulta falhar, explica o motivo e oferece abrir no navegador o arquivo com a versão publicada.</li>
